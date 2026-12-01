@@ -95,6 +95,7 @@
   .agent-panel { gap: 16px; }
   .agent-title, .agent-history-title { margin: 0; font-size: 15px; font-weight: 800; line-height: 1.5; }
   .agent-score, .agent-status, .agent-reason, .agent-record-status { margin: 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
+  .agent-auto { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 14px; white-space: nowrap; }
   .agent-proposal { background: var(--bg); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
   .agent-proposal p, .agent-record p { margin: 0; font-size: 14px; line-height: 1.55; }
   .agent-actions { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -285,7 +286,7 @@ const state = {
   answers: saved.answers || {},                              // { itemId: 'O' | 'X' }
   excludes: saved.excludes || {},                              // { 키워드: [제외어] }
   dismissed: saved.dismissed || [],                            // 닫은 제안 id
-  agent: { run: 0, rounds: 0, history: [], pending: null, active: false, status: '' },
+  agent: { run: 0, rounds: 0, history: [], pending: null, active: false, auto: false, status: '' },
   // 저장하지 않는 상태
   llm: 'idle', judged: 0, reapplying: false, open: {}, drag: null
 };
@@ -372,6 +373,7 @@ function renderAgentPanel() {
         <p class="agent-score">정답지 점수 ${formatAgentScore(score)}</p>
       </div>
       <div class="group end">
+        <label class="agent-auto"><input type="checkbox" data-act="agent-auto" ${agent.auto ? 'checked' : ''} ${agent.active || !supported ? 'disabled' : ''}>자동 모드</label>
         <button type="button" class="btn btn-sec on-surface" data-act="agent-run" ${disabled ? 'disabled' : ''}>에이전트 실행</button>
       </div>
     </div>
@@ -735,7 +737,7 @@ async function runAgentLoop(ready = Promise.resolve()) {
         reason: step.reason || '',
         before: input.score,
         after: input.score,
-        outcome: step.action === 'stop' ? '에이전트가 멈추기로 했어요.' : '승인을 기다리고 있어요.',
+        outcome: step.action === 'stop' ? '에이전트가 멈추기로 했어요.' : state.agent.auto ? '자동 모드에서 적용하고 있어요.' : '승인을 기다리고 있어요.',
       });
       if (step.action === 'stop') {
         finishAgent(step.reason || '에이전트가 멈추기로 했어요.');
@@ -747,6 +749,11 @@ async function runAgentLoop(ready = Promise.resolve()) {
         continue;
       }
       const pending = { step, index, before: input.score };
+      if (state.agent.auto) {
+        const applied = await applyAgentAction(pending, true);
+        if (!applied) return;
+        continue;
+      }
       state.agent.pending = pending;
       state.agent.status = '제안을 승인하거나 거절해 주세요.';
       render();
@@ -777,16 +784,24 @@ function agentExcludesWith(step) {
   }
   return excludes;
 }
-async function applyAgentAction(pending) {
+async function applyAgentAction(pending, automatic = false) {
   state.agent.pending = null;
   state.agent.status = '제외어를 적용하고 다시 판단하고 있어요.';
   render();
   try {
     const excludes = agentExcludesWith(pending.step);
     const after = answerFilterScore(excludes);
+    if (automatic && after.total && after.match * pending.before.total < pending.before.match * after.total) {
+      updateAgentRecord(pending.index, {
+        after,
+        outcome: '자동 모드에서 점수가 떨어져 이 행동을 되돌렸어요.',
+      });
+      finishAgent('점수가 떨어져 제외어를 되돌리고 멈췄어요.');
+      return false;
+    }
     updateAgentRecord(pending.index, {
       after,
-      outcome: '승인했어요.',
+      outcome: automatic ? '자동으로 승인했어요.' : '승인했어요.',
     });
     set({ excludes, llm: 'idle' });
     if (!await runLlm()) {
@@ -906,6 +921,7 @@ document.addEventListener('change', (e) => {
   const act = e.target.dataset && e.target.dataset.act;
   if (act === 'kw-sort') set({ kwSort: e.target.value });
   if (act === 'deal-sort') set({ dealSort: e.target.value });
+  if (act === 'agent-auto') { state.agent.auto = e.target.checked; render(); }
 });
 
 /* 태그 드래그 정렬 (직접 정렬일 때만) */

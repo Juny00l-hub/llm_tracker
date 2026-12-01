@@ -188,7 +188,7 @@ The screen is a single top-to-bottom flow. No decorative sections, and this orde
 │ └──────────────────────────────────────────┘ │
 │ ┌──────────────────────────────────────────┐ │
 │ │ Keyword filter improvement · score 8/10  │ │
-│ │                         [Run agent]     │ │
+│ │ [ ] Automatic mode       [Run agent]     │ │
 │ │ Action / reason / approval + run history │ │
 │ └──────────────────────────────────────────┘ │
 │ Collected n → Keyword m → AI k               │
@@ -203,7 +203,7 @@ The screen is a single top-to-bottom flow. No decorative sections, and this orde
 
 - **Keyword tags**: read-only inclusion keywords from `config.json`. Shows two rows by default and expands with `더보기` (More) when it overflows. The expanded state is persisted.
 - **Exclusion manager**: choose an inclusion keyword, enter a word to exclude from its matching titles, and add it. Each exclusion is removable; exclusions persist in local storage.
-- **Keyword filter agent**: starts one suggestion loop of at most three rounds. It shows the answer-sheet score, proposed action/value/reason, approval controls, and per-round score changes.
+- **Keyword filter agent**: starts one suggestion loop of at most three rounds. It shows the answer-sheet score, proposed action/value/reason, approval controls, and per-round score changes. Automatic mode applies valid proposals without approval and reverts an exclusion that lowers the score.
 - **Pipeline counts**: above the board, show collected posts, posts passing keyword and exclusion filters, and posts remaining after AI. Show `—` until AI filtering runs.
 - **Answer agreement**: show how many manually labeled posts have a current AI result and how many labels match it.
 - **Kanban board**: one column per keyword. Columns extend horizontally; when they overflow, `←` `→` buttons move one column at a time. A button is disabled when there is nowhere further to go.
@@ -274,6 +274,7 @@ Korean copy follows Toss's voice & tone guidelines.
 - Place the agent panel below the keyword controls and above the deal board.
 - Show the keyword-filter score against O/X labels, then the proposed action, value, and reason.
 - In approval mode, show `승인` and `거절` for a valid exclusion proposal. Applying it updates the relevant keyword exclusions and reruns the AI filter.
+- Automatic mode skips approval. Do not retain an exclusion when the answer-sheet score falls; stop the loop after reverting it.
 - Record each round's action, reason, before/after score, and outcome. Stop after a `stop` action, a score of at least 9/10, or three rounds.
 - Keep agent mode and run history in memory only; do not persist them in local storage.
 
