@@ -1,13 +1,173 @@
 {
-  "updated": "2026-12-01T20:25+09:00",
+  "updated": "2026-12-01T21:16+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: 제면기 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-85ca41db0a",
+      "source": "뽐뿌",
+      "title": "[네이버] 부산 돼지국밥 600g4팩+다대기4봉 (14,900원/네멤무료)",
+      "shop": "네이버",
+      "price": "14,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753250",
+      "published": "2026-12-01T21:11+09:00"
+    },
+    {
+      "id": "pp-a716138cc1",
+      "source": "뽐뿌",
+      "title": "[11번가] 쌍계명차 100티백x2(총200T) 골라담기 (15,900원~/무료)",
+      "shop": "11번가",
+      "price": "15,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753249",
+      "published": "2026-12-01T21:07+09:00"
+    },
+    {
+      "id": "pp-3c5e39175d",
+      "source": "뽐뿌",
+      "title": "[네이버] 블루본 마스크 KF80 2D 소형 50매 (15,250원/무료)",
+      "shop": "네이버",
+      "price": "15,250원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753248",
+      "published": "2026-12-01T21:04+09:00"
+    },
+    {
+      "id": "pp-6b5c1b361a",
+      "source": "뽐뿌",
+      "title": "[롯데온] 방콕 5성급 샹그릴라 자유여행/푸켓 패키지 3박5일 (564,450원~/무료)",
+      "shop": "롯데온",
+      "price": "564,450원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753247",
+      "published": "2026-12-01T21:03+09:00"
+    },
+    {
+      "id": "pp-ff6906bf9c",
+      "source": "뽐뿌",
+      "title": "[롯데온] 국내산 옛날 찹쌀떡 800g 16개입 (13,120원/무료)",
+      "shop": "롯데온",
+      "price": "13,120원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753246",
+      "published": "2026-12-01T21:01+09:00"
+    },
+    {
+      "id": "pp-c7b6d0fbe0",
+      "source": "뽐뿌",
+      "title": "[11번가] 경북 햇 부사사과 소과 5kg (9,730원/무료배송)",
+      "shop": "11번가",
+      "price": "9,730원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753245",
+      "published": "2026-12-01T21:01+09:00"
+    },
+    {
+      "id": "pp-98ef82c492",
+      "source": "뽐뿌",
+      "title": "[지마켓] 샤크 무선청소기 에보파워시스템 IQ 연말 라이브 할인 (579,000원/무배)",
+      "shop": "지마켓",
+      "price": "579,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753244",
+      "published": "2026-12-01T20:41+09:00"
+    },
+    {
+      "id": "pp-c2e9e121cf",
+      "source": "뽐뿌",
+      "title": "[11번가] 몽쉘 오리지널 12입 408g 4개 (11,900원/무료)",
+      "shop": "11번가",
+      "price": "11,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753243",
+      "published": "2026-12-01T20:38+09:00"
+    },
+    {
+      "id": "pp-09eb9d7d35",
+      "source": "뽐뿌",
+      "title": "[G마켓] 키즈 멀티비타민 꾸미 어린이 비타민 영양제 2박스 (22,870원/무료)",
+      "shop": "G마켓",
+      "price": "22,870원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753242",
+      "published": "2026-12-01T20:36+09:00"
+    },
+    {
+      "id": "pp-6ed4c97646",
+      "source": "뽐뿌",
+      "title": "[롯데온] HACCP인증 해남절임배추 20KG (28,430원/무료)",
+      "shop": "롯데온",
+      "price": "28,430원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753241",
+      "published": "2026-12-01T20:29+09:00"
+    },
+    {
+      "id": "pp-2a915e18f9",
+      "source": "뽐뿌",
+      "title": "[하츠몰] 하츠 가스레인지, 후드 등 패밀리세일 (5,000원~/무료)",
+      "shop": "하츠몰",
+      "price": "5,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753240",
+      "published": "2026-12-01T20:29+09:00"
+    },
+    {
+      "id": "pp-2b5dde439b",
+      "source": "뽐뿌",
+      "title": "[롯데온] 블랙야크 26년신상 여성 퀼팅 미 다운(153,430원/무배)",
+      "shop": "롯데온",
+      "price": "153,430원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753239",
+      "published": "2026-12-01T20:29+09:00"
+    },
+    {
+      "id": "pp-e3f452a01e",
+      "source": "뽐뿌",
+      "title": "[옥션] NBA 남성/여성 간절기 바지 13종 택1 (16,190원/3,000원)",
+      "shop": "옥션",
+      "price": "16,190원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753238",
+      "published": "2026-12-01T20:22+09:00"
+    },
+    {
+      "id": "pp-7c31543346",
+      "source": "뽐뿌",
+      "title": "[11번가] 앙블랑 80초고평량 물티슈 20팩 (22,870원/무료)",
+      "shop": "11번가",
+      "price": "22,870원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753237",
+      "published": "2026-12-01T20:21+09:00"
+    },
+    {
+      "id": "pp-6cc69fe3d3",
+      "source": "뽐뿌",
+      "title": "[네이버] 나이키키즈 저학년 책가방 조던레전드 스쿨백팩세트 (79,200원/무료)",
+      "shop": "네이버",
+      "price": "79,200원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753236",
+      "published": "2026-12-01T20:20+09:00"
+    },
     {
       "id": "pp-76145ae36f",
       "source": "뽐뿌",
