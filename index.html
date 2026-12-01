@@ -92,6 +92,16 @@
   .sug-title { margin: 0; font-size: 16px; font-weight: 800; line-height: 1.45; }
   .sug-ev { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.55; color: var(--muted); }
 
+  .agent-panel { gap: 16px; }
+  .agent-title, .agent-history-title { margin: 0; font-size: 15px; font-weight: 800; line-height: 1.5; }
+  .agent-score, .agent-status, .agent-reason, .agent-record-status { margin: 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
+  .agent-proposal { background: var(--bg); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+  .agent-proposal p, .agent-record p { margin: 0; font-size: 14px; line-height: 1.55; }
+  .agent-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .agent-history { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .agent-record { background: var(--bg); border-radius: 12px; padding: 12px 16px; display: flex; flex-direction: column; gap: 4px; }
+  .agent-record-head { font-size: 14px; font-weight: 500; line-height: 1.55; }
+
   .board-wrap { display: flex; flex-direction: column; gap: 16px; }
   .board { display: flex; align-items: flex-start; gap: 16px; overflow-x: auto; padding-bottom: 4px; scroll-behavior: smooth; scrollbar-width: none; }
   .board::-webkit-scrollbar { display: none; }
@@ -145,6 +155,7 @@
 <!-- 번역(한↔영)과 on-device LLM 준비·진단. 아래 메인 스크립트보다 먼저 불러와야 해요 -->
 <script src="js/translator-ko.js"></script>
 <script src="js/ai.js"></script>
+<script src="js/agent-loop.js"></script>
 <script>
 /* ──────────────────────────────────────────────────────────
  * 데이터: data/data.json (수집 결과)을 읽어서 키워드별 카드로 바꿔요.
@@ -274,6 +285,7 @@ const state = {
   answers: saved.answers || {},                              // { itemId: 'O' | 'X' }
   excludes: saved.excludes || {},                              // { 키워드: [제외어] }
   dismissed: saved.dismissed || [],                            // 닫은 제안 id
+  agent: { run: 0, rounds: 0, history: [], pending: null, active: false, status: '' },
   // 저장하지 않는 상태
   llm: 'idle', judged: 0, reapplying: false, open: {}, drag: null
 };
@@ -299,12 +311,85 @@ function sortedKeywords() {
   if (state.kwSort === 'desc') list.sort((a, b) => b.localeCompare(a, 'ko'));
   return list;
 }
-function isExcluded(d) { return (state.excludes[d.kw] || []).some((w) => norm(d.title).includes(norm(w))); }
+function isExcluded(d, excludes = state.excludes) { return (excludes[d.kw] || []).some((w) => norm(d.title).includes(norm(w))); }
+function uniqueDeals(deals = allDeals()) {
+  const unique = new Map();
+  for (const deal of deals) if (!unique.has(deal.itemId)) unique.set(deal.itemId, deal);
+  return Array.from(unique.values());
+}
 function cachedJudgment(d) {
   const entry = state.aiJudgments[d.itemId];
   return entry && entry.promptHash === promptHash && entry.keywordKey === JSON.stringify(state.keywords)
     ? entry.result
     : null;
+}
+function answerFilterScore(excludes = state.excludes) {
+  const deals = uniqueDeals();
+  const passed = new Set(allDeals().filter((deal) => !isExcluded(deal, excludes)).map((deal) => deal.itemId));
+  const labeled = deals.filter((deal) => state.answers[deal.itemId] === 'O' || state.answers[deal.itemId] === 'X');
+  const match = labeled.filter((deal) => (state.answers[deal.itemId] === 'O') === passed.has(deal.itemId)).length;
+  return { match, total: labeled.length };
+}
+function agentInput() {
+  const deals = uniqueDeals();
+  const keywordDeals = keywordFilteredDeals();
+  const passed = new Set(keywordDeals.map((deal) => deal.itemId));
+  const labeled = deals.filter((deal) => state.answers[deal.itemId] === 'O' || state.answers[deal.itemId] === 'X');
+  const wrongDeals = labeled.filter((deal) => state.answers[deal.itemId] === 'X' && passed.has(deal.itemId));
+  const keepDeals = labeled.filter((deal) => state.answers[deal.itemId] === 'O');
+  const aiCount = state.llm === 'idle'
+    ? keywordDeals.length
+    : keywordDeals.filter((deal) => cachedJudgment(deal)?.relevant !== false).length;
+  return {
+    keywords: state.keywords.slice(),
+    excludes: Object.values(state.excludes).flat(),
+    wrong: wrongDeals.map((deal) => deal.title),
+    keep: keepDeals.map((deal) => deal.title),
+    wrongIds: new Set(wrongDeals.map((deal) => deal.itemId)),
+    score: answerFilterScore(),
+    counts: { collected: ITEMS.length, keyword: keywordDeals.length, ai: aiCount },
+  };
+}
+function formatAgentScore(score) { return score.total ? `${score.match}/${score.total}` : '—'; }
+function agentGoalReached(score) { return score.total > 0 && score.match * 10 >= score.total * 9; }
+function renderAgentPanel() {
+  const agent = state.agent;
+  const score = answerFilterScore();
+  const supported = LLM_SUPPORTED && !!window.AgentLoop;
+  const goalReached = agentGoalReached(score);
+  const disabled = !supported || !promptHash || running || agent.active || goalReached;
+  const pending = agent.pending;
+  const history = agent.history.map((entry) => `
+    <li class="agent-record">
+      <p class="agent-record-head">${entry.run}차 실행 · ${entry.round}회차 · ${esc(entry.action)}${entry.value ? ` (${esc(entry.value)})` : ''} · ${esc(formatAgentScore(entry.before))} → ${esc(formatAgentScore(entry.after))}</p>
+      <p>${esc(entry.reason || '이유가 없어요')}</p>
+      <p class="agent-record-status">${esc(entry.outcome)}</p>
+    </li>`).join('');
+  return `<section class="box agent-panel" aria-label="키워드 필터 에이전트">
+    <div class="row">
+      <div>
+        <p class="agent-title">키워드 필터 개선</p>
+        <p class="agent-score">정답지 점수 ${formatAgentScore(score)}</p>
+      </div>
+      <div class="group end">
+        <button type="button" class="btn btn-sec on-surface" data-act="agent-run" ${disabled ? 'disabled' : ''}>에이전트 실행</button>
+      </div>
+    </div>
+    ${!supported ? '<p class="agent-status">이 브라우저에서는 AI 에이전트를 사용할 수 없어요.</p>' : ''}
+    ${!promptHash && supported ? `<p class="agent-status">${promptHashError ? `판단 기준을 읽지 못했어요: ${esc(promptHashError)}` : '판단 기준을 확인하고 있어요.'}</p>` : ''}
+    ${goalReached && !agent.status ? '<p class="agent-status">정답지 점수가 9/10 이상이라 멈췄어요.</p>' : ''}
+    ${agent.status ? `<p class="agent-status" role="status">${esc(agent.status)}</p>` : ''}
+    ${pending ? `<div class="agent-proposal" aria-label="에이전트 제안">
+      <p>행동: ${esc(pending.step.action)}</p>
+      <p>값: ${esc(pending.step.value || '—')}</p>
+      <p>이유: ${esc(pending.step.reason || '이유가 없어요')}</p>
+      <div class="agent-actions">
+        <button type="button" class="btn btn-sec on-surface" data-act="agent-approve">승인</button>
+        <button type="button" class="btn btn-sec on-surface" data-act="agent-reject">거절</button>
+      </div>
+    </div>` : ''}
+    ${history ? `<div><p class="agent-history-title">실행 기록</p><ol class="agent-history">${history}</ol></div>` : ''}
+  </section>`;
 }
 function answerStats() {
   let compared = 0;
@@ -370,7 +455,7 @@ function renderTagBox() {
   const excludeTags = state.keywords.flatMap((keyword) => (state.excludes[keyword] || []).map((word) => `
     <span class="exclude-tag">
       <span>${esc(keyword)} · −${esc(word)}</span>
-      <button type="button" class="exclude-remove" data-act="unexclude" data-kw="${esc(keyword)}" data-word="${esc(word)}" aria-label="${esc(keyword)}에서 제외어 ${esc(word)} 삭제">×</button>
+      <button type="button" class="exclude-remove" data-act="unexclude" data-kw="${esc(keyword)}" data-word="${esc(word)}" aria-label="${esc(keyword)}에서 제외어 ${esc(word)} 삭제" ${state.agent.active ? 'disabled' : ''}>×</button>
     </span>`)).join('');
 
   let right = '';
@@ -383,11 +468,11 @@ function renderTagBox() {
   if (!LLM_SUPPORTED) {
     right += `<p class="note">Chrome에서 열면 관심사에 맞는 글만 골라볼 수 있어요</p>`;
   } else if (state.llm === 'on') {
-    right += `<button type="button" class="btn btn-sec on-surface" data-act="llm-off">모든 글 보기</button>`;
+    right += `    <button type="button" class="btn btn-sec on-surface" data-act="llm-off" ${state.agent.active ? 'disabled' : ''}>모든 글 보기</button>`;
   } else {
     const unavailable = !promptHash;
     const label = promptHashError ? '판단 기준을 읽지 못했어요' : unavailable ? '판단 기준 확인 중…' : '관심사에 맞는 글만 보기';
-    right += `<button type="button" class="btn btn-pri" data-act="llm-on" ${state.llm === 'judging' || unavailable ? 'disabled' : ''}>${label}</button>`;
+    right += `<button type="button" class="btn btn-pri" data-act="llm-on" ${state.llm === 'judging' || unavailable || state.agent.active ? 'disabled' : ''}>${label}</button>`;
   }
 
   return `<section class="box" aria-label="키워드">
@@ -396,9 +481,9 @@ function renderTagBox() {
     <div class="exclude-manager">
       <p class="note">키워드별 제외어</p>
       <form class="exclude-form" id="exclude-form" aria-label="키워드별 제외어 관리">
-        <select id="exclude-keyword" aria-label="제외어를 적용할 키워드">${state.keywords.map((keyword) => `<option value="${esc(keyword)}">${esc(keyword)}</option>`).join('')}</select>
-        <input class="exclude-input" id="exclude-word" type="text" autocomplete="off" aria-label="제외할 단어" placeholder="제외할 단어">
-        <button type="submit" class="btn btn-sec on-surface">제외어 추가</button>
+        <select id="exclude-keyword" aria-label="제외어를 적용할 키워드" ${state.agent.active ? 'disabled' : ''}>${state.keywords.map((keyword) => `<option value="${esc(keyword)}">${esc(keyword)}</option>`).join('')}</select>
+        <input class="exclude-input" id="exclude-word" type="text" autocomplete="off" aria-label="제외할 단어" placeholder="제외할 단어" ${state.agent.active ? 'disabled' : ''}>
+        <button type="submit" class="btn btn-sec on-surface" ${state.agent.active ? 'disabled' : ''}>제외어 추가</button>
       </form>
       ${excludeTags ? `<div class="exclude-tags" aria-label="등록된 제외어">${excludeTags}</div>` : ''}
     </div>
@@ -443,8 +528,8 @@ function renderCard(d) {
     <div class="card-head">
       <span class="label">${esc(d.src)}</span>
       <div class="answer-controls above" role="group" aria-label="정답 표시">
-        <button type="button" class="answer-btn${answer === 'O' ? ' active' : ''}" data-act="answer" data-id="${esc(d.itemId)}" data-value="O" aria-label="O: 관심사에 맞는 글" aria-pressed="${answer === 'O'}">O</button>
-        <button type="button" class="answer-btn${answer === 'X' ? ' active' : ''}" data-act="answer" data-id="${esc(d.itemId)}" data-value="X" aria-label="X: 관심사에 맞지 않는 글" aria-pressed="${answer === 'X'}">X</button>
+        <button type="button" class="answer-btn${answer === 'O' ? ' active' : ''}" data-act="answer" data-id="${esc(d.itemId)}" data-value="O" aria-label="O: 관심사에 맞는 글" aria-pressed="${answer === 'O'}" ${state.agent.active ? 'disabled' : ''}>O</button>
+        <button type="button" class="answer-btn${answer === 'X' ? ' active' : ''}" data-act="answer" data-id="${esc(d.itemId)}" data-value="X" aria-label="X: 관심사에 맞지 않는 글" aria-pressed="${answer === 'X'}" ${state.agent.active ? 'disabled' : ''}>X</button>
       </div>
     </div>
     <h3><a class="card-link" href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">${esc(d.title)}</a></h3>
@@ -509,7 +594,7 @@ function updateMore() {
 function render() {
   const oldBoard = document.getElementById('board');
   const scroll = oldBoard ? oldBoard.scrollLeft : 0;
-  app.innerHTML = renderTagBox() + renderSuggestion() + renderBoard();
+  app.innerHTML = renderTagBox() + renderAgentPanel() + renderSuggestion() + renderBoard();
   const board = document.getElementById('board');
   if (board) {
     board.style.scrollBehavior = 'auto';
@@ -544,11 +629,11 @@ function validatedAiValue(value, title) {
 }
 let running = false;
 function runLlm() {
-  if (running || !promptHash) return;
+  if (running || !promptHash) return Promise.resolve(false);
   const deals = keywordFilteredDeals();
   const pending = deals.filter((d) => !cachedJudgment(d));
   showAiCounts(pending.length, deals.length - pending.length);
-  if (!pending.length) { set({ llm: 'on', judged: deals.length }); return; }
+  if (!pending.length) { set({ llm: 'on', judged: deals.length }); return Promise.resolve(true); }
   running = true;
   // 모델 다운로드는 클릭 직후(사용자 활성화가 살아 있을 때)에만 시작돼요 → 어떤 await보다 먼저 호출
   const ready = Promise.all([
@@ -556,10 +641,11 @@ function runLlm() {
     KoTranslate.prepare((p, key) => showAiStatus(`번역 모델(${key}) 다운로드 ${Math.round(p * 100)}%`)),
   ]);
   set({ llm: 'judging', judged: deals.length - pending.length });
-  judge(pending, ready, promptHash, JSON.stringify(state.keywords));
+  return judge(pending, ready, promptHash, JSON.stringify(state.keywords));
 }
 
 async function judge(pending, ready, judgmentPromptHash, keywordKey) {
+  let succeeded = false;
   try {
     await ready;
     showAiStatus('모델 준비 완료 · 판단 중');
@@ -588,6 +674,7 @@ async function judge(pending, ready, judgmentPromptHash, keywordKey) {
     session.destroy();
     set({ llm: 'on', judged: keywordFilteredDeals().length });
     AI.showDiagnosis(aiStatus);
+    succeeded = true;
   } catch (e) {
     console.error(e);
     set({ llm: 'idle' });
@@ -595,6 +682,163 @@ async function judge(pending, ready, judgmentPromptHash, keywordKey) {
   } finally {
     running = false;
   }
+  return succeeded;
+}
+
+function agentStopReason() {
+  if (agentGoalReached(answerFilterScore())) return '정답지 점수가 9/10 이상이라 멈췄어요.';
+  if (state.agent.rounds >= 3) return '3회차까지 실행했어요.';
+  return '';
+}
+function updateAgentRecord(index, patch) {
+  const history = state.agent.history.slice();
+  history[index] = { ...history[index], ...patch };
+  state.agent.history = history;
+}
+function finishAgent(status) {
+  state.agent.active = false;
+  state.agent.pending = null;
+  state.agent.status = status;
+  render();
+}
+async function runAgentLoop(ready = Promise.resolve()) {
+  try {
+    await ready;
+    while (state.agent.active) {
+      const stopReason = agentStopReason();
+      if (stopReason) {
+        finishAgent(stopReason);
+        return;
+      }
+      state.agent.status = '에이전트가 다음 행동을 고르고 있어요.';
+      render();
+      const input = agentInput();
+      const step = await AgentLoop.suggest({
+        keywords: input.keywords,
+        excludes: input.excludes,
+        wrong: input.wrong,
+        keep: input.keep,
+        score: input.score,
+        counts: input.counts,
+      });
+      if (!step || !['add_exclude', 'stop'].includes(step.action)) {
+        throw new Error('에이전트가 올바르지 않은 행동을 반환했어요.');
+      }
+      const round = state.agent.rounds + 1;
+      state.agent.rounds = round;
+      const index = state.agent.history.length;
+      state.agent.history.push({
+        run: state.agent.run,
+        round,
+        action: step.action,
+        value: step.value || '',
+        reason: step.reason || '',
+        before: input.score,
+        after: input.score,
+        outcome: step.action === 'stop' ? '에이전트가 멈추기로 했어요.' : '승인을 기다리고 있어요.',
+      });
+      if (step.action === 'stop') {
+        finishAgent(step.reason || '에이전트가 멈추기로 했어요.');
+        return;
+      }
+      if (step.rejected) {
+        updateAgentRecord(index, { outcome: `검사에서 거절했어요: ${step.why || '제안을 적용할 수 없어요'}` });
+        render();
+        continue;
+      }
+      const pending = { step, index, before: input.score };
+      state.agent.pending = pending;
+      state.agent.status = '제안을 승인하거나 거절해 주세요.';
+      render();
+      return;
+    }
+  } catch (e) {
+    finishAgent(`에이전트 실행에 실패했어요: ${e.message}`);
+  }
+}
+function agentExcludesWith(step) {
+  const input = agentInput();
+  const value = String(step.value || '').trim();
+  const issue = AgentLoop.check(value, {
+    keywords: input.keywords,
+    excludes: input.excludes,
+    wrong: input.wrong,
+    keep: input.keep,
+  });
+  if (issue) throw new Error(`제안을 다시 확인했어요: ${issue}`);
+  const targetKeywords = new Set(allDeals()
+    .filter((deal) => input.wrongIds.has(deal.itemId) && norm(deal.title).includes(norm(value)))
+    .map((deal) => deal.kw));
+  if (!targetKeywords.size) throw new Error('제외어를 적용할 오답 글이 더 이상 없어요.');
+  const excludes = { ...state.excludes };
+  for (const keyword of targetKeywords) {
+    const words = excludes[keyword] || [];
+    if (!words.some((word) => norm(word) === norm(value))) excludes[keyword] = words.concat(value);
+  }
+  return excludes;
+}
+async function applyAgentAction(pending) {
+  state.agent.pending = null;
+  state.agent.status = '제외어를 적용하고 다시 판단하고 있어요.';
+  render();
+  try {
+    const excludes = agentExcludesWith(pending.step);
+    const after = answerFilterScore(excludes);
+    updateAgentRecord(pending.index, {
+      after,
+      outcome: '승인했어요.',
+    });
+    set({ excludes, llm: 'idle' });
+    if (!await runLlm()) {
+      finishAgent('제외어를 적용했지만 AI 판단을 완료하지 못했어요.');
+      return false;
+    }
+    state.agent.status = 'AI 판단을 마쳤어요.';
+    render();
+    return true;
+  } catch (e) {
+    updateAgentRecord(pending.index, { outcome: `적용하지 않았어요: ${e.message}` });
+    finishAgent(`제외어를 적용하지 못했어요: ${e.message}`);
+    return false;
+  }
+}
+function startAgent() {
+  if (state.agent.active || running || !promptHash || !LLM_SUPPORTED || !window.AgentLoop) return;
+  const score = answerFilterScore();
+  if (agentGoalReached(score)) {
+    state.agent.status = '정답지 점수가 9/10 이상이라 멈췄어요.';
+    render();
+    return;
+  }
+  state.agent = {
+    ...state.agent,
+    run: state.agent.run + 1,
+    rounds: 0,
+    pending: null,
+    active: true,
+    status: '에이전트가 입력을 살펴보고 있어요.',
+  };
+  render();
+  const ready = agentInput().wrong.length
+    ? Promise.all([
+      AI.prepare((p) => showAiStatus(`언어 모델 다운로드 ${Math.round(p * 100)}%`)),
+      KoTranslate.prepare((p, key) => showAiStatus(`번역 모델(${key}) 다운로드 ${Math.round(p * 100)}%`)),
+    ])
+    : Promise.resolve();
+  runAgentLoop(ready);
+}
+async function resolveAgentProposal(approved) {
+  const pending = state.agent.pending;
+  if (!state.agent.active || !pending) return;
+  state.agent.pending = null;
+  if (!approved) {
+    updateAgentRecord(pending.index, { outcome: '거절했어요.' });
+    state.agent.status = '제안을 거절했어요. 다음 행동을 살펴보고 있어요.';
+    render();
+    await runAgentLoop();
+    return;
+  }
+  if (await applyAgentAction(pending) && state.agent.active) await runAgentLoop();
 }
 
 /* ────────────────────────── 이벤트 ────────────────────────── */
@@ -628,6 +872,9 @@ document.addEventListener('click', (e) => {
   else if (act === 'more') set({ expanded: !state.expanded });
   else if (act === 'llm-on') runLlm();
   else if (act === 'llm-off') set({ llm: 'idle' });
+  else if (act === 'agent-run') startAgent();
+  else if (act === 'agent-approve') resolveAgentProposal(true);
+  else if (act === 'agent-reject') resolveAgentProposal(false);
   else if (act === 'similar') { state.open[el.dataset.id] = !state.open[el.dataset.id]; render(); }
   else if (act === 'prev') document.getElementById('board').scrollBy({ left: -336, behavior: 'smooth' });
   else if (act === 'next') document.getElementById('board').scrollBy({ left: 336, behavior: 'smooth' });
