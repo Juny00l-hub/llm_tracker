@@ -189,7 +189,7 @@ The screen is a single top-to-bottom flow. No decorative sections, and this orde
 │ Collected n → Keyword m → AI k               │
 │  Sort deals: ending soonest ▾          ←  →  │
 │ ┌────────┐ ┌────────┐ ┌────────┐ ┌──────      │
-│ │ vacuum │ │AirPods │ │Nintendo│ │ …          │  ← kanban board (keyword = column)
+│ │ vacuum O X │ │AirPods O X │ │Nintendo│ │ …   │  ← kanban board (keyword = column)
 │ │ [card] │ │ [card] │ │ [card] │ │            │
 │ │ [card] │ │ [card] │ │        │ │            │
 │ └────────┘ └────────┘ └────────┘ └──────      │
@@ -199,6 +199,7 @@ The screen is a single top-to-bottom flow. No decorative sections, and this orde
 - **Keyword tags**: read-only inclusion keywords from `config.json`. Shows two rows by default and expands with `더보기` (More) when it overflows. The expanded state is persisted.
 - **Exclusion manager**: choose an inclusion keyword, enter a word to exclude from its matching titles, and add it. Each exclusion is removable; exclusions persist in local storage.
 - **Pipeline counts**: above the board, show collected posts, posts passing keyword and exclusion filters, and posts remaining after AI. Show `—` until AI filtering runs.
+- **Answer agreement**: show how many manually labeled posts have a current AI result and how many labels match it.
 - **Kanban board**: one column per keyword. Columns extend horizontally; when they overflow, `←` `→` buttons move one column at a time. A button is disabled when there is nowhere further to go.
 - Repeating equal-width kanban columns is an exception to the "no uniform grid" rule because it reflects the information structure (grouping by keyword). Card heights inside a column vary with content.
 - Max content width is 1200px; only the kanban board scrolls horizontally.
@@ -272,10 +273,12 @@ Korean copy follows Toss's voice & tone guidelines.
 - When keywords are selected, only their columns remain. With no selection, all columns show.
 - Card order within a column follows the deal sort: ending soonest (end date ↑) / most recently started (start date ↓).
 - Pipeline counts above the board show collected → keyword-filtered → AI-filtered totals. Before AI runs, show `—` for the AI count.
+- Answer agreement counts labeled posts with a current AI result and shows how many O/X labels match.
 
 ### Deal Card
-- Structure (top to bottom): source label (`뽐뿌` / `뉴스`, `label-md`) → title (`header-md`, max 2 lines) → dates (start/end, if available) → link to original.
-- The whole card is the link to the original post, opened in a new tab.
+- Structure (top to bottom): source label (`뽐뿌` / `뉴스`, `label-md`) with O/X answer controls → title (`header-md`, max 2 lines) → dates (start/end, if available) → link to original.
+- The card surface opens the original post in a new tab; O/X controls remain independent buttons above the link layer.
+- O marks a post as relevant; X marks it as irrelevant. Clicking the selected mark again clears it. Use neutral ink/surface colors, not the mint accent.
 - No thumbnails: RSS doesn't provide them consistently, and they conflict with the text-first principle.
 - Articles grouped from the same press release show as one card with a collapsible "비슷한 기사 n개" (n similar articles).
 - If a post has no end date, omit the date line. No placeholder like "종료일 없음" (no end date).
@@ -322,6 +325,7 @@ Persist the following in browser storage (localStorage) so they survive closing 
 | Deal sort mode | End date ↑, start date ↓ |
 | Tag box expanded | More/Less state |
 | LLM filter results | Per-item result and `prompt.md` hash |
+| Answer labels | Per-item O/X label |
 | Exclusion words | Per-keyword exclusion list |
 | Dismissed suggestions | So the same suggestion doesn't reappear |
 

@@ -103,6 +103,11 @@
   .col-empty { margin: 0; padding: 8px 4px; font-size: 14px; line-height: 1.55; color: var(--muted); }
 
   .card { position: relative; background: var(--bg); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+  .card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .answer-controls { display: flex; gap: 4px; }
+  .answer-btn { min-width: 28px; height: 26px; padding: 0 6px; border: 0; border-radius: 6px; background: var(--surface); color: var(--muted); font-size: 12px; font-weight: 500; }
+  .answer-btn.active { background: var(--ink); color: var(--bg); }
+  .answer-count { margin: -8px 0 0; font-size: 13px; line-height: 1.5; color: var(--muted); }
   .card h3 { margin: 0; font-size: 16px; font-weight: 800; line-height: 1.45; }
   .card-link { color: var(--ink); text-decoration: none; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .card-link:hover { color: var(--ink); }
@@ -266,14 +271,15 @@ const state = {
   dealSort: saved.dealSort || 'end',                           // end | start
   expanded: !!saved.expanded,                                  // 태그 박스 펼침
   aiJudgments: saved.aiJudgments || {},                      // { itemId: { promptHash, keywordKey, result } }
+  answers: saved.answers || {},                              // { itemId: 'O' | 'X' }
   excludes: saved.excludes || {},                              // { 키워드: [제외어] }
   dismissed: saved.dismissed || [],                            // 닫은 제안 id
   // 저장하지 않는 상태
   llm: 'idle', judged: 0, reapplying: false, open: {}, drag: null
 };
 function persist() {
-  const { keywords, selected, kwSort, dealSort, expanded, aiJudgments, excludes, dismissed } = state;
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ keywordOrder: keywords, selected, kwSort, dealSort, expanded, aiJudgments, excludes, dismissed })); } catch (e) {}
+  const { keywords, selected, kwSort, dealSort, expanded, aiJudgments, answers, excludes, dismissed } = state;
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ keywordOrder: keywords, selected, kwSort, dealSort, expanded, aiJudgments, answers, excludes, dismissed })); } catch (e) {}
 }
 function set(patch) { Object.assign(state, patch); persist(); render(); refreshAiCounts(); }
 
@@ -299,6 +305,18 @@ function cachedJudgment(d) {
   return entry && entry.promptHash === promptHash && entry.keywordKey === JSON.stringify(state.keywords)
     ? entry.result
     : null;
+}
+function answerStats() {
+  let compared = 0;
+  let matched = 0;
+  for (const [itemId, answer] of Object.entries(state.answers)) {
+    if (answer !== 'O' && answer !== 'X') continue;
+    const result = cachedJudgment({ itemId });
+    if (!result || typeof result.relevant !== 'boolean') continue;
+    compared++;
+    if ((answer === 'O') === result.relevant) matched++;
+  }
+  return { compared, matched };
 }
 function isHiddenByLlm(d) { return state.llm !== 'idle' && cachedJudgment(d)?.relevant === false; }
 function dealsFor(kw) {
@@ -420,8 +438,15 @@ function renderSuggestion() {
 function renderCard(d) {
   const open = !!state.open[d.id];
   const aiResult = cachedJudgment(d);
+  const answer = state.answers[d.itemId];
   return `<article class="card">
-    <span class="label">${esc(d.src)}</span>
+    <div class="card-head">
+      <span class="label">${esc(d.src)}</span>
+      <div class="answer-controls above" role="group" aria-label="정답 표시">
+        <button type="button" class="answer-btn${answer === 'O' ? ' active' : ''}" data-act="answer" data-id="${esc(d.itemId)}" data-value="O" aria-label="O: 관심사에 맞는 글" aria-pressed="${answer === 'O'}">O</button>
+        <button type="button" class="answer-btn${answer === 'X' ? ' active' : ''}" data-act="answer" data-id="${esc(d.itemId)}" data-value="X" aria-label="X: 관심사에 맞지 않는 글" aria-pressed="${answer === 'X'}">X</button>
+      </div>
+    </div>
     <h3><a class="card-link" href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">${esc(d.title)}</a></h3>
     ${aiResult ? `<p class="ai-result">가격: ${esc(aiResult.price)} · 할인: ${esc(aiResult.discount)}</p>` : ''}
     ${d.end ? `<span class="label">${esc(d.start)} – ${esc(d.end)}</span>` : ''}
@@ -447,8 +472,10 @@ function renderBoard() {
   }).join('');
   const filteredDeals = keywordFilteredDeals();
   const aiCount = state.llm === 'idle' ? '—' : filteredDeals.filter((deal) => !isHiddenByLlm(deal)).length;
+  const { compared, matched } = answerStats();
   return `<section class="board-wrap" aria-label="할인 소식">
     <p class="filter-count" role="status">수집 ${ITEMS.length}건 → 키워드 ${filteredDeals.length}건 → AI ${aiCount}건</p>
+    <p class="answer-count">정답지 ${compared}건 중 AI와 일치 ${matched}건</p>
     <div class="row">
       <div class="select">
         <select aria-label="소식 정렬" data-act="deal-sort">
@@ -579,6 +606,12 @@ document.addEventListener('click', (e) => {
   const k = chip && chip.dataset.k;
 
   if (act === 'toggle') set({ selected: state.selected.includes(k) ? state.selected.filter((x) => x !== k) : state.selected.concat(k) });
+  else if (act === 'answer') {
+    const answers = { ...state.answers };
+    if (answers[el.dataset.id] === el.dataset.value) delete answers[el.dataset.id];
+    else answers[el.dataset.id] = el.dataset.value;
+    set({ answers });
+  }
   else if (act === 'unexclude') {
     const keyword = el.dataset.kw || k;
     const word = el.dataset.word;
