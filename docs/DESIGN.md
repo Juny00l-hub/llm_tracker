@@ -226,17 +226,14 @@ Korean copy follows Toss's voice & tone guidelines.
 
 | Principle | Rule | Example in this project |
 |---|---|---|
-| 해요체 | All strings use 해요체 | "키워드를 추가해요" |
+| 해요체 | All strings use 해요체 | "검색어는 config.json에서 관리해요" |
 | Active voice | Prefer active over passive | "수집됐어요" → "모았어요" |
-| Positive framing | Reframe blockers as conditions | "결과가 없어요" → "키워드를 추가하면 소식을 모아볼 수 있어요" |
-| Drop excessive honorifics | No ~시겠어요? | "삭제하시겠어요?" → "삭제할까요?" |
+| Positive framing | Reframe blockers as conditions | "결과가 없어요" → "config.json에 검색어를 추가하면 소식을 모아볼 수 있어요" |
 | No noun stacking | Unpack Sino-Korean compounds into verb phrases | "키워드 필터 해제" → "선택 풀기" |
-| Dialog buttons | Left button is always **닫기** (Close), never 취소 (Cancel) | Keyword delete confirm: [닫기] [삭제하기] |
 
 **Common strings**
-- Input placeholder: "관심 있는 상품을 입력하고 엔터를 눌러요"
-- Keyword delete confirm: title "'청소기'를 삭제할까요?", description "이 키워드로 모은 소식도 화면에서 사라져요"
-- Empty state (no keywords): "키워드를 추가하면 할인 소식을 모아볼 수 있어요"
+- Keyword source note: "검색어는 config.json에서 관리해요"
+- Empty state (no keywords): "config.json에 검색어를 추가하면 할인 소식을 모아볼 수 있어요"
 - Empty state (no results for filter): "이 키워드로 모은 소식이 아직 없어요. 15분마다 새로 모아요"
 - LLM judging in progress: "새 소식 12개를 살펴보고 있어요"
 - Browser without LLM support: "Chrome에서 열면 관심사에 맞는 글만 골라볼 수 있어요"

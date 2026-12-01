@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-01T20:20+09:00",
+  "updated": "2026-12-01T20:25+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: 제면기 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
     {
       "id": "pp-76145ae36f",
