@@ -27,7 +27,7 @@
   button, input, select { font-family: inherit; }
   button { cursor: pointer; }
   button:disabled { opacity: .4; cursor: default; }
-  button:focus-visible, select:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
   a { color: var(--ink); }
   a:hover { color: var(--primary-text); }
 
@@ -45,8 +45,19 @@
   .chip.dragging { box-shadow: 0 6px 16px rgba(25, 31, 40, .12); }
   .chip.manual, .chip.manual button.chip-k { cursor: grab; }
   .grip { margin: 0 4px 0 -4px; flex: none; }
-  .chip-k, .chip-ex { height: 32px; padding: 0; border: 0; background: transparent; color: var(--ink); font-size: 13px; font-weight: 500; line-height: 1.5; white-space: nowrap; }
-  .chip-ex { padding-left: 6px; color: var(--muted); }
+  .chip-k { height: 32px; padding: 0; border: 0; background: transparent; color: var(--ink); font-size: 13px; font-weight: 500; line-height: 1.5; white-space: nowrap; }
+  .exclude-manager { display: flex; flex-direction: column; gap: 8px; }
+  .exclude-form { display: flex; flex-wrap: wrap; gap: 8px; }
+  .exclude-form select, .exclude-input { height: 44px; border: 0; border-radius: 12px; background: var(--bg); color: var(--ink); font-size: 14px; }
+  .exclude-form select { min-width: 140px; padding: 0 12px; }
+  .exclude-input { flex: 1 1 180px; min-width: 140px; padding: 0 12px; }
+  .exclude-input::placeholder { color: var(--muted); }
+  .exclude-input:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+  .exclude-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .exclude-tag { display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 4px 0 10px; border-radius: 8px; background: var(--bg); color: var(--muted); font-size: 13px; }
+  .exclude-remove { width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; padding: 0; border: 0; border-radius: 6px; background: transparent; color: var(--muted); font-size: 18px; }
+  .exclude-remove:hover { color: var(--ink); }
+  .filter-count { margin: 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
 
   .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
   .group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
@@ -186,9 +197,10 @@ function allDeals() {
   return list;
 }
 
-function uniqueDeals() {
+function keywordFilteredDeals() {
   const unique = new Map();
   for (const deal of allDeals()) {
+    if (isExcluded(deal)) continue;
     if (!unique.has(deal.itemId)) unique.set(deal.itemId, deal);
   }
   return Array.from(unique.values());
@@ -263,7 +275,7 @@ function persist() {
   const { keywords, selected, kwSort, dealSort, expanded, aiJudgments, excludes, dismissed } = state;
   try { localStorage.setItem(STORE_KEY, JSON.stringify({ keywordOrder: keywords, selected, kwSort, dealSort, expanded, aiJudgments, excludes, dismissed })); } catch (e) {}
 }
-function set(patch) { Object.assign(state, patch); persist(); render(); }
+function set(patch) { Object.assign(state, patch); persist(); render(); refreshAiCounts(); }
 
 /* ────────────────────────── 유틸 ────────────────────────── */
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
@@ -281,7 +293,7 @@ function sortedKeywords() {
   if (state.kwSort === 'desc') list.sort((a, b) => b.localeCompare(a, 'ko'));
   return list;
 }
-function isExcluded(d) { return (state.excludes[d.kw] || []).some((w) => d.title.includes(w)); }
+function isExcluded(d) { return (state.excludes[d.kw] || []).some((w) => norm(d.title).includes(norm(w))); }
 function cachedJudgment(d) {
   const entry = state.aiJudgments[d.itemId];
   return entry && entry.promptHash === promptHash && entry.keywordKey === JSON.stringify(state.keywords)
@@ -332,17 +344,20 @@ function renderTagBox() {
   const manual = state.kwSort === 'manual';
   const chips = sortedKeywords().map((k) => {
     const sel = state.selected.includes(k);
-    const ex = state.excludes[k] || [];
     return `<div class="chip${sel ? ' sel' : ''}${manual ? ' manual' : ''}" data-k="${esc(k)}" ${manual ? 'draggable="true"' : ''}>
       ${manual ? icon.grip : ''}
       <button type="button" class="chip-k" data-act="toggle" aria-pressed="${sel}">${esc(k)}</button>
-      ${ex.length ? `<button type="button" class="chip-ex" data-act="unexclude" aria-label="제외어 ${esc(ex.join(', '))} 빼기">${ex.map((w) => '−' + esc(w)).join(' ')}</button>` : ''}
     </div>`;
   }).join('');
+  const excludeTags = state.keywords.flatMap((keyword) => (state.excludes[keyword] || []).map((word) => `
+    <span class="exclude-tag">
+      <span>${esc(keyword)} · −${esc(word)}</span>
+      <button type="button" class="exclude-remove" data-act="unexclude" data-kw="${esc(keyword)}" data-word="${esc(word)}" aria-label="${esc(keyword)}에서 제외어 ${esc(word)} 삭제">×</button>
+    </span>`)).join('');
 
   let right = '';
   if (state.llm === 'judging') {
-    const total = uniqueDeals().length;
+    const total = keywordFilteredDeals().length;
     right += `<div class="status" role="status"><span>새 소식 ${total}개를 살펴보고 있어요</span><div class="bar"><div style="width:${Math.round(state.judged / total * 100)}%"></div></div></div>`;
   } else if (state.reapplying) {
     right += `<div class="status" role="status"><span>다시 살펴보고 있어요</span></div>`;
@@ -360,6 +375,15 @@ function renderTagBox() {
   return `<section class="box" aria-label="키워드">
     <p class="note">검색어는 config.json에서 관리해요</p>
     <div class="tags${state.expanded ? '' : ' collapsed'}" id="tags">${chips}</div>
+    <div class="exclude-manager">
+      <p class="note">키워드별 제외어</p>
+      <form class="exclude-form" id="exclude-form" aria-label="키워드별 제외어 관리">
+        <select id="exclude-keyword" aria-label="제외어를 적용할 키워드">${state.keywords.map((keyword) => `<option value="${esc(keyword)}">${esc(keyword)}</option>`).join('')}</select>
+        <input class="exclude-input" id="exclude-word" type="text" autocomplete="off" aria-label="제외할 단어" placeholder="제외할 단어">
+        <button type="submit" class="btn btn-sec on-surface">제외어 추가</button>
+      </form>
+      ${excludeTags ? `<div class="exclude-tags" aria-label="등록된 제외어">${excludeTags}</div>` : ''}
+    </div>
     <div class="row">
       <div class="group">
         <button type="button" class="btn-text" id="more" data-act="more" aria-expanded="${state.expanded}" hidden>${state.expanded ? '접기' : '더보기'}${icon.chev(state.expanded)}</button>
@@ -421,7 +445,10 @@ function renderBoard() {
       </div>
     </section>`;
   }).join('');
+  const filteredDeals = keywordFilteredDeals();
+  const aiCount = state.llm === 'idle' ? '—' : filteredDeals.filter((deal) => !isHiddenByLlm(deal)).length;
   return `<section class="board-wrap" aria-label="할인 소식">
+    <p class="filter-count" role="status">수집 ${ITEMS.length}건 → 키워드 ${filteredDeals.length}건 → AI ${aiCount}건</p>
     <div class="row">
       <div class="select">
         <select aria-label="소식 정렬" data-act="deal-sort">
@@ -475,7 +502,7 @@ function showAiCounts(newCount, savedCount) {
   aiCacheCount.textContent = ` · 새로 판단 ${newCount}건 / 저장된 결과 ${savedCount}건`;
 }
 function refreshAiCounts() {
-  const deals = uniqueDeals();
+  const deals = keywordFilteredDeals();
   const savedCount = deals.filter((deal) => cachedJudgment(deal)).length;
   showAiCounts(deals.length - savedCount, savedCount);
 }
@@ -491,7 +518,7 @@ function validatedAiValue(value, title) {
 let running = false;
 function runLlm() {
   if (running || !promptHash) return;
-  const deals = uniqueDeals();
+  const deals = keywordFilteredDeals();
   const pending = deals.filter((d) => !cachedJudgment(d));
   showAiCounts(pending.length, deals.length - pending.length);
   if (!pending.length) { set({ llm: 'on', judged: deals.length }); return; }
@@ -532,7 +559,7 @@ async function judge(pending, ready, judgmentPromptHash, keywordKey) {
       set({ judged: state.judged + 1 });
     }
     session.destroy();
-    set({ llm: 'on', judged: uniqueDeals().length });
+    set({ llm: 'on', judged: keywordFilteredDeals().length });
     AI.showDiagnosis(aiStatus);
   } catch (e) {
     console.error(e);
@@ -552,7 +579,18 @@ document.addEventListener('click', (e) => {
   const k = chip && chip.dataset.k;
 
   if (act === 'toggle') set({ selected: state.selected.includes(k) ? state.selected.filter((x) => x !== k) : state.selected.concat(k) });
-  else if (act === 'unexclude') { const ex = { ...state.excludes }; delete ex[k]; set({ excludes: ex }); }
+  else if (act === 'unexclude') {
+    const keyword = el.dataset.kw || k;
+    const word = el.dataset.word;
+    const excludes = { ...state.excludes };
+    if (word) {
+      excludes[keyword] = (excludes[keyword] || []).filter((item) => item !== word);
+      if (!excludes[keyword].length) delete excludes[keyword];
+    } else {
+      delete excludes[keyword];
+    }
+    set({ excludes });
+  }
   else if (act === 'clear') set({ selected: [] });
   else if (act === 'more') set({ expanded: !state.expanded });
   else if (act === 'llm-on') runLlm();
@@ -567,6 +605,21 @@ document.addEventListener('click', (e) => {
     set({ excludes: ex, reapplying: true });
     setTimeout(() => set({ reapplying: false }), 1400);
   }
+});
+
+document.addEventListener('submit', (e) => {
+  if (e.target.id !== 'exclude-form') return;
+  e.preventDefault();
+  const keyword = document.getElementById('exclude-keyword').value;
+  const input = document.getElementById('exclude-word');
+  const word = input.value.trim();
+  if (!word) return;
+  const current = state.excludes[keyword] || [];
+  if (current.some((item) => norm(item) === norm(word))) {
+    input.select();
+    return;
+  }
+  set({ excludes: { ...state.excludes, [keyword]: current.concat(word) } });
 });
 
 document.addEventListener('change', (e) => {

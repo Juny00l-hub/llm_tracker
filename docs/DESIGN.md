@@ -5,7 +5,8 @@ description: >-
   A desktop web dashboard that collects hot-deal and sale news (Ppomppu hot
   deals, Google News) for keywords the user cares about. Follows Toss's design
   principles (text-first, depth through tone, a single accent color) with a
-  fixed screen structure: keyword input → tag box → kanban board. Avoids
+  fixed screen structure: service header → keyword and exclusion controls →
+  pipeline counts → kanban board. Avoids
   patterns that make a design read as AI-generated (default blue, decorative
   gradients, formulaic section structures).
 
@@ -85,18 +86,17 @@ spacing:
 
 layout:
   content-max-width: 1200px
-  keyword-input-width: 560px
   kanban-column-width: 320px
   kanban-column-gap: 16px
 
 components:
-  keyword-input:
-    backgroundColor: "{colors.surface}"
+  exclusion-input:
+    backgroundColor: "{colors.background}"
     textColor: "{colors.on-surface}"
-    typography: "{typography.body-lg}"
+    typography: "{typography.body-sm}"
     rounded: "{rounded.md}"
-    height: 52px
-    padding: 16px
+    height: 44px
+    padding: 12px
   tag-box:
     backgroundColor: "{colors.surface}"
     rounded: "{rounded.lg}"
@@ -160,7 +160,7 @@ A personal tracker that gathers hot-deal and sale news matching the user's keywo
 - Mint is limited to:
   - Selected keyword tags (`tag-chip-selected`)
   - The single primary action button on the screen (`button-primary`)
-  - The focus ring of the keyword input
+  - The focus ring of the exclusion input
 - **No blue.** Links are ink + underline, or `primary-text` — never blue.
 - **No gradients.**
 - Sources (Ppomppu / News) are distinguished by text labels, not color, to keep the single-accent rule intact.
@@ -180,11 +180,13 @@ The screen is a single top-to-bottom flow. No decorative sections, and this orde
 ```
 ┌──────────────────────────────────────────────┐
 │             Service name (title)             │
-│      [ Keyword input — press Enter to add ]  │  ← top center, like a search bar
 │ ┌──────────────────────────────────────────┐ │
-│ │ [vacuum ×] [AirPods ×] [Nintendo ×] … More ▾│ │  ← tag box (surface)
+│ │ [vacuum] [AirPods] [Nintendo] … More ▾    │ │  ← config keywords (surface)
+│ │ Keyword ▾ [Exclude word] [Add exclusion]  │ │
+│ │ [vacuum · −overseas ×] …                  │ │
 │ │ Sort: A–Z ▾   Clear selection [LLM filter] │ │
 │ └──────────────────────────────────────────┘ │
+│ Collected n → Keyword m → AI k               │
 │  Sort deals: ending soonest ▾          ←  →  │
 │ ┌────────┐ ┌────────┐ ┌────────┐ ┌──────      │
 │ │ vacuum │ │AirPods │ │Nintendo│ │ …          │  ← kanban board (keyword = column)
@@ -194,8 +196,9 @@ The screen is a single top-to-bottom flow. No decorative sections, and this orde
 └──────────────────────────────────────────────┘
 ```
 
-- **Keyword input**: top center, about 560px wide. Looks like a search bar; the placeholder tells users that Enter adds a keyword.
-- **Tag box**: directly below the input. Shows two rows by default and expands with `더보기` (More) when it overflows. The expanded state is persisted.
+- **Keyword tags**: read-only inclusion keywords from `config.json`. Shows two rows by default and expands with `더보기` (More) when it overflows. The expanded state is persisted.
+- **Exclusion manager**: choose an inclusion keyword, enter a word to exclude from its matching titles, and add it. Each exclusion is removable; exclusions persist in local storage.
+- **Pipeline counts**: above the board, show collected posts, posts passing keyword and exclusion filters, and posts remaining after AI. Show `—` until AI filtering runs.
 - **Kanban board**: one column per keyword. Columns extend horizontally; when they overflow, `←` `→` buttons move one column at a time. A button is disabled when there is nowhere further to go.
 - Repeating equal-width kanban columns is an exception to the "no uniform grid" rule because it reflects the information structure (grouping by keyword). Card heights inside a column vary with content.
 - Max content width is 1200px; only the kanban board scrolls horizontally.
@@ -244,16 +247,21 @@ Korean copy follows Toss's voice & tone guidelines.
 
 ## Components
 
-### Keyword Input
-- Enter adds the keyword. If it already exists, don't add it; briefly highlight the existing tag instead.
-- Trim whitespace; ignore empty input.
+### Keyword Source
+- Inclusion keywords come from `config.json` and cannot be changed in the page.
+- Add or remove inclusion keywords by editing `config.json`.
 
 ### Tag Chip
-- Structure: keyword text + `×` button (one icon only, no emoji).
+- Structure: keyword text only.
 - **Click** = toggle selection. Multiple tags can be selected. Selected tags use `tag-chip-selected` (mint background + ink text).
-- **`×`** = opens the delete confirmation dialog. Never deletes immediately.
 - **Drag** = manual ordering. Show the drag-handle cursor only when keyword sort is set to manual.
 - When at least one tag is selected, show a `선택 풀기` (Clear selection) button (`button-secondary`) in the tag box. Clicking a selected tag again also deselects it.
+
+### Exclusion Manager
+- Exclusions belong to one configured keyword and filter matching titles before AI runs.
+- Trim whitespace and ignore empty or duplicate exclusions.
+- Show each exclusion as `keyword · −word` with an `×` button that removes only that exclusion.
+- Persist exclusions in local storage.
 
 ### Tag Box
 - Two rows by default; `더보기 ▾` / `접기 ▴` (More / Less) when it overflows.
@@ -263,6 +271,7 @@ Korean copy follows Toss's voice & tone guidelines.
 - Column title = keyword (`header-lg`) + post count (`label-md`, `on-surface-muted`).
 - When keywords are selected, only their columns remain. With no selection, all columns show.
 - Card order within a column follows the deal sort: ending soonest (end date ↑) / most recently started (start date ↓).
+- Pipeline counts above the board show collected → keyword-filtered → AI-filtered totals. Before AI runs, show `—` for the AI count.
 
 ### Deal Card
 - Structure (top to bottom): source label (`뽐뿌` / `뉴스`, `label-md`) → title (`header-md`, max 2 lines) → dates (start/end, if available) → link to original.
@@ -274,14 +283,14 @@ Korean copy follows Toss's voice & tone guidelines.
 ### Buttons & Dialogs
 - There is exactly one `button-primary` (mint) on the screen: **관심사에 맞는 글만 보기** (the Chrome built-in LLM second-pass filter).
 - Everything else (clear selection, sort, more, ← →) is `button-secondary` or a text button.
-- The only dialog is the keyword delete confirmation: [닫기] on the left, [삭제하기] on the right. Since deletion can't be undone, the right button's text uses `error` (background stays `surface`).
+- Exclusion tags remove only their own word; inclusion keywords remain managed in `config.json`.
 
 ### LLM Filter Button
 - `button-primary` at the bottom right of the tag box. Label: "관심사에 맞는 글만 보기".
 - If the model hasn't been downloaded yet, the first click starts the download. Change the label to "AI 모델 받는 중이에요" and show progress.
 - While judging, show "새 소식 12개를 살펴보고 있어요" next to the button. Filter out cards as soon as each judgment finishes; never leave the screen empty while waiting.
 - While the filter is on, the button becomes "모든 글 보기" (Show all posts, `button-secondary`), so users can compare against the first-pass keyword results.
-- Posts already judged use the cached result and are not judged again.
+- Posts already judged use the cached result when its `prompt.md` hash matches.
 - In browsers without the Chrome built-in LLM, show only the keyword-filter results plus a one-line notice.
 
 ### Keyword Suggestion (keyword-improvement agent)
@@ -293,7 +302,7 @@ Korean copy follows Toss's voice & tone guidelines.
   - Buttons: [닫기] on the left, [적용하기] (Apply) on the right. Both `button-secondary`; the only mint button on the screen stays the LLM filter.
 - Background `surface`, no border. No exclamation icons or yellow — it must not look like a warning.
 - Pressing [적용하기] reruns the filter and looks for the next suggestion based on the new results. Show "다시 살펴보고 있어요" only while this is in progress.
-- Applied exclusion words appear in small text inside the tag chip: `청소기 −해외` (`label-md`, `on-surface-subtle`). Clicking it removes just the exclusion word.
+- Applied exclusion words appear in the exclusion manager as `청소기 · −해외`. Clicking `×` removes just that exclusion word.
 - Suggestions that would require changing the collection keywords (repo config) show guidance instead of an apply button — "repo 설정에서 '청소기'를 '무선청소기'로 바꿔보세요" — with only [닫기]. Never make the page look like it can do something it can't.
 
 ### Icons
@@ -307,20 +316,20 @@ Persist the following in browser storage (localStorage) so they survive closing 
 
 | Item | Contents |
 |---|---|
-| Keyword list | Tags and their order |
+| Keyword list | Read from `config.json`; only tag order is saved |
 | Selected keywords | Multi-selection state |
 | Keyword sort mode | A–Z ↑/↓, manual |
 | Deal sort mode | End date ↑, start date ↓ |
 | Tag box expanded | More/Less state |
-| LLM filter results | Per-keyword cache (so the same post isn't judged twice) |
-| Approved exclusion words | Per-keyword exclusion list |
+| LLM filter results | Per-item result and `prompt.md` hash |
+| Exclusion words | Per-keyword exclusion list |
 | Dismissed suggestions | So the same suggestion doesn't reappear |
 
 ## Do's and Don'ts
 
 **Do**
 - Use mint as a fill only, with ink text on top.
-- Keep the screen order fixed (input → tag box → kanban).
+- Keep the screen order fixed (header → keyword/exclusion controls → pipeline counts → kanban).
 - One primary action: "관심사에 맞는 글만 보기".
 
 **Don't**
