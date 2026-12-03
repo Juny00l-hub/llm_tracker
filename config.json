@@ -1,10 +1,10 @@
 {
-  "keywords": ["아디다스바람막이", "제면기", "요넥스이존"],
+  "keywords": ["패딩", "방콕", "딸기"],
   "ppomppu": {
     "rss": "https://www.ppomppu.co.kr/rss.php?id=ppomppu"
   },
   "google_news": {
-    "queries": ["아디다스 바람막이 할인", "제면기 할인", "요넥스 이존 할인"]
+    "queries": ["패딩 할인", "겨울 방콕", "딸기"]
   },
   "keep_days": 7,
   "max_items": 300
