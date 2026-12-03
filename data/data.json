@@ -1,8 +1,184 @@
 {
-  "updated": "2026-12-03T20:51+09:00",
+  "updated": "2026-12-03T22:17+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-0f8bb2e2b9",
+      "source": "뽐뿌",
+      "title": "[11번가] 카프리썬 오렌지망고 200ml, 40개 (티멤 13,850원/무료)",
+      "shop": "11번가",
+      "price": "티멤 13,850원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753890",
+      "published": "2026-12-03T22:09+09:00"
+    },
+    {
+      "id": "pp-188622604c",
+      "source": "뽐뿌",
+      "title": "[지마켓] 리뉴 후레쉬 500ml 4개 + 증정 (16,980원/무료)",
+      "shop": "지마켓",
+      "price": "16,980원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753889",
+      "published": "2026-12-03T22:06+09:00"
+    },
+    {
+      "id": "pp-1e1a774e6a",
+      "source": "뽐뿌",
+      "title": "[롯데온] 파세코 UV살균 열풍 건조 침구청소기 (46,590원/무료)",
+      "shop": "롯데온",
+      "price": "46,590원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753888",
+      "published": "2026-12-03T22:04+09:00"
+    },
+    {
+      "id": "pp-ac6ef39ed0",
+      "source": "뽐뿌",
+      "title": "[지마켓] 지마켓 에디션 스트레치 치노 팬츠 (19,660원/무배)",
+      "shop": "지마켓",
+      "price": "19,660원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753887",
+      "published": "2026-12-03T22:04+09:00"
+    },
+    {
+      "id": "pp-0fce456a1e",
+      "source": "뽐뿌",
+      "title": "[지마켓] 27년형 전자파 없는 한일의료기 프리미엄 탄소매트 (101,650원/무료)",
+      "shop": "지마켓",
+      "price": "101,650원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753886",
+      "published": "2026-12-03T22:03+09:00"
+    },
+    {
+      "id": "pp-8bf9a64743",
+      "source": "뽐뿌",
+      "title": "[11번가] 26년 사대명가 진품 경기미 10kg 상등급 (25,760원/무료)",
+      "shop": "11번가",
+      "price": "25,760원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753885",
+      "published": "2026-12-03T21:56+09:00"
+    },
+    {
+      "id": "pp-5255fc7a43",
+      "source": "뽐뿌",
+      "title": "[네이버]꼬치어묵 40개세트 + 스프 (12,500원/네멤무배)",
+      "shop": "네이버",
+      "price": "12,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753884",
+      "published": "2026-12-03T21:55+09:00"
+    },
+    {
+      "id": "pp-66c896b3f4",
+      "source": "뽐뿌",
+      "title": "[카카오] 스타벅스 컵커피 200/270/320ml 20컵 (26,840원/무료)",
+      "shop": "카카오",
+      "price": "26,840원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753883",
+      "published": "2026-12-03T21:43+09:00"
+    },
+    {
+      "id": "gn-bae000bd9b",
+      "source": "뉴스",
+      "title": "청년들꽃회, 2027 논산세계딸기산업엑스포 성공 기원 후원금 300만 원 기탁",
+      "shop": "중도일보",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fMTZGSEZDVERRRGRBQS1uX0dCSHBpNm5CSmNOam5mQXl3R0ZBM3oySjZzMXBjVHptcnZwY1BocE5zSy1YajlsUDlpMThGMXV6aTBJZEYxWjk3a3NEQjdVYUszVGQ?oc=5",
+      "published": "2026-12-03T21:34+09:00"
+    },
+    {
+      "id": "pp-12b3f1120b",
+      "source": "뽐뿌",
+      "title": "[롯데온] 크록스 여성 바야 플랫폼 라인드 퍼즈 스트랩 클로그 (49,140원/무료)",
+      "shop": "롯데온",
+      "price": "49,140원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753882",
+      "published": "2026-12-03T21:32+09:00"
+    },
+    {
+      "id": "pp-62a2c16015",
+      "source": "뽐뿌",
+      "title": "[지마켓] 시골김(도시락김 적색) 4g 64봉 (16,560원/무배)",
+      "shop": "지마켓",
+      "price": "16,560원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753881",
+      "published": "2026-12-03T21:28+09:00"
+    },
+    {
+      "id": "pp-fe7484828d",
+      "source": "뽐뿌",
+      "title": "[네이버] 올인뷰 LED 디지털 벽시계 (49,900원/무배)",
+      "shop": "네이버",
+      "price": "49,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753880",
+      "published": "2026-12-03T21:28+09:00"
+    },
+    {
+      "id": "pp-411b05cd5d",
+      "source": "뽐뿌",
+      "title": "[컬리] GAP 키즈 토이 퍼 방한샌들 (12,530원/무료)",
+      "shop": "컬리",
+      "price": "12,530원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753879",
+      "published": "2026-12-03T21:15+09:00"
+    },
+    {
+      "id": "pp-8ec47aadec",
+      "source": "뽐뿌",
+      "title": "[지마켓] 남자 뱀부 드로즈 팬티 3장 (11,440원/무료)",
+      "shop": "지마켓",
+      "price": "11,440원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753878",
+      "published": "2026-12-03T21:02+09:00"
+    },
+    {
+      "id": "pp-3cffc884ff",
+      "source": "뽐뿌",
+      "title": "[네이버] 국내산 스리라차 윙봉 320g 4봉 (18,800원/무료)",
+      "shop": "네이버",
+      "price": "18,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753877",
+      "published": "2026-12-03T21:01+09:00"
+    },
+    {
+      "id": "pp-a038825ef1",
+      "source": "뽐뿌",
+      "title": "[롯데온] 포항 구룡포 특대 햇과메기 5미10쪽(실속야채SET+초장) (16,920원/무료)",
+      "shop": "롯데온",
+      "price": "16,920원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753876",
+      "published": "2026-12-03T20:58+09:00"
+    },
     {
       "id": "pp-cb554446dd",
       "source": "뽐뿌",
@@ -565,6 +741,17 @@
       "published": "2026-12-03T16:16+09:00"
     },
     {
+      "id": "gn-fc0a9ba2f1",
+      "source": "뉴스",
+      "title": "‘2027 논산세계딸기산업엑스포’ 성공 닻 올렸다",
+      "shop": "농축유통신문",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WNDZTNVUtdk9vbkVIcjg3OXhLb3ZVbkhzT0NSX2tYTkNlUXhXOVVMQ3NsTmxNUnpWdDYwYjhoYWpVRDNWaDF2VV9fNkowUkZHV3BDcXh3WGlfMDYxeTdLUU9FaVBwekYt?oc=5",
+      "published": "2026-12-03T15:53+09:00"
+    },
+    {
       "id": "gn-ed0e6e1c6e",
       "source": "뉴스",
       "title": "[포토] 이마트의 마지막 고래잇 페스타…\"한우·딸기 최대 반값\"",
@@ -587,17 +774,6 @@
       "published": "2026-12-03T15:40+09:00"
     },
     {
-      "id": "gn-59edb8b452",
-      "source": "뉴스",
-      "title": "글로벌 이차전지 기업 에노빅스 코리아, 2027논산세계딸기산업엑스포에 3천만원 후원",
-      "shop": "굿뉴스365",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95NWVuU253cV9wUXJBMEx4dW5McFVCYXYwVDNiR0FZYlk3Q1lLTnp3c1E3UlpzZWhKd08tWThYMEowcUoxZnJrZk1UMGl1Yl9sVGRwX1Q0amp5LVc5NU9mcmNmbnAwZzFVVlVvVzBmVXgtNEpXMFE?oc=5",
-      "published": "2026-12-03T15:34+09:00"
-    },
-    {
       "id": "gn-0761197986",
       "source": "뉴스",
       "title": "카카오·제주센터, 소상공인 하루 105분 업무 자동화…딸기 농장 AI 대상",
@@ -606,6 +782,17 @@
       "category": "딸기",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyc2FxZ3VQV0wtQXVZSDQ5b0Nva2ZiU0lKZDM1TFI0TUJBQ3UteTlwdlJTTWFwY2pxa29HaC1FYkExZVVuNzk1MVZCZVVrSU9QR3FBTGZ3MVpPYVRaMmZQemRUcnJRLWxB?oc=5",
+      "published": "2026-12-03T15:34+09:00"
+    },
+    {
+      "id": "gn-59edb8b452",
+      "source": "뉴스",
+      "title": "글로벌 이차전지 기업 에노빅스 코리아, 2027논산세계딸기산업엑스포에 3천만원 후원",
+      "shop": "굿뉴스365",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95NWVuU253cV9wUXJBMEx4dW5McFVCYXYwVDNiR0FZYlk3Q1lLTnp3c1E3UlpzZWhKd08tWThYMEowcUoxZnJrZk1UMGl1Yl9sVGRwX1Q0amp5LVc5NU9mcmNmbnAwZzFVVlVvVzBmVXgtNEpXMFE?oc=5",
       "published": "2026-12-03T15:34+09:00"
     },
     {
@@ -873,6 +1060,17 @@
       "published": "2026-12-03T10:17+09:00"
     },
     {
+      "id": "gn-a53c7071a1",
+      "source": "뉴스",
+      "title": "CCTV로 딸기 익은 정도 보고 예약은 챗봇이, 소상공인 AI 실전 교육 대상에 로콕",
+      "shop": "플래텀(Platum)",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzZ1pkX3NaekpBQ3E4emstZnpVSGtJNjVSbERFRlQwMWYwYm10LWFNY016YnlrV20wR2JaMGRVX2pBVzA5bmVvNg?oc=5",
+      "published": "2026-12-03T10:12+09:00"
+    },
+    {
       "id": "gn-7d3414f239",
       "source": "뉴스",
       "title": "더블트리 바이 힐튼 서울 판교 호텔, ‘스트로베리 애프터눈 티 세트’ 출시",
@@ -937,6 +1135,17 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04QjhSRVZsNmQzamJMUVVkdHRBNDRXVWw0YTgzLWhIU1JkNmVUcGt3eUdNMGlZNEhWNEFiV19XbTFjaVc1YXJKZ2lvd2tjTnJ5RGY3RkVhNXRUWVY0elFZRUlBamprYW83cEJLOQ?oc=5",
       "published": "2026-12-03T09:21+09:00"
+    },
+    {
+      "id": "gn-727f26a58a",
+      "source": "뉴스",
+      "title": "포항 딸기 ‘금실’ 캐나다 첫 수출길 올라…글로벌 신시장 공략",
+      "shop": "OMATE 시니어",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MM1FrVXhZb1M0RjdONTNRbjFqem9zSk9wcWt5dE5ZZnFjMlpCRmRCUXpqa29TS2VCSVR2SnRJd0NtWlJoYldzdmFWQXJERko5Vi0tNlBvQW90bk5mUlI5QXlhMXA?oc=5",
+      "published": "2026-12-03T09:05+09:00"
     },
     {
       "id": "gn-f82f413c00",
@@ -1412,14 +1621,14 @@
       "published": "2026-12-02T09:19+09:00"
     },
     {
-      "id": "gn-74eaeb52bc",
+      "id": "gn-b673b4f551",
       "source": "뉴스",
       "title": "딸기 케이크 사이에 숨은 한국의 맛…나띠가 더한 ‘킥’은? [쿠킹]",
-      "shop": "중앙일보",
+      "shop": "미주중앙일보",
       "price": "",
       "category": "딸기",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HMGRxdFZrZ0h0Zi16U1ZyWk82Z1hTQ0xkTThHMlE4eGoyZGlTT0xNc3dUSzVjbUljMVNjc1Rxbm5FQzJMcUNpOGN6R3BNak1aWWFWSE5B?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBudDFfU0t2dU5WTlhrbEstV1BnTFFRTk1sdml6Nlk5QjRsUE91MWJBTEVpTURPVUJyUlpUeFlaYkdDZk1JODZPOHMxandVQ0ZvQndOMjcteVFOQVNRbjJweXVn?oc=5",
       "published": "2026-12-02T09:00+09:00"
     },
     {
@@ -1850,6 +2059,17 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWRUtFMWQzQmh6OGx4S2t0MWswQmVwT0xkWkViMXpPd3ZzUWxGQUNGNWpwSXJKN190RDFXYnVZNzdFRl8xOVRraG9vdHBfT080NE5nY0FZR2g3VkRnd3g4ZjlWek1DVnN3M2Vz?oc=5",
       "published": "2026-12-01T11:19+09:00"
+    },
+    {
+      "id": "gn-37054b7e7e",
+      "source": "뉴스",
+      "title": "[충남 24시] 충남도, 논산세계딸기산업엑스포 지원협의회 출범",
+      "shop": "시사저널",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJUDVxek8zUWg2bXNzVGxkWEJhdW43ejNtY0FUeXFFM0pHVWMtZVd2TE9PT3l4U0tpYVRKelF5TWR1emNRLTJ1NEJGTWE0b2Rja1NxTm9BSXpvN01wMUNJZmpPM0s4M2kzN20yWlJITzZ5R3fSAXNBVV95cUxQSVA1cXpPM1FoNm1zc1RsZFhCYXVuN3ozbWNBVHlxRTNKR1VjLWVXdkxPT095eFNLaWFUSnpReU1kdXpjUS0ydTRCRk1hNG9kY2tTcU5vQUl6bzdNcDFDSWZqTzNLODNpMzdtMlpSSE82eUd3?oc=5",
+      "published": "2026-12-01T11:13+09:00"
     },
     {
       "id": "gn-3dc4799c4e",
