@@ -149,7 +149,7 @@
   <header>
     <div class="brand">
       <h1>Update Tracker</h1>
-      <p class="last" id="collection-summary" role="status" aria-live="polite">수집: 확인 중 · 사이트 업데이트: 확인 중 · 추가 데이터: 확인 중</p>
+      <p class="last" id="collection-summary" role="status" aria-live="polite">수집 시도: 확인 중 · 사이트 업데이트: 확인 중 · 추가 데이터: 확인 중</p>
       <details class="header-details">
         <summary>상세 정보</summary>
         <div class="header-details-body">
@@ -178,7 +178,6 @@ const DATA_URL = 'data/data.json';
 const PROMPT_URL = 'ai/prompt.md';
 const COLLECTION_RUNS_URL = 'https://api.github.com/repos/Juny00l-hub/llm_tracker/actions/workflows/collect.yml/runs?per_page=1';
 const COLLECTION_DATA_COMMITS_URL = 'https://api.github.com/repos/Juny00l-hub/llm_tracker/commits?path=data/data.json&per_page=1';
-const PAGES_DEPLOYMENT_RUNS_URL = 'https://api.github.com/repos/Juny00l-hub/llm_tracker/actions/workflows/431474315/runs?per_page=10';
 const COLLECTION_STATUS_REFRESH_MS = 5 * 60 * 1000;
 let ITEMS = [];            // data.json의 items 그대로
 let DATA_UPDATED = null;   // data.json의 updated (마지막 수집 시각)
@@ -186,7 +185,6 @@ let configError = null;
 let dataError = null;
 let collectionRun = null;
 let collectionDataCommit = null;
-let lastSuccessfulSiteDeployment = null;
 let collectionStatusError = null;
 let collectionStatusLoading = false;
 let promptHash = null;
@@ -507,10 +505,11 @@ function getAddedDataCount() {
 
 function updateCollectionSummary() {
   const el = document.getElementById('collection-summary');
+  const dataUpdateTime = getRemoteDataCommitTime();
   const siteUpdate = collectionStatusError
     ? '확인 불가'
-    : lastSuccessfulSiteDeployment
-      ? relativeTime(lastSuccessfulSiteDeployment.updated_at)
+    : Number.isFinite(dataUpdateTime)
+      ? relativeTime(dataUpdateTime)
       : collectionStatusLoading ? '확인 중' : '기록 없음';
   let collectionTime = '확인 중';
   let addedData = collectionStatusLoading ? '확인 중' : '—';
@@ -523,8 +522,9 @@ function updateCollectionSummary() {
   } else {
     const runTime = collectionRun.run_started_at || collectionRun.created_at;
     const age = relativeTime(runTime);
+    const trigger = collectionRun.event === 'schedule' ? '예약' : collectionRun.event === 'workflow_dispatch' ? '수동' : 'GitHub Actions';
     const status = workflowStatusLabel(collectionRun);
-    collectionTime = `${age} (${status})`;
+    collectionTime = `${age} (${trigger} · ${status})`;
     if (collectionRun.status !== 'completed') {
       addedData = '수집 중';
     } else {
@@ -533,7 +533,7 @@ function updateCollectionSummary() {
     }
   }
 
-  el.textContent = `수집: ${collectionTime} · 사이트 업데이트: ${siteUpdate} · 추가 데이터: ${addedData}`;
+  el.textContent = `수집 시도: ${collectionTime} · 사이트 업데이트: ${siteUpdate} · 추가 데이터: ${addedData}`;
 }
 
 async function loadCollectionStatus() {
@@ -542,31 +542,25 @@ async function loadCollectionStatus() {
   updateCollectionSummary();
   try {
     const options = { headers: { Accept: 'application/vnd.github+json' }, cache: 'no-store' };
-    const [runsResponse, commitsResponse, deploymentsResponse] = await Promise.all([
+    const [runsResponse, commitsResponse] = await Promise.all([
       fetch(COLLECTION_RUNS_URL, options),
-      fetch(COLLECTION_DATA_COMMITS_URL, options),
-      fetch(PAGES_DEPLOYMENT_RUNS_URL, options)
+      fetch(COLLECTION_DATA_COMMITS_URL, options)
     ]);
     if (!runsResponse.ok) throw new Error(`Actions API: ${runsResponse.status} ${runsResponse.statusText}`);
     if (!commitsResponse.ok) throw new Error(`데이터 기록 API: ${commitsResponse.status} ${commitsResponse.statusText}`);
-    if (!deploymentsResponse.ok) throw new Error(`Pages API: ${deploymentsResponse.status} ${deploymentsResponse.statusText}`);
-    const [runs, commits, deployments] = await Promise.all([
+    const [runs, commits] = await Promise.all([
       runsResponse.json(),
-      commitsResponse.json(),
-      deploymentsResponse.json()
+      commitsResponse.json()
     ]);
-    if (!runs || !Array.isArray(runs.workflow_runs) || !Array.isArray(commits)
-      || !deployments || !Array.isArray(deployments.workflow_runs)) {
+    if (!runs || !Array.isArray(runs.workflow_runs) || !Array.isArray(commits)) {
       throw new Error('GitHub API 응답 형식이 올바르지 않습니다.');
     }
     collectionRun = runs.workflow_runs[0] || null;
     collectionDataCommit = commits[0] || null;
-    lastSuccessfulSiteDeployment = deployments.workflow_runs.find((run) => run.status === 'completed' && run.conclusion === 'success') || null;
     collectionStatusError = null;
   } catch (e) {
     collectionRun = null;
     collectionDataCommit = null;
-    lastSuccessfulSiteDeployment = null;
     collectionStatusError = e.message;
   } finally {
     collectionStatusLoading = false;
