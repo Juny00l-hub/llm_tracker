@@ -19,9 +19,12 @@ jobs:
       - uses: actions/checkout@v5
 
       - name: 수집하기
+        id: collect
         run: python3 collect.py
 
       - name: 수정 시 commit, push
+        env:
+          NEW_ITEMS: ${{ steps.collect.outputs.new_items }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -30,6 +33,6 @@ jobs:
             echo "새 글 없음"
             exit 0
           fi
-          git commit -m "수집: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST"
+          git commit -m "수집: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST (추가 ${NEW_ITEMS}건)"
           git pull --rebase
           git push

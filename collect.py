@@ -8,6 +8,7 @@
 import difflib
 import hashlib
 import json
+import os
 import re
 import sys
 import urllib.parse
@@ -159,6 +160,13 @@ def load_old():
         return [], {}
 
 
+def set_github_output(name, value):
+    output_path = os.environ.get("GITHUB_OUTPUT")
+    if output_path:
+        with open(output_path, "a", encoding="utf-8") as output:
+            output.write(f"{name}={value}\n")
+
+
 def main():
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     keep_days = int(config.get("keep_days", 7))
@@ -195,6 +203,8 @@ def main():
     print(f"뽐뿌 {counts['뽐뿌']}건, 뉴스 {counts['뉴스']}건 가져옴 → 새 글 {fresh}건, 저장 {len(merged)}건")
     for err in errors:
         print(f"[실패] {err['source']}: {err['message']}")
+
+    set_github_output("new_items", fresh)
 
     if errors and not new_items:
         print("모든 수집이 실패해서 data.json을 그대로 둡니다.")
