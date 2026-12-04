@@ -1,8 +1,745 @@
 {
-  "updated": "2026-12-03T22:17+09:00",
+  "updated": "2026-12-04T17:19+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-8e3815e332",
+      "source": "뽐뿌",
+      "title": "[네이버] 주연테크 긱스타 27인치 4K 144hz 모니터 G27U144CM (324,570원/무배)",
+      "shop": "네이버",
+      "price": "324,570원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754084",
+      "published": "2026-12-04T17:13+09:00"
+    },
+    {
+      "id": "pp-114efb1668",
+      "source": "뽐뿌",
+      "title": "[토스쇼핑] 산지직송 제주감귤 중대과 10kg (8,900원/무료)",
+      "shop": "토스쇼핑",
+      "price": "8,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754083",
+      "published": "2026-12-04T17:13+09:00"
+    },
+    {
+      "id": "pp-dd04b264c3",
+      "source": "뽐뿌",
+      "title": "[롯데온] 스파이더 헥센 사파리 퍼 다운자켓 (171,920원/무료)",
+      "shop": "롯데온",
+      "price": "171,920원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754082",
+      "published": "2026-12-04T17:12+09:00"
+    },
+    {
+      "id": "pp-30a5319677",
+      "source": "뽐뿌",
+      "title": "[옥션] 시리얼 후르트링 530g 2개+60g 증정 (10,870원/무료)",
+      "shop": "옥션",
+      "price": "10,870원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754081",
+      "published": "2026-12-04T17:12+09:00"
+    },
+    {
+      "id": "pp-3ecbea87b3",
+      "source": "뽐뿌",
+      "title": "[카카오] 이동식 3단 철제 접이식 트롤리 2개 (29,900원/무료)",
+      "shop": "카카오",
+      "price": "29,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754080",
+      "published": "2026-12-04T17:10+09:00"
+    },
+    {
+      "id": "gn-ba679477cd",
+      "source": "뉴스",
+      "title": "송혜교, 딸기 찹쌀떡 맛에 감탄 \"WOW\"",
+      "shop": "스타뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tSFJHalBGN2daYjhnVmNjZThJZ1FUM2hEWWhTc2pVcjZ3Z0hPU3NEQWFDTWs0c0NDcXREOWU2OUxkRkQtblV3UVJ2cVFnNF9lZE11UEZnN2hXSzd0LUVNVklJR0ZMenBLTUtPd0M3RmRVd3c?oc=5",
+      "published": "2026-12-04T17:10+09:00"
+    },
+    {
+      "id": "pp-c59a6f7c86",
+      "source": "뽐뿌",
+      "title": "[자사몰] 아스트로글라이드 1+1 (25,000원/무배)",
+      "shop": "자사몰",
+      "price": "25,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754079",
+      "published": "2026-12-04T17:09+09:00"
+    },
+    {
+      "id": "pp-347b0becd8",
+      "source": "뽐뿌",
+      "title": "[kt M모바일] 일본 eSIM 로밍 3일 무제한 (0원/무료)",
+      "shop": "kt M모바일",
+      "price": "0원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754078",
+      "published": "2026-12-04T17:09+09:00"
+    },
+    {
+      "id": "pp-537416913d",
+      "source": "뽐뿌",
+      "title": "[지마켓] 봉밀홍삼절편 대용량 300g (21,820원/무료)",
+      "shop": "지마켓",
+      "price": "21,820원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754077",
+      "published": "2026-12-04T17:09+09:00"
+    },
+    {
+      "id": "pp-47844bc62d",
+      "source": "뽐뿌",
+      "title": "[지마켓] 농심 포테토칩 오리지널 60g 20봉 (19,850원/무료)",
+      "shop": "지마켓",
+      "price": "19,850원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754076",
+      "published": "2026-12-04T17:09+09:00"
+    },
+    {
+      "id": "gn-79c9649ec7",
+      "source": "뉴스",
+      "title": "외국인 인플루언서 10명, 논산 딸기·관광 매력 세계에 알린다",
+      "shop": "더팩트",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ySHlWaDU4VXdnT045ZjItbGFKeGZlSzFjYmk0c0VBMEVta1prRnZXNVQ3b3QxS0NSSHFaZjBtOFVNS3ZLM29rSGxNSlE0NXY4NlA3U19kcTZ2YTDSAVZBVV95cUxNNFpkSVlxWHdsQy1OSmVTdWhfQ1k2M19VWTBqaWwyZ1QxQTQ0NWNDMlA1ZUpqU25yZlVsQlJydG0tUFhSX2JqWkM1ZzNON0taeWt5MWFNUQ?oc=5",
+      "published": "2026-12-04T17:07+09:00"
+    },
+    {
+      "id": "pp-fb888c33c8",
+      "source": "뽐뿌",
+      "title": "[네이버] 시나노골드 사과 2kg (4750/무료)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754075",
+      "published": "2026-12-04T17:06+09:00"
+    },
+    {
+      "id": "pp-9254bf99c1",
+      "source": "뽐뿌",
+      "title": "[지마켓] 오리온 초코칩쿠키 256g X5개 (12,880원/무료)",
+      "shop": "지마켓",
+      "price": "12,880원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754074",
+      "published": "2026-12-04T17:05+09:00"
+    },
+    {
+      "id": "pp-87bae3a821",
+      "source": "뽐뿌",
+      "title": "[롯데온] 제스타 향기나는 습기제거제 라벤더향_250g18개입 (13,520원/무료)",
+      "shop": "롯데온",
+      "price": "13,520원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754073",
+      "published": "2026-12-04T17:03+09:00"
+    },
+    {
+      "id": "pp-73d1899fe0",
+      "source": "뽐뿌",
+      "title": "[지마켓] 시리얼 콘푸로스트 600g x 3개 + 증정 60g (11,710원/무료)",
+      "shop": "지마켓",
+      "price": "11,710원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754072",
+      "published": "2026-12-04T17:03+09:00"
+    },
+    {
+      "id": "pp-8bd2ac8828",
+      "source": "뽐뿌",
+      "title": "[11번가] 닥터페퍼 제로 350ml 24캔 (티멤12,640원/무료)",
+      "shop": "11번가",
+      "price": "티멤12,640원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754071",
+      "published": "2026-12-04T17:03+09:00"
+    },
+    {
+      "id": "pp-dec91474e6",
+      "source": "뽐뿌",
+      "title": "[카카오] 데비하우스 대용량 4L 초음파 가습기(14,900원/무료)",
+      "shop": "카카오",
+      "price": "14,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754070",
+      "published": "2026-12-04T17:02+09:00"
+    },
+    {
+      "id": "gn-6cf3879119",
+      "source": "뉴스",
+      "title": "홈플러스 익스프레스, 딸기 중심 겨울철 신선식품·간편식 행사 마련",
+      "shop": "로이슈",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55aGpJSVRGU1FGV0tKeE5kUzFPMXRUTTJvMXJQVnN1dUZxekRGTVhwQXpzME5GOGVlWllYck8tYzVCMVhNbTB2bUU1ZmwwcjN3VkJkdUxBbFlmSWs5Umw4Ql9tU0RqRFV5VXJBZ1VmWFZBUjBxMlVBZEh3?oc=5",
+      "published": "2026-12-04T16:56+09:00"
+    },
+    {
+      "id": "gn-f4831196b8",
+      "source": "뉴스",
+      "title": "딸기·고추·블루베리 농장서 찾은 재배 해법…진주 농업인 376명 수료",
+      "shop": "https://www.newsphere.kr/",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KMlFTcHUxSFcwclhZeENoeHlxR0NNZ0NlRldfTGtUd3dBeFRla3EydnUzSWZEQWQ3ZUQ3UmVvVFFKUUphZzBwYlIxY19sMkhXbjhod0dKd1lPd2lld0ZwNV9McVlNdFUy?oc=5",
+      "published": "2026-12-04T16:55+09:00"
+    },
+    {
+      "id": "gn-f929bb3ac5",
+      "source": "뉴스",
+      "title": "JW 메리어트 동대문, '살롱 드 딸기 × 팬톤' 론칭 파티!",
+      "shop": "국제뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpVmt3anJDcng3ZkdlLTlZV1p0V3JqbGxXcVdhSFBPQXZGQTl0amtGYWxGN1ZtVUFKeHdCVVRnN0RjTWxwYjExdW94anprNDc5ZkU0Z2ZtY0kzRW5zNFZYMHZOQnh3Vk9zWkgxQ0RR?oc=5",
+      "published": "2026-12-04T16:36+09:00"
+    },
+    {
+      "id": "gn-80c3ef6aa5",
+      "source": "뉴스",
+      "title": "겨울 딸기 수요 잡았다···설빙, 생딸기 빙수 일주일 만에 20만개 판매",
+      "shop": "스마트비즈",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHWXdKYm04bVpiWU5IWEU4VzFyY1had3BIOWZiSDAydnJvc3hMcF9ENUFRXzBNajdvM0U1MTBaTXg3SFpaUlM1TGRLVC1TeHc5RFVoZFN3Z3VFTTl4U2h3d1EzaHc4emFuNHZ2dA?oc=5",
+      "published": "2026-12-04T16:27+09:00"
+    },
+    {
+      "id": "gn-528e11456c",
+      "source": "뉴스",
+      "title": "제주형 토마토·딸기 지능형 농장 재배기술 개발 나섰다",
+      "shop": "제주환경일보",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nQ0FTSGRrVFYyNjB5aTBVOGdCRURRUllFZ3R6Z0xNX01BellCYjVmVVZKMDdWSEl1S2lTUmlMdGsybzJKVkl3M3d0dHFCZ2swZzNNcFI5YVoyTWc3WFpYQkFHNWNVVjBQ?oc=5",
+      "published": "2026-12-04T16:19+09:00"
+    },
+    {
+      "id": "gn-f38720c640",
+      "source": "뉴스",
+      "title": "고령딸기, 고숙도 프리미엄 수출로 해외시장 공략",
+      "shop": "칠성고라이프",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zdm5pblBTdDdySDFteGxpTWR3MWZNbEdvdzV6bnFtYlhCak9ic0Q1VmJnaG83XzZfM0Q4ejVpdnJNUlRPSExyWHBkdC1ZRHZxVGN6LWEzRzZWZ1RBUVBDVTc2bVY0eGFRT0FqcjhR?oc=5",
+      "published": "2026-12-04T16:15+09:00"
+    },
+    {
+      "id": "gn-f6e1f1b0d0",
+      "source": "뉴스",
+      "title": "논산세계딸기산업엑스포, 6개국 인플루언서와 해외 관람객 유치 나서",
+      "shop": "농수축산신문",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hOTY4NjFBeVFncjVqT1B5MGZvejZTVml6LVN6X1RrUnlKbjJ5dXhLZ3kxX0NwbW9NQnVsWm9aMTROcTA1TndncUtaaFp1ZnBSTzdJaHNkbW45cFJQX0NUY3pnUE9PLVB6YUVkVg?oc=5",
+      "published": "2026-12-04T16:14+09:00"
+    },
+    {
+      "id": "gn-8fa569716d",
+      "source": "뉴스",
+      "title": "2027논산세계딸기엑스포, 외국인 인플루언서 10명 초청 팸투어",
+      "shop": "뉴스1",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RaXdKVF90bl9WYl8zM0RrdnIweWNFUFNGU1FHdm9vRXRGYTc0UUdXdXV1WnBUVVVJT1B6dE1oQUpQRHFEOEVsWnRwa3Z4YVlEZzJsOUZiWXdwa2IzZ0hScA?oc=5",
+      "published": "2026-12-04T16:13+09:00"
+    },
+    {
+      "id": "gn-02048f5f7b",
+      "source": "뉴스",
+      "title": "2027 논산세계딸기산업엑스포, 세계 6개국 SNS로 해외 관람객 잡는다",
+      "shop": "아주경제",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51YnUxa0E2YklFQ2J0MnB0LWtLSGN6eUdCQnhNMjZQUUhLYnVBVzA0eXF5d2RHVlMzeWt5dzhBdlRXM3JzS3NDTnF3QXpQT2tmMlF1OE1fczl2UdIBWEFVX3lxTE9NOWlFUzRyTjdPVU9WdWZ1WUFQSnJPYXdSS1d4NG9GbS10NDJKTGRUdE8tdk1WeXFfQTlHZFNHTGo3ekdfaEMwblhwLUl5V0hXNXF3dUQ5QWk?oc=5",
+      "published": "2026-12-04T16:12+09:00"
+    },
+    {
+      "id": "gn-838ce001ca",
+      "source": "뉴스",
+      "title": "홈플러스 익스프레스, ‘베리베리 맛잇쇼’ 진행",
+      "shop": "일간대한뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LOGk1Sk9TMTBWTHVLU3llaG13Z19JWlVLekh6aFo3YTB0aTZXcDFTVTgzMnRRSFFJZTU2aERyMDVYTXJlX20wYWl6a214cVkxdEdqV0RWZ28zYnJPc25sOS04Z3RiWkE?oc=5",
+      "published": "2026-12-04T16:12+09:00"
+    },
+    {
+      "id": "gn-9b60e496a2",
+      "source": "뉴스",
+      "title": "고령 딸기, 싱가포르 첫 수출…프리미엄 시장 공략",
+      "shop": "시사포커스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLMko5TTFpc3UwS1BuQVQ0anZxVmx3cV9rUWhWSEZGWElpc0RyQ0Z5MFlmS2dSYWIxTXpDU0pmQ2htNVBoU25kZjNFZHVlOUF0SzNEMkxrZHZqY3g1TE5OZ3h2bGZ2RGVmVWJVQ2JtSQ?oc=5",
+      "published": "2026-12-04T16:08+09:00"
+    },
+    {
+      "id": "gn-cf22008a87",
+      "source": "뉴스",
+      "title": "파리바게뜨, 딸기 듬뿍 '베리밤 케이크' 6종 선봬…19일까지 사전예약 프로모션",
+      "shop": "핀포인트뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qSVBQR0xJN1J5S25QM1p3T2JxdkY4ckpldlMzUmstdkV5RGYwTHgwT1NZTUJLVWNWZ1NaeWI5cDVsWGRKRjdFZzZkNDdRTC11eURQWVI5NkthWjg1WW9GbGlZd2NkdmE4UTVfRkNuUllGamfSAXdBVV95cUxNSEJxQUpCWG9QamRYUnBoY0xXTXlFSEhYUmhfQk1CZ0w2b1lFVlZncmdSSUc2Vkxiei1VM0taSmdTblRxZFRoTzlpUTlWeHZ0Q1lYeFBlVElELTFWT2lfSEgxam9EcXVZOU12UDNVY1pwYXFheTF4RQ?oc=5",
+      "published": "2026-12-04T15:52+09:00"
+    },
+    {
+      "id": "gn-69cfed9674",
+      "source": "뉴스",
+      "title": "논산 딸기엑스포, 6개국 인플루언서 10명 초청 팸투어…엑스포는 2027년 2월 26일 개막",
+      "shop": "한국사회복지저널",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1UWx3MHZSclNQTjBKT29ialczTTc1SHluVUZDNDFEeTQ5VkY0d3dVbmVub1ZPTk9MaDFDOE1YMVdGbl9MS1ROcG05dFdHbnpXV3hrY21HMUtvZU1LQUlqLVVuSlpiUjBoX3hR?oc=5",
+      "published": "2026-12-04T15:51+09:00"
+    },
+    {
+      "id": "gn-99e89a5560",
+      "source": "뉴스",
+      "title": "논산딸기엑스포조직위, 외국인 인플루언서 초청 팸투어",
+      "shop": "뉴시스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xcjFjQ3ZiakQ2YmljNDY0d1Jic1FTaW5FTVZLRzd1MnpJY2R1RUFKdlF3LW1sTGFaQVhIMEtTT1hTZFBwWmpVNjlSQjNZVEg1OVNHZUY0RDJqQW1RTG53N9IBeEFVX3lxTE5sT0hfcU1zcERzQVRDRG1aaFg0QjFMTERoVW50RDR1NjRIN0l4VzdoRldxdVF5Z2h2YXpHdVFYdnFMMi1nM2c3eE9DWHV5LTRnQ3EzVEtxYVNWZmY3ZzNDTUFSSlZGVFVtV21DZlUwMnhMY1FJbWFiUg?oc=5",
+      "published": "2026-12-04T15:39+09:00"
+    },
+    {
+      "id": "gn-4a2db2b6fe",
+      "source": "뉴스",
+      "title": "[푸드·다이닝 트렌드] 이지화이트 브레드, 겨울 한정 '딸기 생크림 보틀케이크' 출시 外",
+      "shop": "베이비뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlbmN2cE1yaWVQY3BfU0VtVlo3XzIzZVllaXlsdnItNzJuc1p5X2tkSkllbURfRXVQdnFpdU9TT0lSNGgzcDFmb2xsc2ZsVnUwYUpIODlNZl92WjNnZjhLWV9xWk14TFh6TjF3dA?oc=5",
+      "published": "2026-12-04T15:33+09:00"
+    },
+    {
+      "id": "gn-4124973708",
+      "source": "뉴스",
+      "title": "논산세계딸기엑스포, 외국인 인플루언서 초청 해외 홍보전",
+      "shop": "프라임경제",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RUjdmSFNGQ2x5NzhKZ0h3R1duTC1idmtzcExBT3pTTmh5bENrOVFISHYwRTlETnlkQjBtc2lJMVFnY2dHQ2FBMTV5Ukl3aklhN05RNzVRc3E5RWluU192ZHEwTEw?oc=5",
+      "published": "2026-12-04T15:26+09:00"
+    },
+    {
+      "id": "gn-9ac7e47a8f",
+      "source": "뉴스",
+      "title": "2027논산세계딸기산업엑스포, 세계인의 시선으로 논산 알린다",
+      "shop": "메가충청뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mWkxId01UVzlLbU1WeEdTdnoyUjFnWDJEYmltTDFlRTNYREpIek9Ua1VmWGdnTDIwV2hRR2c0eU5nZjJCMmcwOXhhbjFRQ2Nnd2tzVW9xNjZXUTk2RVlSTEZlbGwyMlFUZGp0bQ?oc=5",
+      "published": "2026-12-04T15:12+09:00"
+    },
+    {
+      "id": "gn-bbd34efa3b",
+      "source": "뉴스",
+      "title": "고령 금실딸기 ‘90% 고숙도 프리미엄’으로 싱가포르 공략",
+      "shop": "CNB뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZZDFLWHJKYUpFeUdiRkU5aHUwaXdPYm9JU3hBVXpYb05ya0h5NFBxTGFSUXZOMHYwQXFXMTVOeFp1THd3SGFlU1BUejd3WG9fUVpwbWs0OWxWZmZnamxjYjhnYk9lQnpEd25N?oc=5",
+      "published": "2026-12-04T15:09+09:00"
+    },
+    {
+      "id": "gn-6ee057570d",
+      "source": "뉴스",
+      "title": "임실군 오수 귀농인 임시거주시설서 첫 딸기 수확…스마트팜 10동 운영",
+      "shop": "국제뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55VFBBNDY2elhTRTd3enJURWRsc1lCMmUwWkpqSDJDWjlKNU5aeU9VUGtqX0oxYi1IaEl3VGNaWmFSdVJVNEhkOThBdkhVTGd1Z1lzYkZ3UlRXb01FWEFJVnBnUV9PMW5tbE1aOVRR?oc=5",
+      "published": "2026-12-04T15:07+09:00"
+    },
+    {
+      "id": "gn-e62dfe2cee",
+      "source": "뉴스",
+      "title": "논산세계딸기산업엑스포조직위원회, 외국인 인플루언서 초청 홍보전 나섰지만 ‘실효성 검증’은 숙제",
+      "shop": "뉴스파고",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPWVU2UTVTUHpmRGx5NThhblQ3ekVRTDhZUHF5R2xaZS1WeDlKM2xSU0NxNUxkRF9fbVA5XzBtZjdXazds?oc=5",
+      "published": "2026-12-04T15:04+09:00"
+    },
+    {
+      "id": "gn-70f2049d24",
+      "source": "뉴스",
+      "title": "마이요거트립, 제철 딸기 활용한 12월 신메뉴 6종 출시",
+      "shop": "공감신문",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyaXRYbjBMZ3JNZEJMd2JjNndQbFl0enVqQXIzSWp0MEJVMEhocFRWcUU5Y3NJd3h5SDBsSE0wR05sbVc3eE9lSjhLNW1LdVZaLXJrQWp4U25oODJoX2pJUHQ1NkRUYWdv?oc=5",
+      "published": "2026-12-04T14:20+09:00"
+    },
+    {
+      "id": "gn-db15ae3087",
+      "source": "뉴스",
+      "title": "\"주거와 영농 실습 함께 품고 첫 결실\"…임실 오수 귀농인 임시거주시설 스마트팜, 첫 딸기 수확",
+      "shop": "더펜뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkd2pGR1RUZU1ZNGpZQk9tQnFCQlozN1ZGSTZNRGxranJfeVYySEpFVXhTbDcwSENVaXJiT2VJR0tDelV1QkpZV2dWQlhURHVXSmJwNHpFSHNKYUpIak0zVzVBZw?oc=5",
+      "published": "2026-12-04T14:15+09:00"
+    },
+    {
+      "id": "gn-3bd5f627e1",
+      "source": "뉴스",
+      "title": "설빙, 딸기우유얼음으로 겨울 메뉴 차별화…출시 일주일 만에 20만개 판매",
+      "shop": "한국면세뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45cjJycWRLckVENDdES24wRmJsa1hQTERMZnR6em5BamFROUl6elJaa2NxdGd0WWpLS2J3amxscWZMNXB2WGhQM3N3YnQtUnc4Tm9CWVV1UmhIckVKRFhDaWxQNFBoSTZfUUE?oc=5",
+      "published": "2026-12-04T14:10+09:00"
+    },
+    {
+      "id": "gn-9eba662414",
+      "source": "뉴스",
+      "title": "임실군, 오수 귀농인 임시거주시설 스마트팜에서 첫 딸기 수확",
+      "shop": "웹이코노미",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pUGt3WFVHeU9IVXNmNlFkREFBMTF0ZHVjQXFQRUJvTVpiNUF4cmN4UG5RcXMwcXRHaTRMWm1vaWhmTXZva29kQUpWVHcza2dWSHJfY3V6dVFfY1hFODZ4eXZZWGVYbkVnY1c2bDlWem5ndw?oc=5",
+      "published": "2026-12-04T13:49+09:00"
+    },
+    {
+      "id": "gn-e2b81830f9",
+      "source": "뉴스",
+      "title": "논산시, 당도 높은 신품종으로 동남아 겨냥",
+      "shop": "채널A",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mdWl6OG9NYlFQUUlld0l1TWhpMmJRN2JzMDRESnVEN1hPd1FDNGhjQWJkRS1sT2hMcWdBbDhIVm5VSG8tbWVCVUpab1VNVlVBSDlFb29JclZJREtCb2fSAWNBVV95cUxPX0huRGVnVnBwYk9aMnlvTUtzZFUtaFFYcHJPbzBFYVB0OVU4bnRDX2JaRFVRUzhwUlo3YlhaVE9kdnJyY2xWX05Lc1RJUmJDRUxBY2NDM0pOY2lhVnlYVzJ0cXc?oc=5",
+      "published": "2026-12-04T12:47+09:00"
+    },
+    {
+      "id": "gn-10ca40a079",
+      "source": "뉴스",
+      "title": "제주 기후 맞춤형 토마토·딸기 재배법 찾는다",
+      "shop": "제민일보",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oSXlwaU1lQlZxYlpVUy1zV0s5ejdqX2JyYmtWUTJHRmJCd25Ub0VOVFFlczdVWDdiX0g5bzNoalhLUlYyVEpQTlF6N0g5Q2tWNnFrR2pkWXRDdUdYM29NNC1Bb25ha2M?oc=5",
+      "published": "2026-12-04T12:46+09:00"
+    },
+    {
+      "id": "gn-3b6b49fa6f",
+      "source": "뉴스",
+      "title": "파리바게뜨, 돌아온 ‘딸기 폭탄’ 케이크…베리밤 라인업 확대",
+      "shop": "소셜밸류",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PTTQ0NDRRX1V3bWIwc0VadkVjVU55c29CWi1sbUVWdWQ4R0ZrZ0IxYzZoMmdxQlhsNEZqc0ZFS2h2YzhSMGt1VmNBMlhabHZQWWU2bjlKMWQtV2FyYWk1ZnRrRdIBbEFVX3lxTE1CUG05NmVmTEVCbnV3bzB6bWdmTlRBUllEZy05c1I4R1ljWmFFRkpQLTNkd2JIMWstdld5MHlDY3ZQYmo5NjdBMk9jY2dkbFFmbmdrVlRIZE5Zdnh6TlNmbDZkU1IwUFE0UnN2dQ?oc=5",
+      "published": "2026-12-04T12:42+09:00"
+    },
+    {
+      "id": "gn-5ba44d2c7b",
+      "source": "뉴스",
+      "title": "\"딸기 빙수의 계절이 왔다\" 생딸기설빙 출시 7일 만 20만개 판매",
+      "shop": "브레이크뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4zUlBOZzg0UTFMdlpPSWhtSXAyWThNN3NsZU96d2NrVDRWclExQ0R0N0JuemtELUpJbG96TWY2amhQdw?oc=5",
+      "published": "2026-12-04T12:35+09:00"
+    },
+    {
+      "id": "gn-469f8cd106",
+      "source": "뉴스",
+      "title": "경북 고령군, 시범 ‘고숙도 프리미엄 딸기’ 싱가포르 수출",
+      "shop": "이투데이",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93UWUzN1pQOGtsSEVYUEtKNnE2MWktaUtFbzdza0RJZ1I1UWY4NlVXT1hLX194X0ZfZk9TNnV0ekFrakVYSVBhcm5NX0FNTUktQ0lfUw?oc=5",
+      "published": "2026-12-04T12:06+09:00"
+    },
+    {
+      "id": "gn-2a23d60642",
+      "source": "뉴스",
+      "title": "고령군 고숙도 금실 딸기, 싱가포르 프리미엄 시장 공략 본격화",
+      "shop": "대한경제",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BS0tFSXVFN0I1ZXZZMFI3bzE2UlM1RDJBejNreFBFQm9TR2hEYk45ZU4weUdtdmxnZHBxSktUUndaMjZOS3k3SnpNQkJjUURsaHNqUWxLdG5qa0FrUFotbkZGX0dWRXdTMnB2Vzc1OEF6bjBJ?oc=5",
+      "published": "2026-12-04T11:54+09:00"
+    },
+    {
+      "id": "gn-49083364ed",
+      "source": "뉴스",
+      "title": "루이비통, 한국 제철 딸기로 빚은 연말 한정 디저트",
+      "shop": "한국섬유신문",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2MFBRYWpxOHl5Z0VzRFA4eWwzQ1hxSXNHS3BWQktYckJzWUxad1d5NHBLbTdZbEFSV0ZIWTR1bE9QeEowUDZjdmRvTnBfYndJZXhHOVRYQVB3OXNpazF6S3RiRzFveEJM?oc=5",
+      "published": "2026-12-04T11:43+09:00"
+    },
+    {
+      "id": "gn-c932fdcfa2",
+      "source": "뉴스",
+      "title": "파리바게뜨, 시그니처 ‘딸기 폭탄’ 케이크 ‘베리밤’ 출시...라인업 6종으로 확대",
+      "shop": "푸드투데이",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LcnM5WFJKdi1rbEZzRmFZc2JkbEJ0VlY1RUNmb25HNWlyNTNwNVFadnViTTRLc2d3T0N2NENabWo2MGZOdlgtOXh4SEVrbThkVEE5VHBmT0g3X0dKYnptcFIzcXQ1Ylhr?oc=5",
+      "published": "2026-12-04T11:37+09:00"
+    },
+    {
+      "id": "gn-a3f5205a1d",
+      "source": "뉴스",
+      "title": "파리바게뜨, 시그니처 ‘딸기 폭탄’ 케이크 ‘베리밤’ 출시",
+      "shop": "싱글리스트",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45ekhycGlDczhKOVRNVkxtU09kMWxZOGI3NHRBQjBvM2VtcTF3eklIa0QwNlVlNGhOV0pGdklHVnRnd3hvVVBIRHhHWW9aTXRaQmRwMjhHMk41eU9iczAtR21pc21qUQ?oc=5",
+      "published": "2026-12-04T11:37+09:00"
+    },
+    {
+      "id": "gn-4c08485429",
+      "source": "뉴스",
+      "title": "\"보름 만에 25만개 팔렸다\"…올겨울도 '딸기케이크 전쟁'",
+      "shop": "머니투데이",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sVXJqNjlBMUZUaHpJMHRiV0FzZVVSOUhkLTlSM3YzdjVuOU52YWcxeUFXVUY0bmVWLVZ4YlhDS3JCYmJiWUxWNDZ3WVQxTFZ3TGU1VENqcjhtQnFHei1HTTI0RFV2SjM3a1HSAW9BVV95cUxOVXR5YTBKNE54RWRBWUdwclo0ckVPUnNzcU92MUNsbDl2ZUZHdEFITElFNU9ieFFlVnczVThmeVlpMXRQejlVRlhCQ2kyS0RobkctLWZiNWc1ZzdzWVNhazRiSGZ6d2l2dVlmcWxKZlU?oc=5",
+      "published": "2026-12-04T11:36+09:00"
+    },
+    {
+      "id": "gn-aefb6b1240",
+      "source": "뉴스",
+      "title": "달콤한 딸기는 세계로, 따뜻한 나눔은 이웃에게...고령의 12월이 풍성하다",
+      "shop": "프레시안",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsT2ZJSW8zUENZcmFkcjJKcWJNVUZwYXlwZFVnTUw0alRqWW13c0k0RkZBTjBFc0huMlpGeFpWZVRNRnpfSE9xUFMzTFBBREswdm9PNjdZaGlYQjlFcmdPWDFCSjZQeDlqZndF?oc=5",
+      "published": "2026-12-04T11:20+09:00"
+    },
+    {
+      "id": "gn-16dc32f468",
+      "source": "뉴스",
+      "title": "진주시 품목별 그룹 컨설팅, 시설딸기·고추·블루베리 3개 과정 376명 수료",
+      "shop": "국제뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPcmZSV2U1WUQ3b3VuWHdZdnB1OWRZWjhfVlRQSFNhLVFTZngyZktyR0VjM1RjVnlYR2JDMXJLTVNCZ0lGV1lrbzJ6TWl3Sk5Fby1HU0o4YlVvUHBmTG5SaTNLSHpuVWMtVzBvMGRn?oc=5",
+      "published": "2026-12-04T11:08+09:00"
+    },
+    {
+      "id": "gn-2dd30b2f6a",
+      "source": "뉴스",
+      "title": "한빛, 고령산 고숙도 금실 딸기 140㎏ 싱가포르에 시범 수출",
+      "shop": "매일일보",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CcTVGZThDOWVyekNwbkRRWEZhc2tLTTMzYm9zQkVaTUlqTi1jUkhPWThwNHVIQ0xOdkRGYTNxVDFwQTc3V2tkLVZDSXhQeF8yRkxPbi1aT1BiVE5ScDBjdUJrSFI?oc=5",
+      "published": "2026-12-04T10:54+09:00"
+    },
+    {
+      "id": "gn-a5f4fe3c01",
+      "source": "뉴스",
+      "title": "'포항산 딸기' 품질 인정받아 수출량 매년 증가",
+      "shop": "대구MBC",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5Q3cyOTRTaWJMbS04aGpMUkZoS0UxbXBCam0wX25tYlByQ2lYQjNDYVVMcVEtUXo2QVE1bHIwNU8wblpBdlR6VmxDQ1E?oc=5",
+      "published": "2026-12-04T10:42+09:00"
+    },
+    {
+      "id": "gn-40fda9978e",
+      "source": "뉴스",
+      "title": "이지화이트 브레드, 홀리데이 시즌 한정 ‘딸기 생크림 보틀케이크’ 출시",
+      "shop": "바끄로뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jeUwzclFod25Fd2E5R1YzNDJxMnk3VjN1NjJ5d2IyMkZMa2NGSkN4YXpUMlV5MEh3Sm1XSElBd3VmSm11LTZZczZkYnIzRHY5THV2d1ZVdWJDLU1GUkpjWm50dExmSGc?oc=5",
+      "published": "2026-12-04T10:38+09:00"
+    },
+    {
+      "id": "gn-ae303369af",
+      "source": "뉴스",
+      "title": "“제주 기후 맞춤 스마트팜 만든다”… '제주농기원, 토마토·딸기 재배기술 개발'",
+      "shop": "채널제주",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJREVIUE5BenZlcWJyV2EzRXhVOERLVmtwS3NFd2lhd3BHaHJaUFhlbjVVUVNuZEdOVHVuQUFRSmljN3FKSmpfN2FtRnNCMDdOTWV4Rk1lY0hmNGVSNWMzOGN1OERPZUxKSnplN3hkRQ?oc=5",
+      "published": "2026-12-04T10:32+09:00"
+    },
+    {
+      "id": "gn-34f868a04f",
+      "source": "뉴스",
+      "title": "고령 딸기 유통업체 한빛, 대통령상 수상 영예",
+      "shop": "농수축산신문",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FazdpbkZTTm9IZWVReXdCSHpuRnZGTVZJanYtNDlka2NtSUtlRDQ3cWZtNGFZSHI1Nm9rOG5BXzlSYmprNXJGVnVrY3V5TVpteWZJY2tYS2Z1azBhN1ozSDZGX29sN1FUVkhseA?oc=5",
+      "published": "2026-12-04T10:21+09:00"
+    },
+    {
+      "id": "gn-452a5fb8f0",
+      "source": "뉴스",
+      "title": "고령 금실 딸기 140㎏ 싱가포르 수출…고숙도 전략 도입",
+      "shop": "데일리한국",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RMWRWM05keUs2TXdJVk04ZlFPVlZQM21JSEd0MGNjcVJ6dy1Fek1sTmlmU0xHYTJ5UEtwTzM3TzkxckFVUXA4elVqUmhVUzl1OXN3VHlmanhzUXlnSEZxeWxGZkttLW5MQlBQcUdhd9IBc0FVX3lxTE92eWtNdVpvaHpYSzlTVzliSHo0aGFEWFhaendLa1puWUVTTmRnSEJDZ1JVaDNKVGVIWGFCOFNud3ZUX0N1R2tpZVFUdVFOQkh3WExkTkpYZU5TWTlLcVF2MEVJeFJlVlNzTFRQMXFKQVBKOUE?oc=5",
+      "published": "2026-12-04T10:14+09:00"
+    },
+    {
+      "id": "gn-963b389ac1",
+      "source": "뉴스",
+      "title": "설빙, ‘생딸기설빙’ 출시 7일 만에 20만개 판매…전년 대비 2.1배",
+      "shop": "스마트경제",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16ZmRaQjJ4dDNKU1hEczlVYWluNU9qT0NzOHFJYzY2NmRQb2ctVUlOWDhYZ1dqUjU3M1liWFRPeVhhcXhNZVd4REt3UXBUMzg4dE5XMW03Z3RDenNLRk4tbmZoX3NYX0dkYWFtNjlEZw?oc=5",
+      "published": "2026-12-04T10:05+09:00"
+    },
+    {
+      "id": "gn-8e26277a4f",
+      "source": "뉴스",
+      "title": "이마트, 올해 마지막 ‘고래잇 페스타’…한우·딸기 최대 50% 할인",
+      "shop": "뉴시니어",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LR3BBd3dPaWlZMjQzdmFzLTJ6Z3pkM0duWUdMY3p6b0QyWFdRYlBkUjhxc2VtWG1kRXFzWXBzbUF2cWxJa0NTamtLRERtLXNjZGs0emJXRTlWR3FSMlc3elhiTQ?oc=5",
+      "published": "2026-12-04T09:57+09:00"
+    },
+    {
+      "id": "gn-d21886b4f7",
+      "source": "뉴스",
+      "title": "홈플러스 익스프레스, ‘베리베리 맛잇쇼’ 9일까지…딸기 전 품목 2000원 할인",
+      "shop": "뉴스퀘스트",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xcFREYnpFME9yeG1mZzAwVGRSSWh2cXBlX0xVaVBEVUMwWm1wR0ozT3pQMy1JZ1BPV1N3NG1hTUZzX21OY2E0ekZCdzlObkFKSGE0YVNLYjljekZETW1PcDlzYW9zZW1YYVZIUmtaVQ?oc=5",
+      "published": "2026-12-04T09:49+09:00"
+    },
+    {
+      "id": "gn-31e30acf83",
+      "source": "뉴스",
+      "title": "딸기 9900원·한우 반값…홈플러스 익스프레스, 연말 홈파티 수요 공략",
+      "shop": "뉴시스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80VkZDaGRFQ2kzeWRnUUJwLTdNaTFzMkd4dm5uQjloUTBGcDJ4TFZtQkItaV9pLXRTZjdsWDdUWTA3R2RJSVVaSFZXOVM5SjJieTkySTNKQnVJeElnYzktYdIBeEFVX3lxTE1YTkRMUnRtU2NfMC1kMGEwaHJ4Tzh1UGd3WUE3YU93VU9ocGJSdzJFeU1PRlkwd2VObmxHRERaREJva1lpMkk4b0x4RDExejEwSGdEcnFJN004akIwTUlVdjRDZHZzalF0OEg5aDEwY1Rqb1BCUTlZdA?oc=5",
+      "published": "2026-12-04T09:44+09:00"
+    },
+    {
+      "id": "gn-39ada27d78",
+      "source": "뉴스",
+      "title": "“추운 겨울, 어디로 떠나볼까?”…2026년 연말 꼭 가봐야 할 해외여행지 BEST 8",
+      "shop": "유스연합",
+      "price": "",
+      "category": "겨울 방콕",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40eVFtV0RkWERQa3E0Q2VDeWFMZWEzSXRpckVRdVdpZmFLVzlRTkc5RTJYbDlQN1pFV1NiZGRNNXg4bVZVZ3hvVDZ2SDVCcmxtRVFF?oc=5",
+      "published": "2026-12-04T09:23+09:00"
+    },
+    {
+      "id": "gn-84a7f2ed83",
+      "source": "뉴스",
+      "title": "포항 딸기, 해외시장 확대…이번 시즌 20톤 수출 전망",
+      "shop": "코리아포스트 한글판",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tTzBOcDdhMTdteDlDS3QwVlpfeFMxUEswX3RUZkVjWExVZmlNQ0tJZ1VWaE9xSGJoS2dvY0dNaUZOYk5IcklyTDNoU05mNnVmanBIYV95d2RSZjd0bVkybEZtMjdqRlpiLV9nVFhR?oc=5",
+      "published": "2026-12-04T08:30+09:00"
+    },
+    {
+      "id": "gn-bf0216b0af",
+      "source": "뉴스",
+      "title": "청주시, 청원생명딸기 출하 기념 홍보·판촉 행사 개최",
+      "shop": "메가충청뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yWk1Ob3hMbFpISkZ5Ym1CYkJzWG8wY2xqb1lXbHRLSlV0MnFrY3R6RU1Na0JzZ213RU16UnJrc2pTS18wRUo0T1J2aDU3emRndDhkSXBVZTZ2ZFRkZ0tIYTdsMEFwcUxiN3hhVw?oc=5",
+      "published": "2026-12-04T05:13+09:00"
+    },
+    {
+      "id": "gn-c360c88a4a",
+      "source": "뉴스",
+      "title": "연말파티 더 풍성하게…한우·장어·딸기 반값 할인",
+      "shop": "중앙일보",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKU0UwT3V2cjEtZURFVld4NTRuZDVJVVlHOC1QejFSN1RibVo3Wmw4MmRHZkU0U1pvdHg4T2R6SXczdHR5NldtUy1VX3pmaDhSWFNBLTNR?oc=5",
+      "published": "2026-12-04T00:01+09:00"
+    },
     {
       "id": "pp-0f8bb2e2b9",
       "source": "뽐뿌",
@@ -202,6 +939,17 @@
       "published": "2026-12-03T20:46+09:00"
     },
     {
+      "id": "gn-42a256917b",
+      "source": "뉴스",
+      "title": "에노빅스 코리아, 논산딸기엑스포 3천만원 후원...지역상생 '실천'",
+      "shop": "현대경제",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwNjE5NjFFa0dtUGo4cTFYbGJlbzNfUHhza08tTGlXd2lGbU9iNEt0a2Uzd0pMNnlLZGlkRFZpdk5VWi1VVlAyNXlUcTBjbm1iSk9hUERoc29MYm8xWUxKUEgxQlJUY3Exb1JN?oc=5",
+      "published": "2026-12-03T20:38+09:00"
+    },
+    {
       "id": "pp-5f7b781c97",
       "source": "뽐뿌",
       "title": "[11번가] 송병장 대용량 핫팩 150g 30개 (12,900원/무료)",
@@ -398,6 +1146,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753855",
       "published": "2026-12-03T19:50+09:00"
+    },
+    {
+      "id": "gn-5119900e0e",
+      "source": "뉴스",
+      "title": "에노빅스 코리아, 논산세계딸기산업엑스포 성공개최 기원 3000만 원 기탁",
+      "shop": "브레이크뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBYZ05JZ1N6M0R4TWwzTDRoWVRkUEJFSFo3SjJLbVJ1YmVXQXVIMUpCUGFlYWhQakNTdS1pbTZfdEF2UQ?oc=5",
+      "published": "2026-12-03T19:39+09:00"
     },
     {
       "id": "gn-a7bec32e3d",
@@ -708,6 +1467,17 @@
       "published": "2026-12-03T16:51+09:00"
     },
     {
+      "id": "gn-d5126a9f9d",
+      "source": "뉴스",
+      "title": "[사진] 中 단둥 딸기 소개하는 라이브 커머스 진행자",
+      "shop": "동방일보",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sTGxGbERtWXVFU1I5MnVET1k2ZDhkOE9nekl1YVZSZjRRX3pvN3VVR0ZpSk8zNkJMTm5jNHdDdzZILUNLLUJfU3ZKRGplVmhJenFmMm9HMmFhdENhRzNoTEotOXl0SnBTLW9uODB5UGlubVk?oc=5",
+      "published": "2026-12-03T16:50+09:00"
+    },
+    {
       "id": "gn-48b952376e",
       "source": "뉴스",
       "title": "딸기 30여종 디저트에 샴페인·트러플 얹은 케이크… 롯데호텔, 겨울 디저트 승부수",
@@ -862,6 +1632,17 @@
       "published": "2026-12-03T14:49+09:00"
     },
     {
+      "id": "gn-b51f476985",
+      "source": "뉴스",
+      "title": "로로에프엔비, 역대 최대 규모 ‘딸기 페스티벌’ 개막",
+      "shop": "스포츠경향",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmNGUxVGctNzlWMzl1elVBNXRFVnNTWlFXWkZIYXV0ZWprWlBlTHZKdzJ1SUFVN3NuMWpUSG5Ccy1Ia2d3RndlOHNlUERpTml5ZHJWTUc0b3BwLVVWX3fSAWNBVV95cUxPMW1HRUhWRUhla1NEV3BneUtLSzRjR3BDRTFUNnNXLW0wbGY3RlZfSDFiMkNUczRmT2FSV1lfZ2FURXNyZ3NUalNFNTFBb0tJYkZzdmJ6YWItU2lzNUw3b2d0cjg?oc=5",
+      "published": "2026-12-03T14:43+09:00"
+    },
+    {
       "id": "gn-ee951b1abf",
       "source": "뉴스",
       "title": "광도면, ‘집콕 말고 딸기쿡(cook)’ 요리 체험활동 추진",
@@ -959,6 +1740,17 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZWNoZ3dwTWxrM1ZDbkV0ekp4Q3QySHdnUTB0NlNfRGszWk5PSm0tRGk3SWtROFc4eVp1WEJqQjluMkNsdmo1LWNHaTdTcURQbllkUEhrUjNWRDduZFA1VERaZlYzUm1hSTNZRG8wRGs1YXkwalQtTG1WZFRwanJwekplZncybE9BZ2xB?oc=5",
       "published": "2026-12-03T12:06+09:00"
+    },
+    {
+      "id": "gn-8df137eb25",
+      "source": "뉴스",
+      "title": "더그랜드롯데 서울, 내년 4월까지 딸기 활용한 겨울 디저트 프로모션 진행",
+      "shop": "비즈니스포스트",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TN0hlcU9KSHBKOG9DSGtwMEhTMkd1UG5Pa2ZUZ0FmVlktZFNYZlM2UEtuUGJtenZWN0xFczRCUG9TdXZPVXVGdlR4bVIzdW9NYUlpcnhId2x0LXE3c3JzeWp5cmY0aWxrU1dUbmtWVUJjRmc?oc=5",
+      "published": "2026-12-03T11:52+09:00"
     },
     {
       "id": "gn-2270870b59",
@@ -1203,14 +1995,14 @@
       "published": "2026-12-03T06:30+09:00"
     },
     {
-      "id": "gn-918d5068f0",
+      "id": "gn-ef6068e519",
       "source": "뉴스",
       "title": "딸기 시즌이 돌아왔다… 편의점부터 특급호텔까지 프로모션 ‘봇물’",
       "shop": "브릿지경제",
       "price": "",
       "category": "딸기",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ESm54VTFhYlJsWjczVnB3NmdqYUZ5eEF6eUh3SkFxQmFsZ2Y5V3NFa3V5Y1ZYM0gxbzB2WGFFWnNqYnhqTmx2bzRLN1phV1ZJOW5jc1dleFNDQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FZGN3NXMwZVhoSTItY18ybmh6T3pxbFhTZzJDSmc2aWtMNlc3LV8xcmNiT1dsMm9USWdLTWV2MVRNbGJQTURXM296VWxZRW9Wbmd3ZEpCaw?oc=5",
       "published": "2026-12-03T06:01+09:00"
     },
     {
@@ -1566,17 +2358,6 @@
       "published": "2026-12-02T11:35+09:00"
     },
     {
-      "id": "gn-451cad20e0",
-      "source": "뉴스",
-      "title": "이마트, 올해 마지막 고래잇 페스타 개최…한우·딸기 최대 50% 할인",
-      "shop": "파이낸셜신문",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVWUN4UGhtbGlZUjNtSF9QSXFXWGJGdmljRUNTa1Q3SUNSRWdaVDh5eWN4NXVfSzVaU3dxbnJBU3o0MmJ6eWNrUGdjeGtDRTN0SkxiLXZNQ0hMNlpqeEhRYXhERWlCaHZjZnM4?oc=5",
-      "published": "2026-12-02T11:20+09:00"
-    },
-    {
       "id": "gn-466523e64e",
       "source": "뉴스",
       "title": "로로에프엔비, GS25서 대규모 '딸기 페스티벌' 선보여…겨울 딸기 시즌 공략",
@@ -1621,14 +2402,14 @@
       "published": "2026-12-02T09:19+09:00"
     },
     {
-      "id": "gn-b673b4f551",
+      "id": "gn-74eaeb52bc",
       "source": "뉴스",
       "title": "딸기 케이크 사이에 숨은 한국의 맛…나띠가 더한 ‘킥’은? [쿠킹]",
-      "shop": "미주중앙일보",
+      "shop": "중앙일보",
       "price": "",
       "category": "딸기",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBudDFfU0t2dU5WTlhrbEstV1BnTFFRTk1sdml6Nlk5QjRsUE91MWJBTEVpTURPVUJyUlpUeFlaYkdDZk1JODZPOHMxandVQ0ZvQndOMjcteVFOQVNRbjJweXVn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HMGRxdFZrZ0h0Zi16U1ZyWk82Z1hTQ0xkTThHMlE4eGoyZGlTT0xNc3dUSzVjbUljMVNjc1Rxbm5FQzJMcUNpOGN6R3BNak1aWWFWSE5B?oc=5",
       "published": "2026-12-02T09:00+09:00"
     },
     {
@@ -1652,17 +2433,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Kd2tnR2xtUzB1T2ZicXVIRk1CM0lWWFB6TjFRZEI5OGJfcnJoQmE1N0plX3gwdEp6MVJZcGhXOEFMcmpTbEx0eW1xdlByQQ?oc=5",
       "published": "2026-12-02T06:00+09:00"
-    },
-    {
-      "id": "gn-2f00140b91",
-      "source": "뉴스",
-      "title": "고령 딸기 유통업체 ㈜한빛, 대통령상 수상",
-      "shop": "시사뉴스",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Jd1FZTFZ4c2tuZGFuTTlEOV9HVFBIU1pjQ3lJSzdBWVJRZS1GSmxOVWlzQzY5UnVvMGVPMW1zZHRHQjBpbFNVOE1ERlBVcWxBblFqcHAtdUhqMjR3d2lhRnFkOA?oc=5",
-      "published": "2026-12-02T00:49+09:00"
     },
     {
       "id": "gn-65c665b02a",
@@ -2103,6 +2873,17 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9haEJvSV9qSVhRUFhUUE5HUUozUnBtNlo3enpKTE5oTUQ4TmRuZ0dRSUhHTXBFQW9FN2tWWGxKclNFUWRkSk56dmtFUWJqUHozT2duWDBXS3NqVDYtekVNcUFOU2hVYl9t?oc=5",
       "published": "2026-12-01T04:56+09:00"
+    },
+    {
+      "id": "gn-4c1164932f",
+      "source": "뉴스",
+      "title": "논산 딸기 세계화, 653명 지원군 떴다",
+      "shop": "동아일보",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44SjlDUnY4aEJFd1QwXzQ5ZjRmal9rQldlU2tQOUVub1ctaWRtV1FFTWdnWkRDaGZVWDlRRThNcDA5STJXNEt6d3M3YnNua09jQ1BUeUtmay1oX2tCM2M0aFNUM3Z5NWZJSGpWWUhMT2o2RDNUZUHSAWZBVV95cUxNOHB6SVJBLTNJLUstM0VYQjhXSWJsdlpaMkhGOUVSS084eGlVUnY1eUhYQXU0WGpuQno5b2x6NzNpU1BOVkd2b01DOWNpNHF2WC0wTHZNOTdqazlHaW1aazB2X1BmLWc?oc=5",
+      "published": "2026-12-01T04:30+09:00"
     },
     {
       "id": "gn-762586dc48",
