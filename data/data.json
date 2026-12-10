@@ -1,8 +1,189 @@
 {
-  "updated": "2026-12-10T08:22+09:00",
+  "updated": "2026-12-10T20:32+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: 딸기",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-1526686d71",
+      "source": "뽐뿌",
+      "title": "[네이버] 한방순살족발(앞300g)+미니족(앞500g)+매콤소스(100g) (10,900원/무료)",
+      "shop": "네이버",
+      "price": "10,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755609",
+      "published": "2026-12-10T20:16+09:00"
+    },
+    {
+      "id": "pp-fb9e1541a1",
+      "source": "뽐뿌",
+      "title": "[네이버] 오울트리 바나나칩 60g 3+3봉 (10,500원/무료배송)",
+      "shop": "네이버",
+      "price": "10,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755608",
+      "published": "2026-12-10T20:13+09:00"
+    },
+    {
+      "id": "pp-ccba3fb33b",
+      "source": "뽐뿌",
+      "title": "[네이버] 라투랑겔 폴리페놀 엑스트라 버진 올리브 오일 750ml 스페인 유기농, 1개 (10,000원/무배)",
+      "shop": "네이버",
+      "price": "10,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755607",
+      "published": "2026-12-10T20:08+09:00"
+    },
+    {
+      "id": "pp-9f82ff2415",
+      "source": "뽐뿌",
+      "title": "[지마켓] 삼성 2026 mini LED AI TV MH80 189cm(75) KU75MH80AFXKR 144Hz 스탠드 (1,832,100원/무료)",
+      "shop": "지마켓",
+      "price": "1,832,100원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755606",
+      "published": "2026-12-10T20:08+09:00"
+    },
+    {
+      "id": "pp-f70d5fa775",
+      "source": "뽐뿌",
+      "title": "[롯데온] 구룡포 햇과메기 10미(20쪽)+야채세트 (19,890원/무료)",
+      "shop": "롯데온",
+      "price": "19,890원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755605",
+      "published": "2026-12-10T20:06+09:00"
+    },
+    {
+      "id": "pp-0f0b10f6d8",
+      "source": "뽐뿌",
+      "title": "[지마켓]삼성전자 KU85MH75 4K 85인치 MINI LED TV (1,599,000원/무료)",
+      "shop": "지마켓",
+      "price": "1,599,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755604",
+      "published": "2026-12-10T20:02+09:00"
+    },
+    {
+      "id": "pp-8b6d016c55",
+      "source": "뽐뿌",
+      "title": "[지마켓] 제철 국내산 진짜 대방어 필렛 500g (23,080원/무료)",
+      "shop": "지마켓",
+      "price": "23,080원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755603",
+      "published": "2026-12-10T20:00+09:00"
+    },
+    {
+      "id": "pp-7cb54aa5e3",
+      "source": "뽐뿌",
+      "title": "[G마켓] 마이녹셀 맥주효모 로즈PDRN 탈모샴푸 1000ml 2개 +사은품 (17,770원/무배)",
+      "shop": "G마켓",
+      "price": "17,770원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755602",
+      "published": "2026-12-10T20:00+09:00"
+    },
+    {
+      "id": "pp-b35057a63e",
+      "source": "뽐뿌",
+      "title": "[남도장터] 견과류 4종 총 1kg (19,320원/무료배송)",
+      "shop": "남도장터",
+      "price": "19,320원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755601",
+      "published": "2026-12-10T19:57+09:00"
+    },
+    {
+      "id": "pp-4ea4f9cbc9",
+      "source": "뽐뿌",
+      "title": "[네이버] 석류즙 25포 1박스 (2,900원/무료)",
+      "shop": "네이버",
+      "price": "2,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755600",
+      "published": "2026-12-10T19:49+09:00"
+    },
+    {
+      "id": "pp-4ceed6c5c4",
+      "source": "뽐뿌",
+      "title": "[지마켓] 제주도 타이벡 감귤 12브릭스이상 5kg (8,850원/무료)",
+      "shop": "지마켓",
+      "price": "8,850원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755599",
+      "published": "2026-12-10T19:48+09:00"
+    },
+    {
+      "id": "pp-078e6e78b4",
+      "source": "뽐뿌",
+      "title": "[쿠팡]젖산마그네슘  분말 14포 (5,800원/무료)",
+      "shop": "쿠팡",
+      "price": "5,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755598",
+      "published": "2026-12-10T19:42+09:00"
+    },
+    {
+      "id": "pp-1059e7f7b6",
+      "source": "뽐뿌",
+      "title": "[네이버] 오브룸 탑미스트 순환식 가습기 10L+무빙휠 (134,850원/무료)",
+      "shop": "네이버",
+      "price": "134,850원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755597",
+      "published": "2026-12-10T19:39+09:00"
+    },
+    {
+      "id": "pp-9ee58eee53",
+      "source": "뽐뿌",
+      "title": "[토스] 크리넥스 마이비데 물티슈 리필형 46매 12팩(17,890/무료배송)",
+      "shop": "토스",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755596",
+      "published": "2026-12-10T19:33+09:00"
+    },
+    {
+      "id": "pp-acb992c08d",
+      "source": "뽐뿌",
+      "title": "[네이버] 호주 마카다미아 오일500ml (11,700원/무료)",
+      "shop": "네이버",
+      "price": "11,700원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755594",
+      "published": "2026-12-10T19:16+09:00"
+    },
+    {
+      "id": "gn-260502f274",
+      "source": "뉴스",
+      "title": "겨울 패딩 최대 80% 할인…롯데백화점 대전점 11일부터 할인전",
+      "shop": "뉴스1",
+      "price": "",
+      "category": "패딩 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tZVhxQmlfZkdpMUpRSENHenZscG5CVmEyWlJKeENqRHVMZlczX09JRVo2THNIRzlXNW04MjVTTHlWajZucmlEME9RT2JLRU0tbGxPY1J5ZUpoY2F5cDRPcg?oc=5",
+      "published": "2026-12-10T15:43+09:00"
+    },
     {
       "id": "gn-9df899a239",
       "source": "뉴스",
@@ -3126,182 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754545",
       "published": "2026-12-07T11:04+09:00"
-    },
-    {
-      "id": "gn-813fdba981",
-      "source": "뉴스",
-      "title": "충북 청주 청원생명딸기 본격 출하…가수 요요미 축하공연도 눈길",
-      "shop": "농민신문",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HejE4bjZQODR5eG9seUxOSEluRzRhQnRmZUpaeHJ3VDBULUdGeG9fS1JpVnU4ZnliSjZGV0tUTERtUXpaMjVvbkluRGdKQm5qbGcycWhvNURXQQ?oc=5",
-      "published": "2026-12-07T11:02+09:00"
-    },
-    {
-      "id": "gn-453ea0e997",
-      "source": "뉴스",
-      "title": "JW 메리어트 호텔 서울, 논산서 새벽 수확한 딸기로 겨울 미식 선보인다",
-      "shop": "뉴스탭",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iMlhJQkhDdnNKOVNLQlVsMkM0ZG0tXzlzcl83d2lzUmg4OVNVRmF2cTlrSHNxOUxhS1Ezc3VwdTBvaTVxY1ZnVmZPTkFxZlJKVVBKdFU0ZDhoMy1hRmlzcnZZM1pZVGJmYUNSdA?oc=5",
-      "published": "2026-12-07T11:02+09:00"
-    },
-    {
-      "id": "pp-2a8ca64a05",
-      "source": "뽐뿌",
-      "title": "[지마켓] 오뚜기 인기 컵라면(진라면 매운맛6+순한맛6+열라면6+참깨라면6) (15,350원/무료)",
-      "shop": "지마켓",
-      "price": "15,350원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754544",
-      "published": "2026-12-07T11:01+09:00"
-    },
-    {
-      "id": "pp-ce98fe9409",
-      "source": "뽐뿌",
-      "title": "[카카오톡딜] 스팀 아이마스크 10매입 꿀잠 온열안대 (총 40매) (8,910원~)",
-      "shop": "카카오톡딜",
-      "price": "8,910원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754543",
-      "published": "2026-12-07T11:00+09:00"
-    },
-    {
-      "id": "pp-84f579a0dc",
-      "source": "뽐뿌",
-      "title": "[네이버] 락앤락 비스프리8종 밀폐용기 10개 (35,200원/무배)",
-      "shop": "네이버",
-      "price": "35,200원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754542",
-      "published": "2026-12-07T10:59+09:00"
-    },
-    {
-      "id": "pp-af82a756e7",
-      "source": "뽐뿌",
-      "title": "[카카오] 로얄슈미츠 프리미엄 IH 저압 압력솥 7L (28,900원/무료)",
-      "shop": "카카오",
-      "price": "28,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754541",
-      "published": "2026-12-07T10:55+09:00"
-    },
-    {
-      "id": "pp-84b464d6e2",
-      "source": "뽐뿌",
-      "title": "[오늘의집] 맥반석 구운란 대란 60구 (13,902원/무료)",
-      "shop": "오늘의집",
-      "price": "13,902원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754540",
-      "published": "2026-12-07T10:55+09:00"
-    },
-    {
-      "id": "pp-ee25cdddea",
-      "source": "뽐뿌",
-      "title": "[하프스토어] [독일 제너] 오펜 인덕션 에그팬 18CM (12,900원/무료)",
-      "shop": "하프스토어",
-      "price": "12,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754539",
-      "published": "2026-12-07T10:54+09:00"
-    },
-    {
-      "id": "pp-cc0e1799bf",
-      "source": "뽐뿌",
-      "title": "[카카오톡딜] 탑텐 겨울 준비 특가! 후드/패딩/스웨터/웜팬츠 외 7,900원 ~",
-      "shop": "카카오톡딜",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754538",
-      "published": "2026-12-07T10:52+09:00"
-    },
-    {
-      "id": "pp-853cce5e5f",
-      "source": "뽐뿌",
-      "title": "[G마켓] 버거킹 불고기와퍼주니어+와퍼주니어+콜라R+콜라R (7,300원/무료)",
-      "shop": "G마켓",
-      "price": "7,300원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754537",
-      "published": "2026-12-07T10:47+09:00"
-    },
-    {
-      "id": "gn-3617633b96",
-      "source": "뉴스",
-      "title": "롯데마트, 과일 매출 1위 '한판 딸기' 물량 늘린다",
-      "shop": "머니투데이",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBdE9GaUl6Y2Z6M1h0N3FtdW1vcnljWE10VjdqWlU3UWdiamR1MUdnRWdObkZXNlNlc0t3VkFiM1JWX0oxMWFMdjVjM2NjS2R5aUZReUczaXlQMEFKRTg1SjhoZkZEZUVnUGfSAW9BVV95cUxNU2prcUtiWVQxZHl5eFk3Yzg1eHZVcWJMWjJOVEo5RFBmZG5HQ2RhX1hVNHpGaFNMem1qVWNMa1J0cmlGNjNPZGJaZm1XZjBUQ1NtQTZoWFlzdUhEYjUwTnduVW56dm1zSlBZVmtHQU0?oc=5",
-      "published": "2026-12-07T10:40+09:00"
-    },
-    {
-      "id": "gn-2ce3b7ae3f",
-      "source": "뉴스",
-      "title": "내 손으로 빚는 달콤한 성탄절, 장성 딸기 케이크",
-      "shop": "장성투데이",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WSGl3VG0wbDVEb3d4V0ltaldpXzJPXzdCOEQ1MUhmX2NoRGVDWGRGYWhNN0lCbDF4Q2FMbFJQU21YdHlrR0hQN2RCc2owYi1YTURUOVU4d3FCNFVCM1Jodm5iZER1Z1QtaDBV?oc=5",
-      "published": "2026-12-07T10:13+09:00"
-    },
-    {
-      "id": "gn-7dc7573116",
-      "source": "뉴스",
-      "title": "롯데마트, ‘한판 딸기’ 품질 차별화…겨울 딸기 물량 확대",
-      "shop": "인더뉴스",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rejVXVUJkdnZZRVBESkRDYnlzSnUwRDluanc5RXRXUDdUcUhkNEFFVXgwSDlPMWJNXzhUSHJ4S1p3OEozTm4zYkxBQ0M4Z3hmSEYxczhNN2owX3E2MW8ybzlsaHA?oc=5",
-      "published": "2026-12-07T10:13+09:00"
-    },
-    {
-      "id": "gn-6d0c8dacc9",
-      "source": "뉴스",
-      "title": "‘한판 딸기’로 품질 차별화···롯데마트, 겨울 과일 시장 공략 나선다",
-      "shop": "이뉴스투데이",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iYVhGRW1YekRpOG9obEFHLXFScmtJd3ZBZklGVHZFRlJJV0NhYzVURkNmX3NTRnZaZEwxRUdtOE1Sc3Z5WXR2Y2MxVzBKb05KTktydGRVVnRma1g4TWRZMktIOG1VLVpONEFqVmJsY2zSAXRBVV95cUxOMXh6UURHUEdXS0ltcVNxRE90dDJ4WHA3R1E4WXhRWVphNTlGaXNZSnpMU3hSS0h2UkJvcFE0ZzQyc2Y3blgweWsxaU55djBwZWNoMGlJYlpPd2w3ZkdpREU2SWZ2VmExRzYzNUx6UWVicm5mag?oc=5",
-      "published": "2026-12-07T10:05+09:00"
-    },
-    {
-      "id": "gn-3c0e5f5b9d",
-      "source": "뉴스",
-      "title": "[똑똑한쇼핑] 롯데마트, 신세계몰, G마켓, 11번가, 에이블리, 지그재그, 신세계백화점, 한섬, LF 헤지스, 무신사 스탠다드",
-      "shop": "에너지경제신문",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RN1JyNVMzYUVoYU9wSTY1cTd3SlJ1R1ZwQ3FidnlzY0M0cnc4UDJTZTM1TjJUZlB2aWN2T0RGUFMxSnBnOU5ac0RsYVRUY2NIdjVMd0ZsdTM0R0x6dno4U09hOA?oc=5",
-      "published": "2026-12-07T10:00+09:00"
-    },
-    {
-      "id": "gn-79d9909aa7",
-      "source": "뉴스",
-      "title": "롯데마트, ‘한판 딸기’ 품질 강화로 겨울 과일 시장 공략",
-      "shop": "글로벌뉴스통신GNA",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fVVQ0M01KZkswLUJneFlQN3M1aHhNeDNvZWY4ODJJcU5LSTBhMUplMThTYWxxd0E2X215VXRQTU40a2NMMHZVSWdJU2NBcUdmRGVYMEZJN1F6NE8tWk1YT2N3ZG9YWXlSeGFjUF9tM0Z4SHNu?oc=5",
-      "published": "2026-12-07T09:48+09:00"
     }
   ]
 }
