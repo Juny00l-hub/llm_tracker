@@ -1,8 +1,43 @@
 {
-  "updated": "2026-12-18T04:24+09:00",
+  "updated": "2026-12-18T08:01+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: 패딩 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "뉴스: 겨울 방콕",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "뉴스: 딸기",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-0e945bd29b",
+      "source": "뽐뿌",
+      "title": "[종근당건강몰]락토핏 코어 360일분+30포 외 아임비타 이뮨샷 모니모링크(39,548원/무료)",
+      "shop": "종근당건강몰",
+      "price": "39,548원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757341",
+      "published": "2026-12-18T06:43+09:00"
+    },
+    {
+      "id": "pp-404c0561ba",
+      "source": "뽐뿌",
+      "title": "[스팀] Train Simulator Classic DLC 외 (무료/무료)",
+      "shop": "스팀",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757340",
+      "published": "2026-12-18T04:33+09:00"
+    },
     {
       "id": "pp-b916cbd590",
       "source": "뽐뿌",
@@ -3280,28 +3315,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JSDBJRUFLTXYtNUR0eUVNVlJCbGFXQTdvRUpVU0xxRzQxeU9BRkxSTmxZZGNJeFl1amhGT1VoUVJXSzZGblBYS3JyQjA0OVQxVUhZWjJ5aDZ1QQ?oc=5",
       "published": "2026-12-14T15:02+09:00"
-    },
-    {
-      "id": "gn-65bdd598d8",
-      "source": "뉴스",
-      "title": "르메르디앙 서울 명동, 프리미엄 글로벌 퀴진과 딸기 디저트 뷔페가 어우러진 미식 축제 선사",
-      "shop": "ACROFAN",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNUl9DemhGY0VvQ1lVMldBdE1mYlN2Z2lzb2ZCSXJGN3VCai11elJROUh1aVNzbTBnaTFuYWhWLU1VaXF1MmFxOUNEV2dJMWZmM0hCTGRnS2cwaVk?oc=5",
-      "published": "2026-12-14T14:54+09:00"
-    },
-    {
-      "id": "gn-b10423c126",
-      "source": "뉴스",
-      "title": "논산시의회, 농업정책 실효성·딸기엑스포 지역상생 집중 점검",
-      "shop": "농수축산신문",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oNGdGNVFWWncySG02aXJnYTRPbTNZU2hhRXlmeUFIYlc4c3RxdW1sUncxWHRDem1LNUJNcU8tdmRrS3ZBaWJtcTV6eGFpMFhnLU1PRGxPdmIxdmJTMFBuWm5WWVFjdEppdXVCUA?oc=5",
-      "published": "2026-12-14T14:52+09:00"
     }
   ]
 }
