@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-20T03:45+09:00",
+  "updated": "2026-12-20T06:45+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-6658e6bf84",
+      "source": "뽐뿌",
+      "title": "[네이버] 북앤라이프 도서문화상품권 5만원권 (46,350원/무료)",
+      "shop": "네이버",
+      "price": "46,350원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757675",
+      "published": "2026-12-20T03:47+09:00"
+    },
     {
       "id": "gn-8247a28df0",
       "source": "뉴스",
@@ -233,6 +244,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757656",
       "published": "2026-12-19T21:59+09:00"
+    },
+    {
+      "id": "gn-aa583f8697",
+      "source": "뉴스",
+      "title": "통째로 딸기 모찌, 70g, 6개입, 2박스",
+      "shop": "toss.im",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBQU3ZTdjZoYndFVUtweXRidGQxcVY5b0k5dkQ1Z0FHQkNqOUZoeHN6STN5MUEtbXRjT05QcEVfeHo?oc=5",
+      "published": "2026-12-19T21:36+09:00"
     },
     {
       "id": "pp-779a9407cc",
@@ -3280,28 +3302,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mMzJlNnVPbVpMaWw4U1RLSG1sdDNYMDUxV0Q4bjZRVkt0ejVSZHMwSUxuaWFyeDZzcWFLZlFheVhia1dqV1duSGRlMElzajZWV3QtTTVRRFVyMjA4eENFUk1BSEV0MGZmMndvTVl3?oc=5",
       "published": "2026-12-16T13:49+09:00"
-    },
-    {
-      "id": "gn-2591525e02",
-      "source": "뉴스",
-      "title": "양구군, 새 명품 '겨울 딸기' 본격 출하",
-      "shop": "일간투데이",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzZFlkeTFhQkJGdV9wdnpZTjV1RDF5ZlBzVVNTRDhMX3pZRHFGRkxmVXZDY01ESjdRQzdQVWZfdm9OVF9wM1VlMG5DalBJWk9ER0kxRUFaZTIwQWc3XzJLdXBMM1gzZWNxdzF3?oc=5",
-      "published": "2026-12-16T13:46+09:00"
-    },
-    {
-      "id": "gn-87062453f3",
-      "source": "뉴스",
-      "title": "논산딸기엑스포 무대 채울 지역예술공연 53개 팀 선정",
-      "shop": "충청타임즈",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kNnFzNGVvV0o4dUZOT0FIZldGc0lBZ2YzWU5aLW9aczdKcW1wV0RZZWg3MW9ISEdJZ2RYYkdNTFJmbGNTRXdpb0dRRjV5dTZrbmlDemY1TTluOHk3Nm5KSHNnSnBTWnBi?oc=5",
-      "published": "2026-12-16T13:40+09:00"
     }
   ]
 }
