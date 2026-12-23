@@ -1,8 +1,107 @@
 {
-  "updated": "2026-12-24T00:09+09:00",
+  "updated": "2026-12-24T05:47+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-281c5bc429",
+      "source": "뽐뿌",
+      "title": "[에픽게임즈] Fortune Seller (무료/무료)",
+      "shop": "에픽게임즈",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758648",
+      "published": "2026-12-24T01:00+09:00"
+    },
+    {
+      "id": "pp-45b75291c1",
+      "source": "뽐뿌",
+      "title": "[GS샵] 물걸레청소포 30시트 X 4팩 + 밀대 (10,900원/무료)",
+      "shop": "GS샵",
+      "price": "10,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758647",
+      "published": "2026-12-24T00:37+09:00"
+    },
+    {
+      "id": "pp-c714af9c72",
+      "source": "뽐뿌",
+      "title": "[지마켓] 강화도 순무김치 1kg (10,240원/무배)",
+      "shop": "지마켓",
+      "price": "10,240원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758646",
+      "published": "2026-12-24T00:31+09:00"
+    },
+    {
+      "id": "pp-7c583eda26",
+      "source": "뽐뿌",
+      "title": "[패션플러스] 풋볼스탠다드 패딩 맨투맨 팬츠 기획전 (34,500원~/무료)",
+      "shop": "패션플러스",
+      "price": "34,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758645",
+      "published": "2026-12-24T00:28+09:00"
+    },
+    {
+      "id": "pp-dc90eb9a44",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 아이깨끗해 핸드워시 리필 1.8L+용기 250ml + 250ml 공용기 증정 (9,984원/무료)",
+      "shop": "오늘의집",
+      "price": "9,984원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758644",
+      "published": "2026-12-24T00:26+09:00"
+    },
+    {
+      "id": "pp-f643ebeeb4",
+      "source": "뽐뿌",
+      "title": "[G마켓] 도브 바디워시 1L 3개 (11,520원/무료)",
+      "shop": "G마켓",
+      "price": "11,520원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758643",
+      "published": "2026-12-24T00:23+09:00"
+    },
+    {
+      "id": "pp-6b9811ea9f",
+      "source": "뽐뿌",
+      "title": "[네이버]켈로그 프로틴 그래놀라 제로슈거 다크초코2팩+증정(멤버십 10,660원/무료)",
+      "shop": "네이버",
+      "price": "멤버십 10,660원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758642",
+      "published": "2026-12-24T00:15+09:00"
+    },
+    {
+      "id": "pp-c17fe8bed4",
+      "source": "뽐뿌",
+      "title": "[네이버] 피그비 항균 아기 지퍼백 1+1+1 (6,300원/3가지선택시 무료)",
+      "shop": "네이버",
+      "price": "6,300원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758641",
+      "published": "2026-12-24T00:15+09:00"
+    },
+    {
+      "id": "pp-c022937771",
+      "source": "뽐뿌",
+      "title": "[지마켓] 지이크 26 F/W 시그니처 텍스쳐드 수트 3종택1 (101,030원/무료)",
+      "shop": "지마켓",
+      "price": "101,030원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758640",
+      "published": "2026-12-24T00:05+09:00"
+    },
     {
       "id": "pp-c9023c1215",
       "source": "뽐뿌",
@@ -235,6 +334,17 @@
       "published": "2026-12-23T17:24+09:00"
     },
     {
+      "id": "gn-4f2a19c6e5",
+      "source": "뉴스",
+      "title": "나주시, 딸기 수출 경쟁력 강화 탄력",
+      "shop": "광주타임즈",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FeF9GTEtRZkctSVJKOGdZSFZ4eTF5U3YtTlNSdU1ndWY4Zk1RZlJ0N0trOE9jSE5PSm53VDJpZV94NkFnckROVzZCSEF2Y1RMc3lkZWtFWTZyWHdfTUJ4cDVfSVhLNTc4MHc?oc=5",
+      "published": "2026-12-23T17:04+09:00"
+    },
+    {
       "id": "gn-2df1c8e25c",
       "source": "뉴스",
       "title": "서부여농협, 딸기농가에 유류 할인 지원 ‘호평’… 경영 부담 완화",
@@ -433,6 +543,17 @@
       "published": "2026-12-23T13:20+09:00"
     },
     {
+      "id": "gn-20513ced7f",
+      "source": "뉴스",
+      "title": "교토 아라시야마 MUNI KYOTO, 딸기 애프터눈 티 포함 24시간 스테이",
+      "shop": "트래블아이",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NRTFhRDlFMnpsMmotVVYzWkphdnUwTVZscGZ3M241bTN4TTNnNmxGeVZvY29RV2VpN1BXSDRtYkFJZVhmcGZJNzhPNXBpMWM3b1dlNkZNTzItbEFyZ1lVUjZlSC1oZjNEUFE?oc=5",
+      "published": "2026-12-23T13:03+09:00"
+    },
+    {
       "id": "gn-8b7981fc1b",
       "source": "뉴스",
       "title": "나주시, ‘원예생산기반 활력화 공모’ 선정…딸기 수출 기반 다진다",
@@ -486,6 +607,17 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVmJGQXlPNVVla3F0RDJzMU10ZzVxVEtSaDVQREtQT0JVZlA4N2haS3djSFFpNGJxcThvVkxOWnNkblotUk9JUjN6VXhDbGNtMktkUTF5dUx5dw?oc=5",
       "published": "2026-12-23T12:02+09:00"
+    },
+    {
+      "id": "gn-d4bc32656e",
+      "source": "뉴스",
+      "title": "샹따무르 딸기잼, 275g, 2개",
+      "shop": "toss.im",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5UcUxfYXhmbExZM0JhMVB5d0Fab293bGRsYjBvaFRJSVJaLXJaSnVSdGFtRjZKcmVLVmtycmtGNTc?oc=5",
+      "published": "2026-12-23T11:41+09:00"
     },
     {
       "id": "gn-720e902f1a",
@@ -3170,138 +3302,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1laGplUXBkQm80SzJWTkFVQV9aZHhZMVEyczBzZnkwUU84a1A1ak8xTVhwUEdxS05vRFhSeDBtUHJrWExPaUhPeEJTZkhCTzY0RkxxaHg3LTRaaTNIRXfSAWNBVV95cUxPcEI4bF9KakxLV2NkUXV6dDJxUlY4WjJlc0gxX3YzZUp1azM3clpkWWNmUWNlRVAtdy1PSDZuSHFNVnktbC0ySXVBMnFfaWY4QldEOTY5YWs5Rm04V2xUSThheTQ?oc=5",
       "published": "2026-12-21T13:04+09:00"
-    },
-    {
-      "id": "gn-7fe06e6ef1",
-      "source": "뉴스",
-      "title": "쿠팡, 딸기 전용 트레이 도입… 일회용 완충재 연 90만 개 절감",
-      "shop": "물류신문",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zZWg0VDZqRERHZExXN0dESXN4QUhnYUpEeGxLLXotRlN0VnVPb2dUcVA3YkJ0MlRqUjZONHQwdDVaaDZSUjFoQTN5NEJQTTEtT1FhcllFUjYyVllwSnRETXVrWHZmZUxPbWk0?oc=5",
-      "published": "2026-12-21T12:53+09:00"
-    },
-    {
-      "id": "gn-13e3585238",
-      "source": "뉴스",
-      "title": "완주 딸기, 서울광장 겨울 나들이객 만난다…수도권 판로 확대",
-      "shop": "더펜뉴스",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jVTN5bFlFeGZYay1OOFI1UGVpbzA4b2FqMnRKUU9BR2RvS2E0ZV9TQ3ZyNXEtbGJ1aHNzUVhqRzRmakNPLTRJOS1FZTRUSDF3d01TLWlGdGEyUzl3T2ZXb0Utaw?oc=5",
-      "published": "2026-12-21T12:45+09:00"
-    },
-    {
-      "id": "gn-fd0c8fd0aa",
-      "source": "뉴스",
-      "title": "텐퍼센트커피, '잔망루피' 협업 겨울 딸기 시즌 음료 선봬",
-      "shop": "뉴스락",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wSTFaRTFxM1NsTkhDanhMby1mRnk2bDlEaWxfeWkwdWxjZGEtUmhIYk1Gd0RkS0IzMlptcEd4MVRwS3dGMHg3Y2dDeXRtazhIWldvb1FlZ2VkWFI2TXl3SnJjNHltSG8xMXkyQQ?oc=5",
-      "published": "2026-12-21T12:38+09:00"
-    },
-    {
-      "id": "gn-e58d65731b",
-      "source": "뉴스",
-      "title": "딸기 치즈폼 라떼에 잔망루피 포토카드…텐퍼센트커피, 겨울 메뉴 5종",
-      "shop": "뉴스탭",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TZWxsWlpLYVdoNVdVUDFvOVVXQ2R6WDhMZUE5blZlenVmQS1nRmJ5U3FhbUhIR2hWcnVwQUlSVGVyY0NuYWQydjFWczNvOGR5cGJ3N0oyMEFiTWhCX1Q1Z2ttMXB0X21mekdBVw?oc=5",
-      "published": "2026-12-21T12:03+09:00"
-    },
-    {
-      "id": "gn-3e54b99679",
-      "source": "뉴스",
-      "title": "[완주군] 서울광장서 딸기 마켓 운영…수도권 소비자 공략",
-      "shop": "투데이안",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91b1hMSFVPSUU1RWkxZlpzUlQ2bjNyVk1TSTJ5YWd0VGdsVkcwSHBpbHZDR05yQnBFZXBCc0pRd0l6cHlUMGlxV19uZGxPWml3cUR4aWZhcDJHb21JTlVXTFV1VV9LQ3YxQ1E?oc=5",
-      "published": "2026-12-21T11:52+09:00"
-    },
-    {
-      "id": "gn-f68963c235",
-      "source": "뉴스",
-      "title": "밀양시, 강우·일조 부족에 따른 딸기 생육 상황 점검",
-      "shop": "열린뉴스통신",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YNFdERWQ1M1lQOEZsMUFwYkRtdU52UTNxZHd2VUVIN1QyUklzOEE0UEROajd6bV9CWW5teGJvZEU4aHdaRGlOY3hkWkMwcFZ3T3hKUnRNR2Nsc2JTdGJyZVFka1M1UQ?oc=5",
-      "published": "2026-12-21T11:41+09:00"
-    },
-    {
-      "id": "gn-7619ebb713",
-      "source": "뉴스",
-      "title": "통영시드림스타트 ‘크리스마스엔 딸기케이크’ 프로그램 운영",
-      "shop": "한산신문",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zRlE3VXNidVFKaHhKaXhpRnk5eTJfZm8xR20weXh1VjNIWkJiUmtDc0Y3RW9ZUzNLRmM5WlhVRU5LN0w0SDNodndyVVJ6bmx2OUdhSC1YQ1VNbk52VE5SMXRsdm1YMDZOUVBjTDR3?oc=5",
-      "published": "2026-12-21T11:34+09:00"
-    },
-    {
-      "id": "gn-59e7113be0",
-      "source": "뉴스",
-      "title": "쿠팡 ‘이츠 장보기 페스타’ 진행·딸기 전용 트레이 도입 포장 폐기물 감소",
-      "shop": "여성소비자신문",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sYUJXNl9UVGloRDM1UW45anljU3JMT3lMUmtiU19ZbzlwZzA4cnNnM2I3VDA0cTBYbFNQSW85aVNEazBTOV9QX3lrZVhFdEpnSXpmcllZa2hyMDVlcXhCVDdUVFQ0RHc?oc=5",
-      "published": "2026-12-21T11:26+09:00"
-    },
-    {
-      "id": "gn-e8f975878f",
-      "source": "뉴스",
-      "title": "직접 수확한 딸기로 만든 특별한 크리스마스 케이크",
-      "shop": "한려투데이",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaS2xnM013bGgwQmFhYkRTSWlGX0Nxb0pldHI1SGp1V1F2ZkdadmNxOXZuY2hqZnVFb2hSXzZkYW00cDZubWw4UUY3eDlGak5GcWpUX2dOdWtuUVJ5bkJDTUo3VzlRQUxGY1VtbWc0Yw?oc=5",
-      "published": "2026-12-21T11:19+09:00"
-    },
-    {
-      "id": "gn-509c28fbf8",
-      "source": "뉴스",
-      "title": "텐퍼센트커피, 잔망루피와 첫 캐릭터 협업…겨울 딸기 메뉴 4종 출시",
-      "shop": "나눔경제뉴스",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iQVVlaFF5RlVmbjFubDc0YzVReURHTS1FRklzRkZoQ0xEWU43Y2NMQkJTZFR2RHFnNmdiWllyY2w1YTF1czIwZFVkSjBEVkx4aHRZZHJseWRTREEyZGs0enFsY3loQTlKVGpCTA?oc=5",
-      "published": "2026-12-21T11:18+09:00"
-    },
-    {
-      "id": "gn-184bd23e07",
-      "source": "뉴스",
-      "title": "완주군, 서울광장 딸기 마켓 운영… 수도권 판로 넓힌다",
-      "shop": "전북제일신문",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SZWJMdktueEpoZW4wR0dmVFJtNDBJSVZZcVdITkZkN3hvV0xfTnJ1RzYtSW1leERkM3VaSFdLRmYyUENRU1d6bF9fb0t1alpuTm01Yk1HRnNNWTExWkI0bUNSTklUanFBcWc?oc=5",
-      "published": "2026-12-21T11:14+09:00"
-    },
-    {
-      "id": "gn-80c45dc6f5",
-      "source": "뉴스",
-      "title": "완주 딸기, 서울광장서 수도권 소비자 만난다",
-      "shop": "완주신문",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91N0haNjAxR0t0TGlqblJlVERQMm95LUh6aVZCcnJuT29raWoxdjBqTlduSlNDdzQyaWZCYzBqWVpZX0FCc0s5RTAzR1ZrR1A4UXFWWVJwZEpSNXFDN2R3?oc=5",
-      "published": "2026-12-21T11:03+09:00"
     }
   ]
 }
