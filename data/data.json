@@ -1,8 +1,250 @@
 {
-  "updated": "2026-12-23T06:06+09:00",
+  "updated": "2026-12-23T10:19+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-f6e6593f58",
+      "source": "뽐뿌",
+      "title": "[네이버] 피데기오징어 소소 10미 500g 내외 (14,330원/무료)",
+      "shop": "네이버",
+      "price": "14,330원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758423",
+      "published": "2026-12-23T10:14+09:00"
+    },
+    {
+      "id": "pp-669a740af4",
+      "source": "뽐뿌",
+      "title": "[지마켓] 홈리아 스마트 올인원 물걸레 로봇청소기 더스트봇 (224,140원/무료)",
+      "shop": "지마켓",
+      "price": "224,140원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758422",
+      "published": "2026-12-23T10:10+09:00"
+    },
+    {
+      "id": "gn-dcb30c2f8b",
+      "source": "뉴스",
+      "title": "이디야커피, 겨울 시즌 음료 2종 출시…딸기 말차·애플뱅쇼 선봬",
+      "shop": "신아일보",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiV21paEVKdUpxSndjZi1GclNSZ0haMWNMdF84N3FSVFhnTFYxRDFGaGhianduc3RLaUxJbXhiTmdzSzlpUnVFNE1CVUdRelk1M083TEszU0pIQVloN3VQT09uU2FHeFFUa0szT2xVUVA?oc=5",
+      "published": "2026-12-23T10:10+09:00"
+    },
+    {
+      "id": "pp-532e60ccdd",
+      "source": "뽐뿌",
+      "title": "[카카오톡] 메가커피 엠지씨네 컵어묵탕 (2,640원/무배)",
+      "shop": "카카오톡",
+      "price": "2,640원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758421",
+      "published": "2026-12-23T10:08+09:00"
+    },
+    {
+      "id": "gn-e5f2acc33d",
+      "source": "뉴스",
+      "title": "고령군, 농산물 직거래 평가 우수상…수박·감자·딸기 판로 확대 성과",
+      "shop": "www.thepowernews.co.kr",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zTkhyUmRSVlJvYTlSRzAtOXAxVzBITXFYLTFneWJCNjE4M2p5ek1rV2J5MWxQYmFOWEpoeks3UTZJeEg5eXRmbk5jWUN4SDVVZ2tYa1p5M041dTNUWi1TZDQxVGxvN0FWV2JLQXhmWTVlaHdFblVscUVlTzBEZw?oc=5",
+      "published": "2026-12-23T10:07+09:00"
+    },
+    {
+      "id": "pp-5552f48b51",
+      "source": "뽐뿌",
+      "title": "[옥션] 살부루아 엑스트라버진 올리브유 1L x 2병 + 레몬즙 14포 증정 (24,500원/무료)",
+      "shop": "옥션",
+      "price": "24,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758420",
+      "published": "2026-12-23T10:06+09:00"
+    },
+    {
+      "id": "pp-81bdc1835f",
+      "source": "뽐뿌",
+      "title": "[롯데온] 돈시몬 착즙 레몬즙 1L 3병 (13,210원/무료)",
+      "shop": "롯데온",
+      "price": "13,210원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758419",
+      "published": "2026-12-23T10:06+09:00"
+    },
+    {
+      "id": "pp-807ebba0e4",
+      "source": "뽐뿌",
+      "title": "[카카오] 쌍계명차 티 가든 블렌딩차/전통차 6종 30입 외 다양 (25,900원/무료)",
+      "shop": "카카오",
+      "price": "25,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758418",
+      "published": "2026-12-23T10:05+09:00"
+    },
+    {
+      "id": "pp-400ca257be",
+      "source": "뽐뿌",
+      "title": "[롯데온] 국내산 구운계란 대란 60구 (13,650원/무료)",
+      "shop": "롯데온",
+      "price": "13,650원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758417",
+      "published": "2026-12-23T10:04+09:00"
+    },
+    {
+      "id": "pp-b38b07d06f",
+      "source": "뽐뿌",
+      "title": "[톡딜] (10시종료, 오후2시) 대상웰라이프 먹기 편한 루테인플러스 30캡슐 2박스 (2,900원/무배)",
+      "shop": "톡딜",
+      "price": "2,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758416",
+      "published": "2026-12-23T10:03+09:00"
+    },
+    {
+      "id": "pp-b7f965c9ed",
+      "source": "뽐뿌",
+      "title": "[토스] 겨울 바라클라바 넥워머 블랙 FREE (6,590원/무료)",
+      "shop": "토스",
+      "price": "6,590원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758415",
+      "published": "2026-12-23T10:02+09:00"
+    },
+    {
+      "id": "pp-366ac3e75b",
+      "source": "뽐뿌",
+      "title": "[지마켓] 무꼬뭐꼬 추억의 궁물떡볶이 600g 4팩 (16,810원/무료)",
+      "shop": "지마켓",
+      "price": "16,810원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758414",
+      "published": "2026-12-23T10:01+09:00"
+    },
+    {
+      "id": "pp-95d3d0007c",
+      "source": "뽐뿌",
+      "title": "[현대몰] (하남쭈꾸미) 하남오징어 300g 3팩 선착순 쿠폰(19,120원/무배)",
+      "shop": "현대몰",
+      "price": "19,120원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758413",
+      "published": "2026-12-23T10:01+09:00"
+    },
+    {
+      "id": "pp-bbd7a40d08",
+      "source": "뽐뿌",
+      "title": "[롯데홈쇼핑] 올도큐브 X GAMESIR X5 LITE 게임패드 게이밍 컨트롤러 (25,900원/무료)",
+      "shop": "롯데홈쇼핑",
+      "price": "25,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758412",
+      "published": "2026-12-23T10:00+09:00"
+    },
+    {
+      "id": "gn-76b5b4de36",
+      "source": "뉴스",
+      "title": "모모즈랩 ‘아이스 딸기 찹쌀떡’ 23일 출시",
+      "shop": "중앙일보",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MbzJtaDY0blczYXFyNXYzNXhUSV9ZZGZSS0ZaZndLOUhFWEFJUXJZVlplcnJaNVByUkk2Mkdla2dISEs0MWZSNWpsdm9IcTkyak4yNVJR?oc=5",
+      "published": "2026-12-23T10:00+09:00"
+    },
+    {
+      "id": "pp-9d1494d0e1",
+      "source": "뽐뿌",
+      "title": "[네이버] 킹스미스 길이조절 2.8m 줄넘기 (990원/무배)",
+      "shop": "네이버",
+      "price": "990원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758411",
+      "published": "2026-12-23T09:57+09:00"
+    },
+    {
+      "id": "pp-86792c104d",
+      "source": "뽐뿌",
+      "title": "[토스] 해남 호박고구마 3kg 특상 (10,050원/무료)",
+      "shop": "토스",
+      "price": "10,050원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758410",
+      "published": "2026-12-23T09:53+09:00"
+    },
+    {
+      "id": "pp-e621e9566d",
+      "source": "뽐뿌",
+      "title": "[지마켓] 슈펜 플랫 로퍼 스니커즈 부츠 균일가 모음 (8,780원/무배)",
+      "shop": "지마켓",
+      "price": "8,780원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758409",
+      "published": "2026-12-23T09:52+09:00"
+    },
+    {
+      "id": "gn-7b82517e18",
+      "source": "뉴스",
+      "title": "연구개발팀 직원이 직접 만든 딸기 케이크…이지화이트 브레드, 지역아동센터에 70개 전달",
+      "shop": "뉴스탭",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVWdUQWk3UDZ1SEo2QnVZYVozRW9RdGl4Sy1wVVFkX2l5SXN1ZENQY1VRbHVucWhKQ2pTM05obHhtQUZCNVVHaDlqUDZFYkNra3FBRHNfWFhKQzA4VmUzNFFxajE5YVNzYWFreg?oc=5",
+      "published": "2026-12-23T09:33+09:00"
+    },
+    {
+      "id": "gn-b8f426e594",
+      "source": "뉴스",
+      "title": "경북 딸기, 수출 96.7% 급증…싱가포르 시장 공략 가속",
+      "shop": "www.gukjenews.com",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XamhEcmtRVk9iTk9OQm5vNzlRZExJT3RUaHhKTGtQdW1fN2x1UHlPSm56TFpvX2xfUTZEUmQ4bzZNVTQ3bjJRMlctMmhkTmdDRW1YLTJvZDZkSXV3WlNMLUZBQklQX1Y0WDY1U3Vn?oc=5",
+      "published": "2026-12-23T08:36+09:00"
+    },
+    {
+      "id": "gn-47ca665280",
+      "source": "뉴스",
+      "title": "[만평] 22년 딸기 농사에 이런 날씨는 처음",
+      "shop": "대구MBC",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wenM4UUE5ODd5bi11TkFZV2ktYnBkYzZ6ZmNxaFIxLThOZm1XVmlNUDk4NkRtWjVVaXJMR3FSdHNud3VmNUZhR1J6T18?oc=5",
+      "published": "2026-12-23T08:30+09:00"
+    },
+    {
+      "id": "gn-649b8fd4d5",
+      "source": "뉴스",
+      "title": "경북산 딸기 수출 96.7% 증가…최대 수출시장 싱가포르 공략",
+      "shop": "미디어디펜스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCWU5Bd1V2OXRqamVNZ2pKOHRkUmxRUTlndllCbm9QR3BfMzdNVEd2NWQ4cWkwT04zYjFidlZOV2kwTG50SzFWS1phUENrbFdSMEkyc3pqNF9YdDdRejlEMGNFUExGYlF5Vmdj?oc=5",
+      "published": "2026-12-23T07:46+09:00"
+    },
     {
       "id": "gn-452b07f8b0",
       "source": "뉴스",
@@ -301,6 +543,17 @@
       "published": "2026-12-22T22:52+09:00"
     },
     {
+      "id": "gn-988391383e",
+      "source": "뉴스",
+      "title": "증평군, 오는 25일 ‘ ‘삼삼(參參)한 우리동네 딸기 페스티벌’ 개최",
+      "shop": "내외뉴스통신",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43aXhQWTM4WU1xOVFzR1kzSmRGV3BZMGtDZ3ZCbXloYXBLQjNQeV9FdEZnMU1USEhPdlprTVRDWE1GcFFMRW5YUEpVSHRpTEl5dDA2Y3lVYUlwTXdiTDRqYXBsMUFZNFFCaUZsS9IBcEFVX3lxTFB2dGFlaUJNbUpLMVlPckdTaEpuU3JFbXhDZFFtZGFoUldKYXRnV3E1anJCam14a0s1YWVvUFBGd0pBUXd2R1dLSE93QjJCZ25lcS0zY2c2Mm93NGdVU2xmU3JnSkVqSmJnNTJVbE9iV2M?oc=5",
+      "published": "2026-12-22T22:29+09:00"
+    },
+    {
       "id": "gn-f4c77f036c",
       "source": "뉴스",
       "title": "충남논산세계딸기산업엑스포와 ‘캐치! 티니핑’ 이 만났다.",
@@ -310,6 +563,17 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbU5kU2gtN3pYc083a05tOWc0MU0zcnNtYklncWJ1YjdEZVZpRDNTdUJFcHEyeUJuTzJGd2FLaFZPNzlvYS02XzA1ZTllZzhCV1Y2TXlqbjJaNTVfZFlTMWc0OW4yWTBGa0dUb0lSV2VHUWhRLUJaSGFvYTZIbHZkWmR3WEV1OWM0SkdVckZsZGRPb2pDX2xqbFF3?oc=5",
       "published": "2026-12-22T22:16+09:00"
+    },
+    {
+      "id": "gn-fd7f047875",
+      "source": "뉴스",
+      "title": "경북 딸기 수출 96.7% 급증..포항시 딸기연합회 수출 주도",
+      "shop": "안동MBC",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Uei1EUk5lR1NfQ3F6WGNQejNkVlBNckIwb1lKaTlUUU43a0gxWHYzdDFrRF9yM21hTnNBUEZiWGk5cWVURGFCRnBjMW5jaVpYZmQzNHdId1o4S0Y3Vl9QSm15N05UYzhm?oc=5",
+      "published": "2026-12-22T21:51+09:00"
     },
     {
       "id": "gn-f9ffedff64",
@@ -323,10 +587,21 @@
       "published": "2026-12-22T21:51+09:00"
     },
     {
+      "id": "gn-db7074f67b",
+      "source": "뉴스",
+      "title": "경남농협·LG전자 2천만 딸기 '상생 구매'",
+      "shop": "경남매일",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxY1ZnZUNYc1h0V0l4d3ByQkQ0SVN5b1RwdVprTFlTVmtTSG5tVUdhQkl2TjZJSFRSRkdmUW5WWVV3SXR2RGJIdzVXUVgxVmhyTEpreTdHN0gwcnF6OXFIeHRlM1lyQ19GUVE?oc=5",
+      "published": "2026-12-22T21:12+09:00"
+    },
+    {
       "id": "gn-f33c5c419d",
       "source": "뉴스",
       "title": "경북 딸기 수출 96.7%↑...싱가포르서 판촉",
-      "shop": "BBS 불교방송",
+      "shop": "BBS불교방송",
       "price": "",
       "category": "딸기",
       "summary": "",
@@ -409,6 +684,17 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2c1huVl9NM3NoXzlpVDRtTTFXa0hTRF91SXNNVTMwcFh6NDA4N0pUUzhXNk5JTkxTUHlkZ0hRRGFYRTJ6SEI3MTVpb214bmM?oc=5",
       "published": "2026-12-22T19:39+09:00"
+    },
+    {
+      "id": "gn-fd0f9ff055",
+      "source": "뉴스",
+      "title": "성심당 '딸기시루' 대기 줄 앞두고…원도심 주차장 145면 새로 열렸다",
+      "shop": "로컬투데이",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nMnhGNmZuVGlJSG5YaTd5V2cwTWtJWW4zdWN5Y08zMmFVVGdqbThzMkhIdHIzZUFHS2ZTanNWZWNoa3pEcGhLUjZVUnNuVy1CQXEwOE9aLVdOcWdpT2FwVW05U2hhZ2cycGJwZ3JKanM?oc=5",
+      "published": "2026-12-22T19:32+09:00"
     },
     {
       "id": "gn-2fb1fdc163",
@@ -585,6 +871,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758239",
       "published": "2026-12-22T16:55+09:00"
+    },
+    {
+      "id": "gn-d50efa8f73",
+      "source": "뉴스",
+      "title": "[오늘의 언박싱] 롯데백화점 ‘L.T.M 리유저블백’·세븐일레븐 ‘딸기머랭롤’ 外",
+      "shop": "미디어펜",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LYzM0LURqYktJZVFPY1ZTOWJuSWVRRVllV0h6bG9pa1VCT1lCSl9zWWF4c1pwMFItYkdzaWU0aUhOTlRWOXI3enY0QS1ReW13UmVOWtIBWEFVX3lxTE1WcmNtdHFCcnVObFJHSUZmOTZwVnNZaVh6ZUR6Z1RBUThqcVczQWptX0Q5WmpWdUNMd1B3Tm1ORjU1QjExT1QzUm5weG1xbEp5NWVLTXNVMk0?oc=5",
+      "published": "2026-12-22T16:53+09:00"
     },
     {
       "id": "pp-b5ea29c62e",
@@ -950,6 +1247,17 @@
       "published": "2026-12-22T14:36+09:00"
     },
     {
+      "id": "gn-57c18622c9",
+      "source": "뉴스",
+      "title": "매일유업 피크닉에이드, 딸기, 230ml, 20개",
+      "shop": "toss.im",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA5VUxNYUJUdXRaZTFGcUoyQ21td1F3cUdNZXh4N1c4dTJjdUNTeU82c2x6YlRsOGJjM0RYcTNWa2g?oc=5",
+      "published": "2026-12-22T14:35+09:00"
+    },
+    {
       "id": "gn-7642f8769e",
       "source": "뉴스",
       "title": "세븐일레븐, SNS 인기 디저트 ‘딸기머랭롤’ 정식 출시",
@@ -1005,17 +1313,6 @@
       "published": "2026-12-22T14:05+09:00"
     },
     {
-      "id": "gn-5fa8d7f02d",
-      "source": "뉴스",
-      "title": "삼립 베리굿 딸기잼, 480g, 1개",
-      "shop": "toss.im",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE11V1pzM09UTjVTXzE5d3lzaVVfTDEzRGU5UEtOYmxPT2xNSzNwRk9XZ0lqbWk4Yjc4LUFTOTZqdDQ?oc=5",
-      "published": "2026-12-22T14:01+09:00"
-    },
-    {
       "id": "gn-d063c07720",
       "source": "뉴스",
       "title": "쿠팡, 딸기전용 트레이 도입으로 연간 온실가스 140톤 감축 예상",
@@ -1024,6 +1321,17 @@
       "category": "딸기",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uYVFJT2c3NUtrQlU0X1BIQldoU1pSMnlIbS1XN3ZLbXZCUGotYktnNGZkb19KXzJ5R0lSX1Vac3pEWEpDQTVyTXljZVFjWEJNcGRJUmtDeEZQTklsN1hXZThLX05RbXgxMElkV1hteXA?oc=5",
+      "published": "2026-12-22T14:01+09:00"
+    },
+    {
+      "id": "gn-5fa8d7f02d",
+      "source": "뉴스",
+      "title": "삼립 베리굿 딸기잼, 480g, 1개",
+      "shop": "toss.im",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE11V1pzM09UTjVTXzE5d3lzaVVfTDEzRGU5UEtOYmxPT2xNSzNwRk9XZ0lqbWk4Yjc4LUFTOTZqdDQ?oc=5",
       "published": "2026-12-22T14:01+09:00"
     },
     {
@@ -1071,14 +1379,14 @@
       "published": "2026-12-22T13:07+09:00"
     },
     {
-      "id": "gn-532d23a73a",
+      "id": "gn-70e899cf5b",
       "source": "뉴스",
       "title": "수출액 2배 뛴 경북 딸기, 싱가포르 최대 마트 뚫었다",
       "shop": "한국일보",
       "price": "",
       "category": "딸기",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yclE5OHBic09JU0JDTzBFaXFGamFzRlNrX21RY24tT1hleVlJdUpkUEhTV3E4S0pGaHIwVGM4bVJXZmVwa1ZNQjhaeU93RjVSVnR0VVZFN2ZvNW5lWGNic0Jtd2NYYzFtenFtdGZ2U29NZGvSAXNBVV95cUxNcnJROThwYnNPSVNCQ08wRWlxRmphc0ZTa19tUWNuLU9YZXlZSXVKZFBIU1dxOEtKRmhyMFRjOG1SV2ZlcGtWTUI4WnlPd0Y1UlZ0dFVWRTdmbzVuZVhjYnNCbXdjWGMxbXpxbXRmdlNvTWRr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13SXkwQjB3SFFQWmFsM1k0ckZsZzYzMGRVX2d0QWpRZW9teFlPMzN6NUJyZ2RGYS0tTmJrNVdoVTF6U2lMeFJmdDA1YXZHSWJyalhmYVMyTHJqQzZQWW0yamFzMkNlNnc4U19wQWNB0gFzQVVfeXFMTXJyUTk4cGJzT0lTQkNPMEVpcUZqYXNGU2tfbVFjbi1PWGV5WUl1SmRQSFNXcThLSkZocjBUYzhtUldmZXBrVk1COFp5T3dGNVJWdHRVVkU3Zm81bmVYY2JzQm13Y1hjMW16cW10ZnZTb01kaw?oc=5",
       "published": "2026-12-22T12:35+09:00"
     },
     {
@@ -1192,14 +1500,14 @@
       "published": "2026-12-22T10:43+09:00"
     },
     {
-      "id": "gn-140bce7fc8",
+      "id": "gn-4373bf5224",
       "source": "뉴스",
       "title": "LG전자, 경남산 딸기 800박스 구매해 창원지역 아동센터에 기부",
-      "shop": "연합뉴스",
+      "shop": "매일경제 마켓",
       "price": "",
       "category": "딸기",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91NFgyZjVkWWNMdHh1ZzgzUnF2bUV5bGNCZTJINF8tZmljU2FLWjVHT0FRc0k0NlpEY3BJTVp3WjBUSjY4elU2WURrOFhLeXRReXhQRjR2UXVOcW_SAWBBVV95cUxPejBpaWpnRFVYeDFiQk5HZXYyTThYOXlidDdsZEw5ckJXQ3VqLTV3RVpSRUR5QkRzaFNDdjROUFRvLVN5Mi04NmhNWFdKVGdsVHFGUndYV29oRkR1OVpHYmw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LbS1kc3MwRkMzRVVKb2JaVENqa0FvR0ZTQlhMdVZpLTRaRXJHY3JmUVJPZzhSX1ZZVkx4cWlJTXpieFJGMldENDRETS1qUExyT1E?oc=5",
       "published": "2026-12-22T10:40+09:00"
     },
     {
@@ -1291,14 +1599,14 @@
       "published": "2026-12-22T10:00+09:00"
     },
     {
-      "id": "gn-34514bae28",
+      "id": "gn-af6ac1cbdd",
       "source": "뉴스",
       "title": "세븐일레븐, 디저트 '딸기머랭롤' 30일 정식 출시",
       "shop": "연합뉴스",
       "price": "",
       "category": "딸기",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iT3ZOT0dwRDJRODBYZk9JcWlFZmo2VENWbk8yUUZqVmVGNnlQc2VMUzlqWnpYVEIxNDJxeU1Fd1M0WUl3Y0dOeEtPUlZOa2hFdWhHX1BpT181ejFDSzlaSNIBYEFVX3lxTE1iT3ZOT0dwRDJRODBYZk9JcWlFZmo2VENWbk8yUUZqVmVGNnlQc2VMUzlqWnpYVEIxNDJxeU1Fd1M0WUl3Y0dOeEtPUlZOa2hFdWhHX1BpT181ejFDSzlaSA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81U2pPbzZ6VFFhdFBiaDdpSi14X09wa2tLSWRTa1ZGdkdYalE0emxwQmw1TzFpUzZGNmJma0wtaHZUVnhacEtpVHV4eTlibmc2Nmt3Um5rUEhUbTjSAWBBVV95cUxNYk92Tk9HcEQyUTgwWGZPSXFpRWZqNlRDVm5PMlFGalZlRjZ5UHNlTFM5alp6WFRCMTQycXlNRXdTNFlJd2NHTnhLT1JWTmtoRXVoR19QaU9fNXoxQ0s5Wkg?oc=5",
       "published": "2026-12-22T09:48+09:00"
     },
     {
@@ -2994,314 +3302,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jMlhlQXV6WWhJY1JHN2dfWlp6UzFER3RpQ3dYc3BmSUZ5MFdkLTVRcHNZdUFtb1BtUkdSbEYtWjNlY2RsVGNuMlVKWU5mZXJmdVQxdGxkVnkwQWZXQl9GUUFHM3h2eDg?oc=5",
       "published": "2026-12-20T22:12+09:00"
-    },
-    {
-      "id": "gn-4a7d62f591",
-      "source": "뉴스",
-      "title": "쿠팡, 딸기 트레이 하나로 연간 온실가스 140톤 덜어낸다",
-      "shop": "테크수다",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTlBabVJ3c0RreHRoV1hsZHJGS1Bsa3dObkpUa21XX2wtZElNS05jYUVmM3BRTmFwRnNMZGdGbmtqekwwZ0JGSnNvbDlUdnlaMUwtXzZITVRYbmRLQU90VkNDY3k0Vi1iRUk4RlR0dEE4N2tOSWpoR1JwR0dFSFVnNDBWcXFoaDTSAYwBQVVfeXFMT2F6NVlZaC13S3FYZXRjMUZvYU9XbUp4ZTNaVXF5c3RTRXF3Rjdvc2N3WGZ3bnFWVkEyU1VLd0hYTVM3NllNSzZBUHF0cmhsbzgxYjBJVHZMUGdMUkVYLWNvU1dENGRUV1NoRkdObDktazFLMUlQdmptYWoyN0ZmT2tWZi1CUk9MaGFqOWE?oc=5",
-      "published": "2026-12-20T21:33+09:00"
-    },
-    {
-      "id": "pp-f8e3475cc9",
-      "source": "뽐뿌",
-      "title": "[11번가] 노지 시금치 1kg (6,990원/무료)",
-      "shop": "11번가",
-      "price": "6,990원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757786",
-      "published": "2026-12-20T19:48+09:00"
-    },
-    {
-      "id": "pp-416c0cce9e",
-      "source": "뽐뿌",
-      "title": "[옥션] 밀크씨슬 솔루션 13 6개월분 (16,780원/무료)",
-      "shop": "옥션",
-      "price": "16,780원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757785",
-      "published": "2026-12-20T19:34+09:00"
-    },
-    {
-      "id": "pp-1cec49b562",
-      "source": "뽐뿌",
-      "title": "[G마켓] 반숙란 대란 30구 (12,670원/무료)",
-      "shop": "G마켓",
-      "price": "12,670원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757784",
-      "published": "2026-12-20T19:30+09:00"
-    },
-    {
-      "id": "pp-8b3d3dbf89",
-      "source": "뽐뿌",
-      "title": "[롯데온] 가그린 검가드 오리지널 750ml 2개 (11,870원/무료)",
-      "shop": "롯데온",
-      "price": "11,870원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757783",
-      "published": "2026-12-20T19:30+09:00"
-    },
-    {
-      "id": "pp-a7c2930fca",
-      "source": "뽐뿌",
-      "title": "[네이버] 데일리원 칼마디 영양제 30정 (3,900원/무료)",
-      "shop": "네이버",
-      "price": "3,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757782",
-      "published": "2026-12-20T19:16+09:00"
-    },
-    {
-      "id": "pp-cf459d0d9a",
-      "source": "뽐뿌",
-      "title": "[무신사] 아르보 라운드넥/헨리넥 니트 (19,700원/무료)",
-      "shop": "무신사",
-      "price": "19,700원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757781",
-      "published": "2026-12-20T19:11+09:00"
-    },
-    {
-      "id": "pp-427c913751",
-      "source": "뽐뿌",
-      "title": "[지마켓]우르오스 스킨밀크 200ml 2개+밀크 샤쉐 2개증정 (39,750원/무료)",
-      "shop": "지마켓",
-      "price": "39,750원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757780",
-      "published": "2026-12-20T19:04+09:00"
-    },
-    {
-      "id": "pp-1f9479d390",
-      "source": "뽐뿌",
-      "title": "[컨셉원] 미드렝스 다운자켓 (84,100원/무배)",
-      "shop": "컨셉원",
-      "price": "84,100원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757779",
-      "published": "2026-12-20T19:04+09:00"
-    },
-    {
-      "id": "pp-022654d756",
-      "source": "뽐뿌",
-      "title": "[지마켓] 애슐리 패밀리 홈파티 세트 (33,920원/무료)",
-      "shop": "지마켓",
-      "price": "33,920원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757778",
-      "published": "2026-12-20T19:01+09:00"
-    },
-    {
-      "id": "pp-59d2437e1c",
-      "source": "뽐뿌",
-      "title": "[지마켓] (배스킨라빈스) 쿼터 아이스크림 (15,700원/무료)",
-      "shop": "지마켓",
-      "price": "15,700원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757777",
-      "published": "2026-12-20T19:00+09:00"
-    },
-    {
-      "id": "pp-bfdfb729cc",
-      "source": "뽐뿌",
-      "title": "[현대H몰] 하츠 욕실 화장실 복합 환풍기 티오람 미니 HMF-J300 (130,000/무료)",
-      "shop": "현대H몰",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757776",
-      "published": "2026-12-20T18:54+09:00"
-    },
-    {
-      "id": "pp-4018ced121",
-      "source": "뽐뿌",
-      "title": "[지마켓]연세우유 우유롤 6개입+6개입(23,590원/무료)",
-      "shop": "지마켓",
-      "price": "23,590원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757775",
-      "published": "2026-12-20T18:48+09:00"
-    },
-    {
-      "id": "pp-876fd109d4",
-      "source": "뽐뿌",
-      "title": "[롯데온] 소갈비탕 1.2kg 2팩 (13,670원/무료)",
-      "shop": "롯데온",
-      "price": "13,670원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757774",
-      "published": "2026-12-20T18:48+09:00"
-    },
-    {
-      "id": "pp-273ed309e6",
-      "source": "뽐뿌",
-      "title": "[톡딜] 허글리 새부리형 KF94 마스크 50매(3,400원/만원이상무배)",
-      "shop": "톡딜",
-      "price": "3,400원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757773",
-      "published": "2026-12-20T18:45+09:00"
-    },
-    {
-      "id": "pp-2955ef2618",
-      "source": "뽐뿌",
-      "title": "[G마켓] 베트남 천연벌꿀 6종 크리스마스 선물세트 (21,900원/무료)",
-      "shop": "G마켓",
-      "price": "21,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757772",
-      "published": "2026-12-20T18:26+09:00"
-    },
-    {
-      "id": "gn-34871311ec",
-      "source": "뉴스",
-      "title": "딸기 포장 바꾼 쿠팡…온실가스 연 139t 줄인다",
-      "shop": "Chosunbiz",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXdaYmc1YXRWbHRCQ2tTTUlPcVNzVjh0ZHUyV09RLTVqSmxQcjkySWVVTk5YZkprQ1F3dkJidXRfZXh5V0FRUWdneVV5SkI4Sl83VTA5MkJZay1XX3VNUjFvc19OTzc3eUM4S05QdHlYUkJTamw3V1VjMDlBZUF2Mkt0d3pWWVlKLVHSAZ4BQVVfeXFMTlBwU0tTdWwxb1NPMlE4UlBoUWdxcFFobENibHQ5RkpaT2UxZWllbHJOUndNc2dXVVBNWlEyR2hhcjBlbTJiamxhVDVvbFEyakJMeURsR3BGM3pIVDNRWGVyTjVZLUFzWXlNd213RHA5c2ZjenE5T3hvWFg3cHBRbXBzOXVWYnJpYlNteVUyQ055eWgzMDJqeDZWcWRFQkE?oc=5",
-      "published": "2026-12-20T18:13+09:00"
-    },
-    {
-      "id": "gn-dfd6eec288",
-      "source": "뉴스",
-      "title": "대전신세계, 크리스마스 홈파티 겨냥…케이크·와인 선보여",
-      "shop": "충청매일",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01cFYzbFpnT2tUNkNtRWJVREZDY1RkUFdxTjJQLXlxWVJYam80TEFJYXhuQm9Edl9EME5IMWRwcGY3SXNYaFRPSXpzajZCS19BM0N2RVVqX0FKdTc4QzFLaTVWNE9DQUYwTHc?oc=5",
-      "published": "2026-12-20T18:05+09:00"
-    },
-    {
-      "id": "gn-888171d0d9",
-      "source": "뉴스",
-      "title": "크롱 립큐어, 딸기향, 2.5g, 3개",
-      "shop": "toss.im",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1tdy1UY2RXMzI5WVNGVlBpdFBjWWkzR2lxN3N5TnlkVlNTaTJSMDF2c0Ftbi1EUjQycmxua3NVeEg?oc=5",
-      "published": "2026-12-20T17:01+09:00"
-    },
-    {
-      "id": "gn-fbae4f8a6d",
-      "source": "뉴스",
-      "title": "인블룸 이중유리컵, 딸기, 250ml, 2개",
-      "shop": "toss.im",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE80cGxOZjJpd3dzcWQzZWlYUVZjcVZkMnBWdEM3WnVPeEdXbHpfel9nQS1hVEsyQXlwcElPVEc5bzQ?oc=5",
-      "published": "2026-12-20T16:24+09:00"
-    },
-    {
-      "id": "gn-d6aabecc61",
-      "source": "뉴스",
-      "title": "쿠팡, 딸기 전용 운반용기 도입…연간 온실가스 139톤 감축 전망",
-      "shop": "아이뉴스24",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBRmx1ZDgtd3FTSDl4ME9sVTJNalBIblpMb3N0Vm9pd0xxNlRnUk45c003X3MzSm9HMVRKZ2VMenBzM09FOC1MQzBvaw?oc=5",
-      "published": "2026-12-20T16:00+09:00"
-    },
-    {
-      "id": "gn-a61c110d97",
-      "source": "뉴스",
-      "title": "쿠팡, 소상공인 판로 지원·친환경 딸기 트레이 병행···상생·탄소감축 행보",
-      "shop": "글로벌E",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTeFhvQnBmTkViUE1fY21wQTV6ZmNfcWhobjNoQWdLV3BxMGxtdU5GSUF0SjBWa1g0ODg1c3JIMUF6dFJYUnMyaEJKb2Y1RnNRWnhzaXdvNUV6NUhOMVdtVjVuNjFDY3JXX2hB0gFvQVVfeXFMTlgwUTBRM0xKSzhLcGxjNWxheEdNZm5mc0lmeWIxaVBEZFVMSW9KaDVTWmtwSDBiNHF5TzdCLWRzdUpZZWVSM19faUtuVGVuMXV5anVHMVQ1SS1FQjVSaUhRczFsa2NRUlc0d2trdkNv?oc=5",
-      "published": "2026-12-20T15:53+09:00"
-    },
-    {
-      "id": "gn-431fa23c42",
-      "source": "뉴스",
-      "title": "겨울 햇빛 실종에 시설작물 ‘직격탄’...딸기 농가 시름",
-      "shop": "전민일보",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoY0t5QV9KemdkZXZBb2FpSTl5ZTJWdjZPX3RjOW1QcXZscUlGSHM1dDd6SGlFTnZHcm14RlFaTzU0bnpoTVlSLXNGaWhGeU5NZzA0bHdXZGE4cXV4SWNEVnpZRUF6ZHhEcFJySQ?oc=5",
-      "published": "2026-12-20T15:40+09:00"
-    },
-    {
-      "id": "gn-43789bbbfa",
-      "source": "뉴스",
-      "title": "고령딸기, 차별화된 품질 경쟁력으로 수출시장 확대",
-      "shop": "대경일보",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40eWVUdWNOUEFjSE9VUWM2ODcxYmhYLVc4d09BUzRaR0xlZXMtcUtIbjJmMzdwUmZkM0tMUmZheUZ3OTRoeGpaN1VFT0YwR3lBdFVhYkVyM0Y4YW9RWWJPVjdLdXhLbXBp?oc=5",
-      "published": "2026-12-20T14:50+09:00"
-    },
-    {
-      "id": "gn-9235c11890",
-      "source": "뉴스",
-      "title": "[뉴스워커_쿠팡] 딸기 전용 트레이 도입…직매입 물량에 완충재 사용 줄인다",
-      "shop": "뉴스워커",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oNE5PTWg0S1B3bUlzNEFUYW9DTnFyd01nY1d4R2NKUVpTMUZMYndpT3JIQmdROW9FTzR3S1Nod3pNbzItU05KeUtFRFV6TFRZdHB5YmxxTjZmWGFSU2dGZjFLeFdvb3lNc2ItMjcteHjSAXRBVV95cUxNQXRpTTZVdFVFZGVzTmNxb0VYbVp1OEctN2pDZEhhcWctbzQ2WFBfWlFkY3F6LTkxR2VrWEwxc1J1SHRqYjNfVjRhV0d1NFpsa1c0S3plLVkzeFV2LXUwd1hvMEprbEFYYkotMy1UeEtSWVNDQg?oc=5",
-      "published": "2026-12-20T14:46+09:00"
-    },
-    {
-      "id": "gn-90afd56646",
-      "source": "뉴스",
-      "title": "쿠팡, 딸기 포장재 바꿔 온실가스 연간 138t 줄인다",
-      "shop": "아주경제",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03UUl0VENaYzVBTUR5TXBSY0ZfYWRYaXA2V2l2cDRVLUJ4V2I5dnp6U3hBRWRKaVBlQ0VRbS1QQ2d2MzVxOFJDMnZPeS1GMXdHSGV0T3htQkxKZ9IBWEFVX3lxTE1vMTFwdGctUjR1S01hREttVE1La1BxQ2pXblh3cTBHWW1Wc1kxaTVBdE90UkQxNHdueXNpLWxvd3RQRmtJd1NkUkJ6SGNDYUZjOFY4enVMX2o?oc=5",
-      "published": "2026-12-20T14:43+09:00"
-    },
-    {
-      "id": "gn-daf24b895c",
-      "source": "뉴스",
-      "title": "딸기 운반용 완충재 연간 90만개 없앤다…쿠팡, 연간 온실가스 약 140t 감축 기대",
-      "shop": "파이낸셜뉴스",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hRmJ5M1R5cmpBZEFlRFQ4NmVYNkdZbkFQY3BkWUJwNVZfTnR3SXVKZ2VCSkU5SUU1SVdXT2h4N25xc1JDUXdNMjR5bGJRZFl4TmdIcFF6MjduZw?oc=5",
-      "published": "2026-12-20T14:30+09:00"
-    },
-    {
-      "id": "gn-31c6967084",
-      "source": "뉴스",
-      "title": "쿠팡, 딸기 전용 트레이 도입…무게 15% 줄이고 적재량 40% 늘려",
-      "shop": "IT타임스",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhTE9lbzBvVXBLS2E4WFRxczFNbU9hYVN1QXUzX1h3dm9yU21XWTFHNExXNjVWaVBNMWVBcW5oYUlwUzNaamtad2JNei1rNzN3RUpwcnBfcFB6ZWtmT2tldFJ5SThTYXI2?oc=5",
-      "published": "2026-12-20T14:18+09:00"
     }
   ]
 }
