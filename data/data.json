@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:35+09:00",
+  "updated": "2026-12-25T09:43+09:00",
   "note": "",
   "errors": [
     {
@@ -8,6 +8,17 @@
     }
   ],
   "items": [
+    {
+      "id": "gn-1b6e741fc3",
+      "source": "뉴스",
+      "title": "孫캉스와 金딸기",
+      "shop": "ABC뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kSUl4Q1lyMFVMSjlydEVwSmZKWHRLMWhoR3p2NExXMkh0YlZrYzhsMGtwTVJLdW1RZzVLZFN4VVYyMnBMMWpuVXhzTU04YXMxNlg0R0hVdWplVVg3N1RrdlJVMNIBZ0FVX3lxTE1jLUJodVp5eDVYeXNmbzUyNXBqMUVOa1gxVlZmSkpKRlFVbVVqWWZHbkxSTUZDOVA1MzUzRkRfU1ZmVWVGQl9tQWxDNlNkMk16eWRsQ3JGYWVSNXVQb0c2dllidDZ4blE?oc=5",
+      "published": "2026-12-25T08:20+09:00"
+    },
     {
       "id": "gn-229ecc97d4",
       "source": "뉴스",
@@ -218,14 +229,14 @@
       "published": "2026-12-24T20:47+09:00"
     },
     {
-      "id": "gn-549a59c2b6",
+      "id": "gn-2300403b5b",
       "source": "뉴스",
       "title": "상남면 고설딸기작목반, 이웃사랑 담은 딸기 기탁",
       "shop": "서울뉴스통신",
       "price": "",
       "category": "딸기",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZbnBuYm8zLVNtNEtqWlVobFJkNmpXeEhvTndnRVR6dXdSOC1iNTlWRHI4Y0x3U0dycEFudkxUQVVhZDVmaFQ3b0xvRmYtX1JNaXZrdGVIdnhtb3lrV0Z6NmZRTUdiQ3puZU5Z?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KQjdDYUJaUjZjNnBvRXJESHJJaUdUalIwdGROVkMyM0E4OGR3TUxKUEdmb1hseE5URjY4QWNzYTF5aXc2TTA0Q0p3dDZSMzFvaEtfNWVGbndMOUdHMU9kdXlnZUZPSy1WaEZlYg?oc=5",
       "published": "2026-12-24T20:43+09:00"
     },
     {
@@ -913,7 +924,7 @@
     {
       "id": "gn-c82fbf0bbd",
       "source": "뉴스",
-      "title": "몽클레르도 못 피한 이상 고온…겨울 장사 망친 의류업계",
+      "title": "\"요즘 누가 수백만원 몽클레르 패딩 사요?\"...겨울 대목 '날벼락'",
       "shop": "이데일리",
       "price": "",
       "category": "패딩 할인",
@@ -933,14 +944,14 @@
       "published": "2026-12-24T08:40+09:00"
     },
     {
-      "id": "gn-c413efa461",
+      "id": "gn-3508791a5b",
       "source": "뉴스",
       "title": "“큰돈 마다치 않는 한국인들”…성심당 ‘딸기시루 대란’ [잇슈 키워드]",
       "shop": "KBS 뉴스",
       "price": "",
       "category": "딸기",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01c01NT002MHZmSnkwSVlCWFdoZWZwSExZMGFKNXdxSUNlZGVCWUo1MEh2eDd4Uk8teFFYR19FQU45bEhhemEwVTdvLUZleGNfbVFGenExTGppMW8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BblJxb2ZnWTlRUi1mWll3YmhqTjFHS253UXhoZFdtdnkxbW1XQ0J5eU5kSXRteER6MHc4VzFUb05LYUstMXFEdnNVZEc4UzZFUUJJd1lmWjFDbWZwMUUzb1BuR1NuUQ?oc=5",
       "published": "2026-12-24T07:24+09:00"
     },
     {
@@ -3296,17 +3307,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KV2RUc2MwcEN0TGFGXzRoREs5UVEyYWVrWFRoa3FOdEp5WGFla2REOFB4Skk4dTduVDJNRl93V3ZKTW9DdWY2eTJKcjd2c3RQazF1WXhhYXh0dUZrd0NaN1l2T0U?oc=5",
       "published": "2026-12-22T10:00+09:00"
-    },
-    {
-      "id": "gn-34514bae28",
-      "source": "뉴스",
-      "title": "세븐일레븐, 디저트 '딸기머랭롤' 30일 정식 출시",
-      "shop": "연합뉴스",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iT3ZOT0dwRDJRODBYZk9JcWlFZmo2VENWbk8yUUZqVmVGNnlQc2VMUzlqWnpYVEIxNDJxeU1Fd1M0WUl3Y0dOeEtPUlZOa2hFdWhHX1BpT181ejFDSzlaSNIBYEFVX3lxTE1iT3ZOT0dwRDJRODBYZk9JcWlFZmo2VENWbk8yUUZqVmVGNnlQc2VMUzlqWnpYVEIxNDJxeU1Fd1M0WUl3Y0dOeEtPUlZOa2hFdWhHX1BpT181ejFDSzlaSA?oc=5",
-      "published": "2026-12-22T09:48+09:00"
     }
   ]
 }
