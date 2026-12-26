@@ -1,8 +1,74 @@
 {
-  "updated": "2026-12-26T05:16+09:00",
+  "updated": "2026-12-26T09:16+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-4a9d210bde",
+      "source": "뽐뿌",
+      "title": "[지마켓] 피치업 아르기닌 6000 단백질 에너지 젤리 1+1 (17,550원/무료)",
+      "shop": "지마켓",
+      "price": "17,550원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758963",
+      "published": "2026-12-26T09:05+09:00"
+    },
+    {
+      "id": "pp-ea6b8ade71",
+      "source": "뽐뿌",
+      "title": "[토스]블라우풍트 아동 청력보호 LED 블루투스 6.0 키즈 헤드폰, BLP-BH551, 아이보리, 1개(18140/무료)",
+      "shop": "토스",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758962",
+      "published": "2026-12-26T08:59+09:00"
+    },
+    {
+      "id": "pp-dabf327344",
+      "source": "뽐뿌",
+      "title": "[롯데온] 커클랜드 울트라 클린팩 캡슐세제 140팩 (26,680원/무료)",
+      "shop": "롯데온",
+      "price": "26,680원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758961",
+      "published": "2026-12-26T08:54+09:00"
+    },
+    {
+      "id": "gn-bff835f57e",
+      "source": "뉴스",
+      "title": "딸기 초콜릿이 과육에서 떨어지는 이유는 표면 수분",
+      "shop": "비건뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0SUYwVmk4allqUFRpWVdPQ3JoYXdPZkRSZXUwMnBNWHppcjVpOUdiVFdsbGlEam1UREVvaTFHcUwxcC1fNGxIWnc0LU9rSXJHYmhIam9vRkx5d05WcTlZN2I1NFNqUQ?oc=5",
+      "published": "2026-12-26T07:29+09:00"
+    },
+    {
+      "id": "pp-ae770f2605",
+      "source": "뽐뿌",
+      "title": "[팔도감]찰진 식감의 슈퍼오닝 평택 꿈마지쌀 10kg 특등급(31,902원/무료)",
+      "shop": "팔도감",
+      "price": "31,902원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758960",
+      "published": "2026-12-26T06:53+09:00"
+    },
+    {
+      "id": "pp-8d306120a5",
+      "source": "뽐뿌",
+      "title": "[지마켓]동원 고등어 300g 5캔(12,210원/무료)",
+      "shop": "지마켓",
+      "price": "12,210원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758959",
+      "published": "2026-12-26T06:42+09:00"
+    },
     {
       "id": "pp-171b1ba479",
       "source": "뽐뿌",
@@ -1346,17 +1412,6 @@
       "published": "2026-12-24T14:46+09:00"
     },
     {
-      "id": "gn-c7fb295811",
-      "source": "뉴스",
-      "title": "문수호 경남수출농협협의회장 “기후위기 시대, 수출딸기 수급조절대책 절실”",
-      "shop": "한국농어민신문",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hU29KQkZfbERaWF9rUVhZY3FnZGg2cXNIT0FJY256UzQ2SzIwc3gwOWs0ZFpkaUx6Y3dYU3NtdkRzdDZqTVJEdlRnZGc0OVU5d3QzTjY0aGRodXRFWVAzdlBIdFVjdHE2Z2ZZTA?oc=5",
-      "published": "2026-12-24T14:36+09:00"
-    },
-    {
       "id": "gn-5421aded40",
       "source": "뉴스",
       "title": "딸기 가격 회복세…‘큰 폭 하락’ 없을 전망",
@@ -1365,6 +1420,17 @@
       "category": "딸기",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MZ083WXd5T1plekEwV0RqNUNqSjNDdEhfVkpFZVN3UjdnRnN2N20zaFBMNnBuWWo4MUIzXzJPQWgwOHN6Q0pXSGt1Q1o4NWxPejdkTG9QSmtQelFVbkRJNGU2UlotcFBRaTE5Xw?oc=5",
+      "published": "2026-12-24T14:36+09:00"
+    },
+    {
+      "id": "gn-c7fb295811",
+      "source": "뉴스",
+      "title": "문수호 경남수출농협협의회장 “기후위기 시대, 수출딸기 수급조절대책 절실”",
+      "shop": "한국농어민신문",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hU29KQkZfbERaWF9rUVhZY3FnZGg2cXNIT0FJY256UzQ2SzIwc3gwOWs0ZFpkaUx6Y3dYU3NtdkRzdDZqTVJEdlRnZGc0OVU5d3QzTjY0aGRodXRFWVAzdlBIdFVjdHE2Z2ZZTA?oc=5",
       "published": "2026-12-24T14:36+09:00"
     },
     {
@@ -1872,6 +1938,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758630",
       "published": "2026-12-23T22:26+09:00"
+    },
+    {
+      "id": "gn-82b4222081",
+      "source": "뉴스",
+      "title": "교토 MUNI KYOTO, 정오부터 다음 날 정오까지 ‘딸기 애프터눈 티’ 숙박 플랜 선봬",
+      "shop": "뉴스탭",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvbHFfOFMxazBEMHlDWXJPNGVWTVdZejlkcF9sMU00OTBNTlh3cEJBbld6aFQyRFZSTjhTOEd4RnlhQ3g0YTRiaFNrVkZNNTZ0OXRrTEFnRTQ1OEVjVTllcEM3bGhTbkVlcXFYcA?oc=5",
+      "published": "2026-12-23T22:22+09:00"
     },
     {
       "id": "pp-b568ac901a",
@@ -3172,14 +3249,14 @@
       "published": "2026-12-22T18:19+09:00"
     },
     {
-      "id": "gn-f9ef444d9b",
+      "id": "gn-df0186a01b",
       "source": "뉴스",
       "title": "‘경북 딸기’ 포도에 이은 대표 수출품목으로 육성!",
       "shop": "데일리대구경북뉴스",
       "price": "",
       "category": "딸기",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZQ184dzhLekRjZFF1OG5oVVRTRk1IbWpuVFZRamIxNDlWV3FORjl6SGNFelNKVVFnbUJEUWZtaUJOQWZncEFka3hPTGlDZUw5OTBjUjA4WG1EckRZU08tTm1JNzlSandQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PT01lOVBqandWcUNJc1gtLVdkbHJWc3NkM29IRlJ1VGF1bWdVTHpsdjE0VHJBRmJwRnFVV0piTTVBczgtM0ZVbDFFQXczMno2eEI5RlowRUxHOERreWNONU9CRGFDdw?oc=5",
       "published": "2026-12-22T17:44+09:00"
     },
     {
@@ -3225,83 +3302,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yLU1vekh0Ml9EZjZhQ0ZoT1k3d2gwczJ3UTc2cVdmUWYwWmY1UFhMU184cHdLa3Z6OEVSYndEVVFmWmVRdmlDblU4NUdqUmNsNl9GdFBERndZcWJPUWh6SDE3X3JGaVh2Q2c?oc=5",
       "published": "2026-12-22T17:19+09:00"
-    },
-    {
-      "id": "pp-b9a96514dc",
-      "source": "뽐뿌",
-      "title": "[G마켓] 칼슘 마그네슘 아연 비타민D 180정 (11,900원/무료)",
-      "shop": "G마켓",
-      "price": "11,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758241",
-      "published": "2026-12-22T17:00+09:00"
-    },
-    {
-      "id": "gn-fb7a1152c6",
-      "source": "뉴스",
-      "title": "충남 딸기 신품종 ‘미향’, 논산서 현장평가회",
-      "shop": "nmn.ff.or.kr",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53Qm1tcXY1X1Nmckh6dlBhaGM3Tk9nLVlzdG50ZTRseXhSWW1oTjA4dkloemx4VEROV0Y1MGRKOWVodVdXNjJlNTVHYy1BVlRLc0xwU0pjbnMyNzFxWFE?oc=5",
-      "published": "2026-12-22T17:00+09:00"
-    },
-    {
-      "id": "pp-5521deddb6",
-      "source": "뽐뿌",
-      "title": "[네이버] 모나리자 화이트클래식 천연펄프 3겹 20m 30롤 (9,600원/네멤무배)",
-      "shop": "네이버",
-      "price": "9,600원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758240",
-      "published": "2026-12-22T16:59+09:00"
-    },
-    {
-      "id": "pp-3a0c1475ab",
-      "source": "뽐뿌",
-      "title": "[G마켓] 농심 스머커스 잼나이프 선물세트 (13,930원/무배)",
-      "shop": "G마켓",
-      "price": "13,930원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758239",
-      "published": "2026-12-22T16:55+09:00"
-    },
-    {
-      "id": "gn-d50efa8f73",
-      "source": "뉴스",
-      "title": "[오늘의 언박싱] 롯데백화점 ‘L.T.M 리유저블백’·세븐일레븐 ‘딸기머랭롤’ 外",
-      "shop": "미디어펜",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LYzM0LURqYktJZVFPY1ZTOWJuSWVRRVllV0h6bG9pa1VCT1lCSl9zWWF4c1pwMFItYkdzaWU0aUhOTlRWOXI3enY0QS1ReW13UmVOWtIBWEFVX3lxTE1WcmNtdHFCcnVObFJHSUZmOTZwVnNZaVh6ZUR6Z1RBUThqcVczQWptX0Q5WmpWdUNMd1B3Tm1ORjU1QjExT1QzUm5weG1xbEp5NWVLTXNVMk0?oc=5",
-      "published": "2026-12-22T16:53+09:00"
-    },
-    {
-      "id": "pp-b5ea29c62e",
-      "source": "뽐뿌",
-      "title": "[롯데온] 스타벅스 캡슐커피 90캡슐 5+4박스 골라담기+글라스컵 320ml 2개 증정 (47,820원/무료)",
-      "shop": "롯데온",
-      "price": "47,820원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758238",
-      "published": "2026-12-22T16:52+09:00"
-    },
-    {
-      "id": "pp-b3bca0413c",
-      "source": "뽐뿌",
-      "title": "[하이마트몰] 인스타360 Ace Pro 2 미드나잇 블랙, 듀얼배터리 표준 번들 (381,300원/무료)",
-      "shop": "하이마트몰",
-      "price": "381,300원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758237",
-      "published": "2026-12-22T16:49+09:00"
     }
   ]
 }
