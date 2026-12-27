@@ -1,8 +1,74 @@
 {
-  "updated": "2026-12-28T04:38+09:00",
+  "updated": "2026-12-28T08:20+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "gn-40e5be0b5b",
+      "source": "뉴스",
+      "title": "겨울에도 '얼죽스'…세븐일레븐, 딸기 스무디 출시",
+      "shop": "아시아경제",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qSklQWTRMSzNHNGFaTUpFQnE0M0c2bXhMWkdoY25LbU1raWVGY3lDTGRYRHU3RmhOdlpfRXN5ZVFxY3BfbEhrS0FJUGI1LVRQRTRsRzBYQ0tyN0tuSHV5VA?oc=5",
+      "published": "2026-12-28T08:05+09:00"
+    },
+    {
+      "id": "gn-8287197a42",
+      "source": "뉴스",
+      "title": "세븐일레븐, '세븐셀렉트 딸기듬뿍스무디’ 선봬...최대 40% 할인",
+      "shop": "싱글리스트",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZcW1iaWp5SDIxZ0tFcFhQZkJqOFR2NXM2Uy1RRTRmVElnVDRsanBpSXppMHJvczZtdU1LcjBJVXJVazYxQ0JHb1VQYlkzSnl5Q3YwdVIyYlFGZU5CRTlCUUQ4UDItUQ?oc=5",
+      "published": "2026-12-28T07:19+09:00"
+    },
+    {
+      "id": "gn-b63da40676",
+      "source": "뉴스",
+      "title": "세븐일레븐, 3천원대 ‘딸기듬뿍스무디’ 출시…3040·외국인 수요 겨냥",
+      "shop": "팝콘뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LcnlJYThzTERGQ01ZWjhmTGN3bGVlejdhSGt6UGxRLTVoMkhobWE0Z1lTMnNOWHNYQ3VISXBxMzRoU0dISGpWM2p3ME5qQ1ZEdUdxRzYzWklCamRXWllzZXdzX1QzVXNtRHdLNGZB0gFyQVVfeXFMTU5SM09mSk4wdVluaUVYYklQMF90NUY2dy1hQk42clZsRFNYVjRWdkJjd05kSXNObUdnX2xrbldFTDBKREdXZkNJUHIwMFRNZHBhTGxOVi1kWkxOYUlKd1FzTVlDbDBJVVJfOFM5RHZKdU13?oc=5",
+      "published": "2026-12-28T06:54+09:00"
+    },
+    {
+      "id": "gn-3870485012",
+      "source": "뉴스",
+      "title": "딸기포레스트, 천안 성정초에 발전기금 100만 원·딸기 50kg 기탁",
+      "shop": "m.ctnews.kr",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtSHpMVHBTZ1E5TWtoZDg0ODZXWHpYaVpna2p3X0RCdUZmaThCZFFuOXl3aXl5RTlXSHNDaFQ5MUlIc3dhVFVWZG14aXo4bzQ?oc=5",
+      "published": "2026-12-28T06:11+09:00"
+    },
+    {
+      "id": "gn-6397f46038",
+      "source": "뉴스",
+      "title": "딸기포레스트, 천안지역 아동·청소년의 건강한 성장 지원",
+      "shop": "메가충청뉴스",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QU3B3TW1sZDlwM2tKQ3UtcjFxdXFsbzlWVUU1MXVnczZRRTNvbll2dHFrNmZBT2RpQkJQdGhKQ0pFZUh2emNUSTV2QmVOblR2dkJmUlhnV1ZQampxOXJzeWJqN1NZTDVHU01ibQ?oc=5",
+      "published": "2026-12-28T06:06+09:00"
+    },
+    {
+      "id": "pp-386d838553",
+      "source": "뽐뿌",
+      "title": "[네이버] 돼지갈비 맛 양념구이 왕십리 칼집 돼지 왕구이 1kg (9,900원/무료)",
+      "shop": "네이버",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759210",
+      "published": "2026-12-28T04:59+09:00"
+    },
     {
       "id": "pp-1b6c6039a2",
       "source": "뽐뿌",
@@ -798,7 +864,7 @@
     {
       "id": "gn-4f26854ce2",
       "source": "뉴스",
-      "title": "“오픈런 딸기시루 vs 예약 1위 곰돌이”…연말 케이크 승자는?[이 집! 지금, 이 맛]",
+      "title": "성심당 ‘딸기시루’ vs 뚜레쥬르 ‘곰인형’…연말 케이크 대세는[이 집! 지금, 이 맛]",
       "shop": "이데일리",
       "price": "",
       "category": "딸기",
@@ -2127,6 +2193,17 @@
       "published": "2026-12-25T13:06+09:00"
     },
     {
+      "id": "gn-ba7dc2f050",
+      "source": "뉴스",
+      "title": "소노캄 고양, 동화 콘셉트 딸기 뷔페 '윈터 베리 키친' 운영",
+      "shop": "한스경제",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzaVJmbEZnU0lLb3VoeVpvcnk2LVU2WUY1eFVxNEE5MlB5TlI1ZndtZVpIWlBVY0xoenNuZ0xFRi1aUElVNDF3WWR6R04wX2V0bm1fSDJLRWs3Um1vY0UwU1JUbFlFclQ5dVF30gFvQVVfeXFMTkxtVEQ1ektsckdQWmVldXVSNHZFbktINWhKM21nM3lMZXN6OGladlhDdUo2enlkSGVVMmRCRDItQ3dtUTR1bkhUY0FCX25FaHM5NW82dEFZTkUtTzBSaEFBaWJJVUJsZThhZ2xIZzk0?oc=5",
+      "published": "2026-12-25T12:20+09:00"
+    },
+    {
       "id": "gn-7fd8dcb31f",
       "source": "뉴스",
       "title": "직접 키운 쌀·딸기·버섯 나누고 A2우유 사업화 사례 공유…김포시 청년4-H연합회 연말총회",
@@ -2677,17 +2754,6 @@
       "published": "2026-12-24T15:38+09:00"
     },
     {
-      "id": "gn-956092d55e",
-      "source": "뉴스",
-      "title": "소노캄 고양, 동화 속 딸기 뷔페 ‘윈터 베리 키친’ 운영",
-      "shop": "비즈월드",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MT0hxLWhpN2ZRVnNwYmRpOWlIRnh6c0xqLUJvekplcGwzT0NaNXF5VlNCcElYU0dVZDFueFVTaDQ3SnNvWDlBNGdnamptSzRzXzZfOHFVRmZ2bnM3SHpidUlWSHRyTUNkZHc?oc=5",
-      "published": "2026-12-24T15:37+09:00"
-    },
-    {
       "id": "gn-dc2a4de0c0",
       "source": "뉴스",
       "title": "딸기 쏙 빼먹고 \"케이크 퍽퍽\"...환불에 기름값까지 요구하다니",
@@ -3236,72 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758643",
       "published": "2026-12-24T00:23+09:00"
-    },
-    {
-      "id": "pp-6b9811ea9f",
-      "source": "뽐뿌",
-      "title": "[네이버]켈로그 프로틴 그래놀라 제로슈거 다크초코2팩+증정(멤버십 10,660원/무료)",
-      "shop": "네이버",
-      "price": "멤버십 10,660원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758642",
-      "published": "2026-12-24T00:15+09:00"
-    },
-    {
-      "id": "pp-c17fe8bed4",
-      "source": "뽐뿌",
-      "title": "[네이버] 피그비 항균 아기 지퍼백 1+1+1 (6,300원/3가지선택시 무료)",
-      "shop": "네이버",
-      "price": "6,300원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758641",
-      "published": "2026-12-24T00:15+09:00"
-    },
-    {
-      "id": "pp-c022937771",
-      "source": "뽐뿌",
-      "title": "[지마켓] 지이크 26 F/W 시그니처 텍스쳐드 수트 3종택1 (101,030원/무료)",
-      "shop": "지마켓",
-      "price": "101,030원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758640",
-      "published": "2026-12-24T00:05+09:00"
-    },
-    {
-      "id": "pp-c9023c1215",
-      "source": "뽐뿌",
-      "title": "[11번가] 국내생산 구강청결제 500ml+일회용 치실 80p 1팩 (8,900원/무료)",
-      "shop": "11번가",
-      "price": "8,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758639",
-      "published": "2026-12-24T00:03+09:00"
-    },
-    {
-      "id": "gn-04b9fe93fa",
-      "source": "뉴스",
-      "title": "화지중앙시장 상인들, 딸기엑스포 성공·이웃사랑에 힘 보탰다",
-      "shop": "인더스트리뉴스",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrNmhnNG9OSkhPR0Rpc3A1YUpkYUZsMnJwQjEyblVPRmw1UnRDdXJzMGFCQk92YXN4MnlRWXhRaEpYT2pLajlVWmZSOU93WXJGNG9zajZiWmp0dXB3ZllNUW02WlI0Ri1PZWNVWWZ3NEE2UQ?oc=5",
-      "published": "2026-12-23T23:54+09:00"
-    },
-    {
-      "id": "pp-a3a17fb2f4",
-      "source": "뽐뿌",
-      "title": "[11번가] 오닐 25년 남성 겨울 기모후드티 (25,470원/무료)",
-      "shop": "11번가",
-      "price": "25,470원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758638",
-      "published": "2026-12-23T23:30+09:00"
     }
   ]
 }
