@@ -1,8 +1,35 @@
 {
-  "updated": "2027-01-01T03:11+09:00",
+  "updated": "2027-01-01T08:44+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
+    {
+      "id": "gn-01b1e0ab12",
+      "source": "뉴스",
+      "title": "\"‘REDRED’하게 복 받으세양\"···식품업계 빨간 신상 릴레이",
+      "shop": "캠페인 인사이트",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Fck9aMndzQ081RkthVl9fcFBJdmpJa0lWYXhBTTJnQU9MdXVWZ3g5ZlhfOVlEemxnRGo1NFM5TFlsU2NyOEs4bl9SeGhCNl94T0ZENS1GalJoVlRwaURxdWUyMGl4T1VwcmFud0hRX0NxLTdZ?oc=5",
+      "published": "2027-01-01T07:30+09:00"
+    },
+    {
+      "id": "gn-5fdaa1d00c",
+      "source": "뉴스",
+      "title": "달아서 빵과 ‘최악 궁합’ 같던 겨울 과일… 인슐린은 덜 치솟는 ‘반전’",
+      "shop": "헬스조선",
+      "price": "",
+      "category": "딸기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RTl3aWZjTUs4V3lZR3hRRHRrdHc4T3JDaTZXZUl5SG5USUszbFlIdWJvVzRSbVhNWU5QaVVRQmZMclJhbUpyNW52SnIwM3lWZUR3QkNzSDV3Z3Fna0xRNGxYdGduNXhhSjRUNEZ1UV91dXVrc3RweS1LZnBuWEE?oc=5",
+      "published": "2027-01-01T07:00+09:00"
+    },
     {
       "id": "pp-5bbfb41fdd",
       "source": "뽐뿌",
@@ -574,6 +601,17 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9INXZvMkFWaFRJME1ESlU2N3JVTklCMktYdmxIRFcwRi1kalowNW8yU096a0N0aHhmRVd6NjNEWllxRW5uckNMVmFweVpfQzdLUTUyZzBMZ3lJVDNuYWtTRWc5aVd3VVpvdl9KUXp0SmFvUXRkdTdJ0gF0QVVfeXFMUGEzZ2pEVWxOc1RSSC1xRVBINnNUQ2dzRmRUVGVUNy0waFpwSHZwMzBSYVYyZi1QTC1iMWQ3WFNZSmsyMnlCWHlQa3RPbGlOVTBqdHU0Mk9QWkNBZE9GN0wwTWEwS2owS0s1eHBfTU4xMldfcXQ?oc=5",
       "published": "2026-12-31T13:53+09:00"
+    },
+    {
+      "id": "gn-05d23eb557",
+      "source": "뉴스",
+      "title": "패딩·난방가전 판매 ‘쑥’…뒤늦은 한파에 겨울 장사 ‘활기’",
+      "shop": "시사오늘",
+      "price": "",
+      "category": "패딩 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYldPa3dZVWpLSDh1aGlCeDFHNl9PRnhfdm9od05BS0ZkdEl2dHY0VWphV0V1R3l1MUM4UFo5Y2hfZDJudXg4ZHEyTU5pSXVxVVg1YTZfY0ZtVlUwMjhUMXZiT3hoN2FhejRJ?oc=5",
+      "published": "2026-12-31T13:34+09:00"
     },
     {
       "id": "gn-91bf527ea3",
@@ -3269,39 +3307,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aV3hHMXNQblQ2bXB0ZWk0S3NRNmdNcmNVeWZ3MDNEZnZzcHVYbGFBQVZ3U2s3dXhRLWlFRWdYMjEtZl9WTWR1MUVMYmFBYTRwdVVnUkhRTdIBU0FVX3lxTE1UOHRDNkU0b1NwLTNiT21YN0M2ajBYNjhIRXBENU5WcHdHbi1zdk5SRE9scXlJS2FGQ183WUlid2xmLVZDOEhMTzZOLVdPajJsOENn?oc=5",
       "published": "2026-12-28T16:22+09:00"
-    },
-    {
-      "id": "gn-31337ac965",
-      "source": "뉴스",
-      "title": "[레저 브리핑] 워커힐, 서울드래곤시티, 제주신라호텔",
-      "shop": "신아일보",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mbG1Lck1URVlFRnY4Tzl1Sy1waGF6N3NMc0ZuYnBJQTZpVE5EQmNoVENYbDNDc2YyRHhGOHAzOGJwY19YT1RaVW9tQWtQb2tVVmdxVmotVHhPcG5LS1VSUWN4cDhEVzJ4VF8tMnBobms?oc=5",
-      "published": "2026-12-28T16:12+09:00"
-    },
-    {
-      "id": "gn-dc01fa5156",
-      "source": "뉴스",
-      "title": "천안 '딸기포레스트' 천안지역 아동·청소년의 건강한 성장 지원",
-      "shop": "충청일보",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxQ3UxVWl4RXJ1dVU2VGtPaWFMZ3R6dVV3em5VQU1rQzNkdUgteF91U2FUQUs2SWdWZjdRMW5lS3I3bkwxM3pERm9hY3Q3WTFYZkhnMTRkbzJWZDdHRGRIZE00WmpBeDFJT2s2UFZGaVM?oc=5",
-      "published": "2026-12-28T15:58+09:00"
-    },
-    {
-      "id": "gn-0a6d55daa5",
-      "source": "뉴스",
-      "title": "르메르디앙 서울 명동, 제철 딸기 활용한 미식 프로모션 2종 선봬",
-      "shop": "매일일보",
-      "price": "",
-      "category": "딸기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91WmdMazNkZWhrRHpDSWpmYU9RSmJuWWdsTzQxNmpBS0hmTmQ4THNxXy1xU2ZKdnhaclZNVnprenlzRjQxRGppOERWNUMwMUVTV3ZXbTRxSVl2VkRJeHlOS3dSbkE?oc=5",
-      "published": "2026-12-28T15:31+09:00"
     }
   ]
 }
